@@ -1,0 +1,117 @@
+# Cloud Seeds for Beginners: How Tiny Particles Decide When It Rains
+
+**By Natalie M. Fleming** · November 30, 2026 · © 2026 Natalie M. Fleming, [CC BY 4.0](../LICENSE)
+
+A plain-language companion to the interactive [Periodic Table of Cloud Seeds](https://natfleming.github.io/cloud-seeds/). For the full scientific version, with formulas and every source, see the [field guide](https://natfleming.github.io/cloud-seeds/field-guide.html).
+
+## The big idea in 30 seconds
+
+Every cloud, every raindrop and every snowflake starts on a speck of something floating in the air: dust, salt, smoke, pollen, even bacteria. Water needs these specks twice. First it needs a speck to condense on, and that makes a cloud. Then, in most rain and snow, it needs a rarer speck to freeze on, and that makes the cloud rain or snow.
+
+Change the specks in the air, and you change what the clouds do with their water. This guide calls those specks **cloud seeds**.
+
+## A dry field and a single match
+
+Picture a field at the end of a hot, dry summer. The grass is brittle, and everyone knows better than to toss a cigarette. The field sits quiet until a spark arrives. Then one match can sweep fire across the whole field, because the conditions were already primed.
+
+A cold cloud can be that dry field. Its droplets stay liquid even below freezing, primed to turn to ice, waiting for a spark. **Ice seeds are the match.** A few in each litre of air can be enough. Once the first ice crystals form, they grow fast by pulling water out of the droplets around them, and in some clouds the growing ice throws off tiny splinters that start still more ice. A handful of particles can set off a chain reaction that turns a cloud into falling snow or rain.
+
+Like a fire, it takes both: the right conditions and a spark. A match on wet grass fizzles, and a primed cloud with no ice seeds can simply drift away.
+
+## Clouds are built on scaffolding
+
+A cloud is far more than pure water. Every droplet in it formed around a particle, so the particles in the air are the scaffolding the cloud is built on. Different scaffolding builds different clouds. A cloud built on the right particles can grow ice and rain. A cloud built on poor scaffolding can hold its water as countless tiny droplets, too small to fall, until it thins out and evaporates.
+
+## Step 1: The soda can in the sky (a cloud forms)
+
+Take a cold can of soda out of the fridge on a humid day, and within seconds it beads with water. That water was in the air all along as invisible vapor. It needed a cold surface to cling to.
+
+Clouds work the same way. Water vapor on its own almost never turns into droplets; it needs a tiny particle to condense on. When air rises, it cools. Once the air is just past 100% humidity, vapor collects on the particles, each particle becomes a droplet, and billions of droplets make the cloud you can see. Scientists call these particles **cloud condensation nuclei**, or droplet seeds.
+
+**The particle decides when.** Water-loving particles such as sea salt grab water as soon as the air is barely past 100% humidity, so a cloud forms early. Water-repelling or very small particles, like fresh soot, need wetter air. Until they get it, they stay as haze and dry out again when the air sinks or warms. Scientists score how water-loving a particle is with a single number called **kappa (κ)**: near 0 for soot, about 1.3 for pure table salt.
+
+## Step 2: Freeze and fall (rain and snow begin)
+
+Cloud droplets are tiny, about a hundredth of a millimetre across, so they float instead of falling. They also stay liquid far below 0 °C. Water this cold that refuses to freeze is called **supercooled**.
+
+A rare few particles can make those droplets freeze. These **ice seeds**, which scientists call ice-nucleating particles or INPs, are roughly one particle in 100,000. Once a droplet freezes, the ice crystal grows by stealing water from the liquid droplets around it, gets heavy, and falls. It lands as snow, or melts on the way down and lands as rain. Outside the tropics, most rain and snow starts this way.
+
+**Each ice seed works at its own temperature.** In lab tests, some bacteria start ice near −2 °C. Many kinds of desert dust start near −15 to −25 °C. Droplets that hold only dissolved salt stay liquid until about −38 °C, when they freeze on their own. The warmer a particle can start ice, the sooner and lower a cloud can begin to snow or rain.
+
+There is also a second way to make rain that skips ice entirely. In warm clouds, common in the tropics, droplets bump into each other and merge until they are heavy enough to fall. This guide focuses on the ice route.
+
+## Meet the cloud seeds
+
+The Periodic Table of Cloud Seeds sorts 88 kinds of particle into nine families. Here is each family in a sentence or two.
+
+- **Bacteria.** The warmest ice makers known. Some, like *Pseudomonas syringae*, which lives on leaves, carry special proteins that hold water in an ice-like pattern and can start ice near −2 °C. It turns up in rain, snow, streams and lakes all year.
+- **Fungi and lichens.** Some fungi and many lichens make ice almost as warmly as bacteria, often through tiny protein fragments that wash off them. Mushroom spores are excellent droplet seeds but weak ice seeds.
+- **Pollen and plants.** Pollen grains carry molecules that make ice, mostly somewhere between about −10 and −27 °C, and the temperature varies widely from one plant species to the next. Plant debris and leaf litter add more.
+- **Ocean.** Sea spray carries salt and sugary, slimy material from the sea surface. Over remote oceans, far from dust, these marine particles supply most of the ice seeds.
+- **Soil and desert dust.** Weaker ice makers than biology, but there is so much dust in the air that it dominates the colder end, below about −15 °C, around the world.
+- **Pure minerals.** The ingredients of dust. One mineral family, feldspar, is the strongest common mineral ice maker.
+- **Volcanic ash.** Behaves like dust; its strength varies enormously between eruptions.
+- **Smoke and human-made particles.** Soot, ash from coal plants, microplastics and tire wear. Most are weak ice seeds, and fresh soot repels water.
+- **Salts and pollution haze.** Sulfate, nitrate and sea salt are the planet's best droplet seeds, yet they make ice only in the coldest, highest clouds.
+
+## Strength times numbers
+
+A cloud feels both how strong each seed is and how many seeds there are. A rough rule:
+
+**ice seeds in a litre of air = particles in that litre × the share of them that can make ice at that temperature**
+
+Over land, there are usually more than 10,000 bacterial cells in a cubic metre of air, about 10 in each litre. In cloud-chamber tests, only about 1 in 10,000 natural *Pseudomonas* cells started ice between −7 and −11 °C. So the bacteria give strong seeds, but few. Dust starts ice colder, yet during a dust storm it can vastly outnumber them. That is why dust rules the cold end worldwide, while biology wins locally at the warm end.
+
+**Too many seeds makes haze.** Numbers matter in the other direction too. When the air is crowded with droplet seeds, as in heavy pollution or smoke, the cloud's water gets shared among so many tiny droplets that none grows big enough to fall. Satellite studies have shown pollution plumes from cities and factories that shrank cloud droplets and held back rain and snow downwind. The best mix sits in between: enough droplet seeds to build a cloud, and enough ice seeds, at warm enough temperatures, to turn it into rain or snow.
+
+## When the biological seeds are in the air
+
+Biological cloud seeds follow the seasons. In the middle latitudes they rise in early spring as trees release pollen, peak through summer and early autumn as crops, fungi and leaves are most active, and drop to a low in winter. The Southern Hemisphere runs the same cycle about six months later. Lichens, mosses and bacteria in water and snow stay around all year. The interactive table includes a week-by-week calendar for both hemispheres.
+
+**After heavy rain, the biological seeds surge.** Rain splashes bacteria and spores off leaves and soil into the air, and on leaves, populations of *Pseudomonas syringae* have been seen to grow enormously after heavy rain. Looking at a century of Australian records, researchers found that ice seeds in the air, and rainfall itself, stayed higher for up to about 20 days after a day of heavy rain. Rain may, in effect, help seed more rain.
+
+## Why this matters
+
+**Carbon dioxide moves the global thermostat slowly.** Human-caused warming climbed about 0.27 °C per decade from 2016 to 2025.
+
+**Cloud seeds work a different dial: how water itself behaves in the sky.** They help decide whether a cloud turns to ice early, waits until it grows taller and colder, or stays liquid and drifts away. Change the particles in the air through dust storms, wildfire smoke, harvests, pollution or pollen season, and you change where, when and how much rain and snow fall. Carbon dioxide sets the temperature trend; cloud seeds help decide what clouds do with the water that warming puts in the air.
+
+This is also one of the least understood parts of the climate system. The world's climate scientists name tiny particles and their effects on clouds as the biggest uncertainty in how much humans have changed Earth's energy balance.
+
+## What we still need to learn
+
+- **Missing measurements.** Several particles on the table still need a comparable lab value for when they start ice, and many need a kappa value.
+- **Every species is different.** "Pollen" and "spores" are really thousands of different cloud seeds. Before 2024, the pollen of only about 30 plant species had been tested this way. Orchard and forest species such as peach, cherry, apple and chestnut, and the fungi that live among them, still need their own measurements.
+- **Every landscape is different.** The seeds over a valley come from what grows in it, and the mix changes week by week. Each orchard or forest region would benefit from its own inventory: collect the local pollen, spores, leaf litter and leaf bacteria, measure them in the lab, and sample the air through the year.
+- **Counting seeds in the air.** Long-term counts of ice seeds per litre, at different temperatures, in farms, forests, coasts and cities.
+- **Cloud seeding.** Cloud-seeding programs add silver iodide as artificial ice seeds. Natural ice seeds surge in the weeks after heavy rain, so measuring them before and after rain wherever seeding happens would give a more complete picture. Whether the two together raise flood risk is an open question worth testing.
+- **Planting for steadier rain, an idea worth testing.** If landscapes help seed their own rain, then forests and orchards with a wider variety of native plants and healthy soil fungi might release cloud seeds over more weeks of the year, and perhaps bring gentler, more regular rain. A fair test would use native species, keep crop diseases off the planting list, and compare different landscapes for years.
+
+## How to read the Periodic Table of Cloud Seeds
+
+The Periodic Table of Cloud Seeds borrows the look of the chemistry periodic table, but it lists particles, not chemical elements.
+
+- **Rows** are temperature bands. The top row holds particles that started ice at the warmest temperatures, 0 to −5 °C; lower rows need colder clouds.
+- **Columns** are the nine families.
+- **Each tile** shows a short symbol, the particle's rank, the temperature where it started ice in lab tests, and a blue bar for how water-loving it is.
+- **Grey tiles** still need a comparable measurement.
+- **Two buttons** switch between the two steps. *Step 1: Cloud forms* shows which particles turn vapor into cloud droplets. *Step 2: Rain & snow begin* has a temperature slider; slide it colder and watch each particle light up once it can start ice.
+
+## Words to know
+
+| Word | What it means |
+| --- | --- |
+| Cloud seed | Any airborne particle that helps water form a droplet or freeze into ice |
+| Droplet seed (CCN) | A cloud condensation nucleus: a particle that water vapor condenses on to make a cloud droplet |
+| Ice seed (INP) | An ice-nucleating particle: a rare particle that makes a supercooled droplet freeze |
+| Supercooled | Liquid water colder than 0 °C that has yet to freeze |
+| Kappa (κ) | A number for how water-loving a particle is, from about 0 (water-repelling) to about 1.3 (salt) |
+| Haze | Air full of particles holding small amounts of water, too few and too small to form a real cloud or rain |
+| Supersaturation | Humidity just above 100%, usually 100.1 to 101% in clouds |
+| Bioprecipitation | The idea that plants and their microbes help seed the rain they live on |
+
+## Where this comes from
+
+This guide simplifies the full [field guide](https://natfleming.github.io/cloud-seeds/field-guide.html), which lists every source. Key studies behind the ideas here include Murray and colleagues' 2012 review of ice-making particles; Cindy E. Morris, David C. Sands and colleagues on bioprecipitation and *Pseudomonas syringae*; Bigg, Soubeyrand and Morris on the 20-day after-rain effect; Hassett, Fischer and Money on mushroom spores as droplet seeds; Petters and Kreidenweis on kappa; DeMott and colleagues on counting ice seeds; Rosenfeld on pollution and rain; Kinney and colleagues on pollen; and the 2025 Indicators of Global Climate Change report on warming rates. This project is independent; credit here honours their published work.
+
+Compiled with AI assistance and checked against the cited sources.

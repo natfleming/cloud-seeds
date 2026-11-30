@@ -2,7 +2,7 @@
 
 **By Natalie M. Fleming** · November 30, 2026 · © 2026 Natalie M. Fleming, [CC BY 4.0](../LICENSE)
 
-Companion to the interactive [Periodic Table of Cloud Seeds](https://natfleming.github.io/cloud-seeds/).
+Companion to the interactive [Periodic Table of Cloud Seeds](https://natfleming.github.io/cloud-seeds/). New to the subject? Start with the plain-language [beginner's guide](https://natfleming.github.io/cloud-seeds/beginners-guide.html).
 
 ## A dry field and a single match
 

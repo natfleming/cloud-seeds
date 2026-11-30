@@ -2,7 +2,7 @@
 
 **Created by Natalie M. Fleming · © 2026 · [CC BY 4.0](LICENSE)**
 
-**Explore it live: https://natfleming.github.io/cloud-seeds/** · **Read the [field guide](https://natfleming.github.io/cloud-seeds/field-guide.html)**
+**Explore it live: https://natfleming.github.io/cloud-seeds/** · **New to this? Start with the [beginner's guide](https://natfleming.github.io/cloud-seeds/beginners-guide.html)** · **Full [field guide](https://natfleming.github.io/cloud-seeds/field-guide.html)**
 
 ![Periodic Table of Cloud Seeds](media/poster-wide.png)
 
@@ -69,6 +69,7 @@ Morris and colleagues propose a bioprecipitation feedback: vegetation releases i
 | File | Contents |
 | --- | --- |
 | `index.html` | The interactive Periodic Table of Cloud Seeds (one self-contained page) |
+| `beginners-guide.html` / `docs/beginners-guide.md` | **The beginner's guide:** the whole story in plain language, no formulas |
 | `field-guide.html` / `docs/field-guide.md` | **The field guide** (web page / editable text): the full plain-language write-up, from first principles to the measurements behind every number |
 | `data/particles.csv` | Every particle's onset temperature, κ, description and sources, for spreadsheets |
 | `data/particles.json` | The same data for code |
