@@ -60,19 +60,23 @@ A cloud forms in two steps that need different kinds of particle: first vapor co
 
 Pure water vapor will hardly condense on its own; it needs a surface. Rising air cools until it is slightly supersaturated, typically 0.1 to 1 % above saturation, and vapor condenses onto aerosol particles called cloud condensation nuclei (CCN). A particle that dissolves lowers the vapor pressure over its droplet (the solute or Raoult effect), while the droplet's curvature raises it (the Kelvin effect). The balance sets a critical supersaturation: above it the droplet grows freely into a cloud droplet.
 
-Petters and Kreidenweis (2007) folded all of a particle's chemistry into one hygroscopicity parameter, κ. Water activity of the solution droplet is
+Petters and Kreidenweis (2007) folded all of a particle's chemistry into one hygroscopicity parameter, κ. Water activity $a_w$ of the solution droplet is
 
-```latex
+```math
 \frac{1}{a_w} = 1 + \kappa \, \frac{V_s}{V_w}
 ```
 
-where V\_s and V\_w are the volumes of dry solute and water. Combined with the Kelvin term, the critical supersaturation for a dry particle of diameter D is approximately
+where $V_s$ and $V_w$ are the volumes of dry solute and water. Combined with the Kelvin term, the critical supersaturation for a dry particle of diameter $D$ is approximately
 
-```latex
-S_c \approx \exp\left(\sqrt{\frac{4A^3}{27\,\kappa\, D^3}}\right) - 1, \qquad A = \frac{4\,\sigma_w M_w}{R\,T\,\rho_w}
+```math
+S_c \approx \exp\left(\sqrt{\frac{4A^3}{27\,\kappa\, D^3}}\right) - 1
 ```
 
-with σ\_w the surface tension of water, M\_w its molar mass, ρ\_w its density, R the gas constant and T the temperature. Their review gives κ between 0.5 and 1.4 for highly CCN-active salts, 0.01 to 0.5 for organics, and 0 for nonhygroscopic material. A 100 nm ammonium sulfate particle (κ 0.61) activates at about 0.15 % supersaturation at 25 °C; a 100 nm quartz grain (κ about 0.001) would need several percent, far above what real clouds reach.
+```math
+A = \frac{4\,\sigma_w M_w}{R\,T\,\rho_w}
+```
+
+with $\sigma_w$ the surface tension of water, $M_w$ its molar mass, $\rho_w$ its density, $R$ the gas constant and $T$ the temperature. Their review gives κ between 0.5 and 1.4 for highly CCN-active salts, 0.01 to 0.5 for organics, and 0 for nonhygroscopic material. A 100 nm ammonium sulfate particle (κ 0.61) activates at about 0.15 % supersaturation at 25 °C; a 100 nm quartz grain (κ about 0.001) would need several percent, far above what real clouds reach.
 
 ### Step two: ice and the onset temperature
 
@@ -90,7 +94,7 @@ Two quantities describe a particle type's ice-making skill:
 - **Onset temperature**: the warmest temperature at which a measurable fraction of droplets containing the particle freezes. It sets the tile's row.
 - **Ice-nucleation active site density, nₛ**: the number of ice-active sites per unit surface area at a given temperature. If each particle has surface area A, the fraction of droplets frozen at temperature T follows
 
-```latex
+```math
 f_{\text{ice}}(T) = 1 - \exp\left(-n_s(T)\,A\right)
 ```
 

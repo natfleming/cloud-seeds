@@ -1,6 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Cloud Seeds: A Field Guide to the Particles That Make Rain and Snow · Natalie M. Fleming</title><meta name="author" content="Natalie M. Fleming">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  if(window.renderMathInElement){renderMathInElement(document.body,{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}]});}
+});
+</script>
 <style>
 :root{color-scheme:light dark;--ink:light-dark(#16181d,#e9ecf1);--mute:light-dark(#5b6170,#a3a9b6);--bg:light-dark(#fff,#111318);--panel:light-dark(#f3f5f8,#1b1e25);--line:light-dark(#dfe3ea,#2b2f38);--wet:light-dark(#1864ab,#4dabf7)}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -8,7 +16,7 @@ main{max-width:760px;margin:0 auto;padding:28px 18px 60px}
 h1{font-size:clamp(28px,6vw,42px);line-height:1.15;margin:0 0 10px}h2{font-size:24px;margin:38px 0 10px;padding-top:12px;border-top:1px solid var(--line)}h3{font-size:19px;margin:24px 0 6px}
 a{color:var(--wet)}img{max-width:100%;height:auto;border-radius:10px}
 table{border-collapse:collapse;width:100%;font-size:15px;display:block;overflow-x:auto}th,td{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}th{background:var(--panel)}
-code{background:var(--panel);padding:1px 4px;border-radius:4px}pre{overflow-x:auto;background:var(--panel);padding:10px;border-radius:8px}
+.math{overflow-x:auto;margin:14px 0;font-size:1.1em}
 .back{display:inline-block;margin-bottom:18px;font-weight:600;text-decoration:none;border:1px solid var(--wet);border-radius:999px;padding:5px 12px}
 </style></head><body><main>
 <a class="back" href="./">← Periodic Table of Cloud Seeds</a>
@@ -58,13 +66,12 @@ code{background:var(--panel);padding:1px 4px;border-radius:4px}pre{overflow-x:au
 <p>A cloud forms in two steps that need different kinds of particle: first vapor condenses into liquid droplets, then a few droplets freeze. The droplet step is governed by how strongly a particle attracts water (κ); the ice step by how well its surface mimics an ice crystal (the onset temperature and the ice-site density, nₛ).</p>
 <h3>Step one: droplets and κ</h3>
 <p>Pure water vapor will hardly condense on its own; it needs a surface. Rising air cools until it is slightly supersaturated, typically 0.1 to 1 % above saturation, and vapor condenses onto aerosol particles called cloud condensation nuclei (CCN). A particle that dissolves lowers the vapor pressure over its droplet (the solute or Raoult effect), while the droplet's curvature raises it (the Kelvin effect). The balance sets a critical supersaturation: above it the droplet grows freely into a cloud droplet.</p>
-<p>Petters and Kreidenweis (2007) folded all of a particle's chemistry into one hygroscopicity parameter, κ. Water activity of the solution droplet is</p>
-<p><code>latex
-\frac{1}{a_w} = 1 + \kappa \, \frac{V_s}{V_w}</code></p>
-<p>where V_s and V_w are the volumes of dry solute and water. Combined with the Kelvin term, the critical supersaturation for a dry particle of diameter D is approximately</p>
-<p><code>latex
-S_c \approx \exp\left(\sqrt{\frac{4A^3}{27\,\kappa\, D^3}}\right) - 1, \qquad A = \frac{4\,\sigma_w M_w}{R\,T\,\rho_w}</code></p>
-<p>with σ_w the surface tension of water, M_w its molar mass, ρ_w its density, R the gas constant and T the temperature. Their review gives κ between 0.5 and 1.4 for highly CCN-active salts, 0.01 to 0.5 for organics, and 0 for nonhygroscopic material. A 100 nm ammonium sulfate particle (κ 0.61) activates at about 0.15 % supersaturation at 25 °C; a 100 nm quartz grain (κ about 0.001) would need several percent, far above what real clouds reach.</p>
+<p>Petters and Kreidenweis (2007) folded all of a particle's chemistry into one hygroscopicity parameter, κ. Water activity \(a_w\) of the solution droplet is</p>
+<div class="math">\[\frac{1}{a_w} = 1 + \kappa \, \frac{V_s}{V_w}\]</div>
+<p>where \(V_s\) and \(V_w\) are the volumes of dry solute and water. Combined with the Kelvin term, the critical supersaturation for a dry particle of diameter \(D\) is approximately</p>
+<div class="math">\[S_c \approx \exp\left(\sqrt{\frac{4A^3}{27\,\kappa\, D^3}}\right) - 1\]</div>
+<div class="math">\[A = \frac{4\,\sigma_w M_w}{R\,T\,\rho_w}\]</div>
+<p>with \(\sigma_w\) the surface tension of water, \(M_w\) its molar mass, \(\rho_w\) its density, \(R\) the gas constant and \(T\) the temperature. Their review gives κ between 0.5 and 1.4 for highly CCN-active salts, 0.01 to 0.5 for organics, and 0 for nonhygroscopic material. A 100 nm ammonium sulfate particle (κ 0.61) activates at about 0.15 % supersaturation at 25 °C; a 100 nm quartz grain (κ about 0.001) would need several percent, far above what real clouds reach.</p>
 <h3>Step two: ice and the onset temperature</h3>
 <p>Liquid cloud water stays liquid well below 0 °C. Small droplets supercool, and pure droplets freeze spontaneously (homogeneous freezing) only near −38 °C. Between 0 and −38 °C, ice needs a template: an ice-nucleating particle (INP, a rain and snow seed) whose surface holds water molecules in an ice-like arrangement long enough for a stable ice embryo to form (heterogeneous nucleation).</p>
 <p>INPs (rain and snow seeds) act through several pathways:</p>
@@ -79,8 +86,7 @@ S_c \approx \exp\left(\sqrt{\frac{4A^3}{27\,\kappa\, D^3}}\right) - 1, \qquad A 
 <li><strong>Onset temperature</strong>: the warmest temperature at which a measurable fraction of droplets containing the particle freezes. It sets the tile's row.</li>
 <li><strong>Ice-nucleation active site density, nₛ</strong>: the number of ice-active sites per unit surface area at a given temperature. If each particle has surface area A, the fraction of droplets frozen at temperature T follows</li>
 </ul>
-<p><code>latex
-f_{\text{ice}}(T) = 1 - \exp\left(-n_s(T)\,A\right)</code></p>
+<div class="math">\[f_{\text{ice}}(T) = 1 - \exp\left(-n_s(T)\,A\right)\]</div>
 <p>nₛ lets scientists compare a bacterium, a pollen grain and a dust grain fairly, and it is the y-axis of the Murray et al. (2012) chart this project rebuilt.</p>
 <h3>Why the two skills rarely overlap</h3>
 <p>A dissolving salt is excellent for droplets, but dissolving erases the solid surface that ice would need as a template. A good ice template must stay solid and present a surface that matches ice: K-feldspar's surface defects, the repeating protein arrays on a bacterium's outer membrane, the crystal faces of silver iodide. Those surfaces usually repel or merely wet water, giving low κ. The result is the table's central pattern: high κ at the bottom row, warm ice onsets at the top, and very few particles strong in both.</p>
