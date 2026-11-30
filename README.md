@@ -2,6 +2,8 @@
 
 **Created by Natalie M. Fleming · © 2026 · [CC BY 4.0](LICENSE)**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24697825.svg)](https://doi.org/10.5281/zenodo.24697825)
+
 **Explore it live: https://natfleming.github.io/cloud-seeds/** · **New to this? Start with the [beginner's guide](https://natfleming.github.io/cloud-seeds/beginners-guide.html)** · **Full [field guide](https://natfleming.github.io/cloud-seeds/field-guide.html)**
 
 ![Atmospheric Periodic Table of Cloud Seeds](media/poster-wide.png)
@@ -125,7 +127,9 @@ This project is independent; credit here honours their published work. Every val
 
 ## How to cite
 
-> Fleming, N. M. (2026). *Atmospheric Periodic Table of Cloud Seeds.* https://github.com/natfleming/cloud-seeds
+> Fleming, N. M. (2026). *Atmospheric Periodic Table of Cloud Seeds* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24697826
+
+That DOI points to version 1.0.0. To cite all versions, or whichever is newest, use the concept DOI: https://doi.org/10.5281/zenodo.24697825
 
 GitHub's **"Cite this repository"** button gives the same citation in APA and BibTeX.
 

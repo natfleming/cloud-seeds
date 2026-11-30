@@ -152,3 +152,5 @@ The Atmospheric Periodic Table of Cloud Seeds borrows the look of the chemistry 
 This guide simplifies the full [field guide](https://natfleming.github.io/cloud-seeds/field-guide.html), which lists every source. Key studies behind the ideas here include Murray and colleagues' 2012 review of ice-making particles; Cindy E. Morris, David C. Sands and colleagues on bioprecipitation and *Pseudomonas syringae*; Bigg, Soubeyrand and Morris on the 20-day after-rain effect; Hassett, Fischer and Money on mushroom spores as droplet seeds; Petters and Kreidenweis on kappa; DeMott and colleagues on counting ice seeds; Rosenfeld on pollution and rain; Kinney and colleagues on pollen; and the 2025 Indicators of Global Climate Change report on warming rates. This project is independent; credit here honours their published work.
 
 Compiled with AI assistance and checked against the cited sources.
+
+**How to cite.** *Fleming, N. M. (2026). Atmospheric Periodic Table of Cloud Seeds* (Version 1.0.0) [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.24697826](https://doi.org/10.5281/zenodo.24697826)

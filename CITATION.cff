@@ -5,7 +5,16 @@ type: dataset
 authors:
   - family-names: Fleming
     given-names: Natalie M.
+version: "1.0.0"
+doi: 10.5281/zenodo.24697825
 date-released: 2026-11-30
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24697825
+    description: "Concept DOI, all versions"
+  - type: doi
+    value: 10.5281/zenodo.24697826
+    description: "Version 1.0.0"
 license: CC-BY-4.0
 repository-code: "https://github.com/natfleming/cloud-seeds"
 url: "https://natfleming.github.io/cloud-seeds/"

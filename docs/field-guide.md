@@ -605,4 +605,4 @@ This project is independent; credit here honours their published work.
 
 ## How to cite
 
-The Atmospheric Periodic Table of Cloud Seeds and this field guide were created by Natalie M. Fleming, © 2026. Values are compiled from the published studies listed above. Cite as: *Fleming, N. M. (2026). Atmospheric Periodic Table of Cloud Seeds: A Field Guide to the Particles That Make Rain and Snow.*
+The Atmospheric Periodic Table of Cloud Seeds and this field guide were created by Natalie M. Fleming, © 2026. Values are compiled from the published studies listed above. Cite as: *Fleming, N. M. (2026). Atmospheric Periodic Table of Cloud Seeds* (Version 1.0.0) [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.24697826](https://doi.org/10.5281/zenodo.24697826). For the newest version, use [https://doi.org/10.5281/zenodo.24697825](https://doi.org/10.5281/zenodo.24697825).
