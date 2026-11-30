@@ -20,7 +20,7 @@ Like a fire, it takes both: primed conditions and a spark. A dry field with no m
 
 ## The point in brief
 
-**Two kinds of cloud seed.** This guide uses *cloud seed* for any particle that helps water form a cloud or precipitation, *droplet seed* for a cloud condensation nucleus (CCN), the particle vapor condenses on, and *ice seed* for an ice-nucleating particle (INP), the rarer particle that freezes a supercooled droplet. The same particle can be both, with very different skill at each: sea salt is an excellent CCN and a poor INP, while ice-active bacteria are strong INPs that pull in water only weakly (low κ), although their large size still lets them form droplets. The table ranks ice-seed strength by temperature; its blue bar shows droplet-seed strength (κ).
+**Two kinds of cloud seed.** This guide uses *cloud seed* for any particle that helps water form a cloud or precipitation, *droplet seed* for a cloud condensation nucleus (CCN), the particle vapor condenses on, and *ice seed* for an ice-nucleating particle (INP), the rarer particle that catalyzes the freezing of a supercooled droplet. Ice nucleation is catalysis in the physical sense: the particle's surface lowers the energy barrier to forming a stable ice embryo, so freezing starts warmer than it would on its own. Morris and colleagues put it plainly: ice-active bacteria "catalyze the freezing of supercooled water at temperatures as warm as −1 °C" ([Morris, Georgakopoulos & Sands 2004](https://doi.org/10.1051/jp4:2004121004)). The same particle can be both, with very different skill at each: sea salt is an excellent CCN and a poor INP, while ice-active bacteria are strong INPs that pull in water only weakly (low κ), although their large size still lets them form droplets. The table ranks ice-seed strength by temperature; its blue bar shows droplet-seed strength (κ).
 
 **Clouds are built on scaffolding.** A cloud is far more than pure water. Even a clear blue sky is full of water: invisible water vapor that has yet to condense into a cloud. Every cloud droplet forms around a tiny particle floating in the air: a grain of dust, a crystal of sea salt, a fleck of smoke, a bacterium, a scrap of pollen. Water vapor needs these specks to gather on, so the particles in the air are the scaffolding that every cloud is built on.
 
@@ -581,6 +581,7 @@ To contribute:
 - [Atmospheric Periodic Table of Cloud Seeds data](https://github.com/natfleming/cloud-seeds/blob/main/data/particles.csv): every value and source
 
 
+- [Morris, Georgakopoulos & Sands 2004, Ice nucleation active bacteria and their potential role in precipitation, J. Phys. IV France 121](https://doi.org/10.1051/jp4:2004121004)
 **Ocean life and cloud brightness**
 
 - [Charlson, Lovelock, Andreae & Warren 1987, Oceanic phytoplankton, atmospheric sulphur, cloud albedo and climate, Nature 326](https://doi.org/10.1038/326655a0)
@@ -593,7 +594,7 @@ To contribute:
 
 This guide stands on decades of research. A few whose work shaped it most:
 
-- **Cindy E. Morris** (INRAE), with **David C. Sands** and colleagues, who developed the bioprecipitation idea: plants and their microbes help seed the rain they live on.
+- **Cindy E. Morris** (INRAE), with **David C. Sands** and colleagues, who developed the bioprecipitation idea: plants and their microbes help seed the rain they live on, with ice-active bacteria able to catalyze the freezing of supercooled water.
 - **Benjamin J. Murray** (University of Leeds) and co-authors, whose 2012 review assembled the ice-nucleation curves rebuilt here.
 - **Nicholas P. Money**, **Maribeth O. Hassett** and **Mark W. F. Fischer**, who showed water condensing on mushroom spores and called mushrooms rainmakers.
 - **Paul Stamets**, mycologist and author, who brought the hidden work of fungi in forests to a worldwide audience.

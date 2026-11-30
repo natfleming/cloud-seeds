@@ -10,7 +10,7 @@ A plain-language companion to the interactive [Atmospheric Periodic Table of Clo
 
 Even a clear blue sky is full of water: invisible water vapor that has yet to condense into a cloud. Every cloud, every raindrop and every snowflake starts on a speck of something floating in the air: dust, salt, smoke, pollen, even bacteria. Water needs these specks twice. First it needs a speck to condense on, and that makes a cloud. Then, in most rain and snow, it needs a rarer speck to freeze on, and that makes the cloud rain or snow.
 
-Change the specks in the air, and you change what the clouds do with their water. This guide calls those specks **cloud seeds**, and they come in two kinds. **Droplet seeds** (scientists say cloud condensation nuclei, or CCN) are the specks water condenses on to make a cloud; they are common, and sea salt is the champion. **Ice seeds** (ice-nucleating particles, or INPs) are the rare specks that freeze cloud droplets so rain and snow can begin; some bacteria are the champions. One particle can be good at one job and poor at the other: sea salt is a superb droplet seed and a very weak ice seed.
+Change the specks in the air, and you change what the clouds do with their water. This guide calls those specks **cloud seeds**, and they come in two kinds. **Droplet seeds** (scientists say cloud condensation nuclei, or CCN) are the specks water condenses on to make a cloud; they are common, and sea salt is the champion. **Ice seeds** (ice-nucleating particles, or INPs) are the rare specks that *catalyze* freezing. A catalyst gets a change started that would otherwise wait: like a match in a dry field, an ice seed lets a supercooled cloud droplet turn to ice at a temperature where it would otherwise stay liquid, so rain and snow can begin. Some bacteria are the champions; plant scientist Cindy Morris and her colleagues describe them as catalyzing the freezing of supercooled water as warm as −1 °C ([Morris et al. 2004](https://doi.org/10.1051/jp4:2004121004)). One particle can be good at one job and poor at the other: sea salt is a superb droplet seed and a very weak ice seed.
 
 ## The whole journey in one picture
 
@@ -140,6 +140,7 @@ The Atmospheric Periodic Table of Cloud Seeds borrows the look of the chemistry 
 | Cloud seed | Any airborne particle that helps water form a droplet or freeze into ice |
 | Droplet seed (CCN) | A cloud condensation nucleus: a particle that water vapor condenses on to make a cloud droplet |
 | Ice seed (INP) | An ice-nucleating particle: a rare particle that makes a supercooled droplet freeze |
+| Catalyze | To get a change started that would otherwise wait; ice seeds catalyze freezing |
 | Supercooled | Liquid water colder than 0 °C that has yet to freeze |
 | Kappa (κ) | A number for how water-loving a particle is, from about 0 (water-repelling) to about 1.3 (salt) |
 | Haze | Air full of particles holding small amounts of water, too few and too small to form a real cloud or rain |
