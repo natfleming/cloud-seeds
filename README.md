@@ -44,6 +44,10 @@ This matters for cloud seeding. Silver iodide adds ice seeds to clouds; if the l
 
 Monitoring stations track CO₂ every day. Cloud seeds get a fraction of that attention. Every grey tile and missing κ value in this table is a particle still missing a comparable measurement, and a blind spot in forecasts of rain, snowpack and drought. Closing those gaps takes laboratory measurements for each one, long-term ice-nucleus monitoring downwind of farms, forests, coasts and cities, and richer particle types in weather and climate models.
 
+### A more complete list of particles
+
+The 88 particle types here are a starting point. Thousands of plant species, fungi, bacterial strains, soils, ocean microbes and human-made particles have yet to be catalogued, and each could be a cloud seed with its own temperature and season. Help grow the list by [suggesting a particle](https://github.com/natfleming/cloud-seeds/issues/new) with a published measurement.
+
 ### Every species, every landscape
 
 "Pollen" and "spores" are thousands of different cloud seeds. Pollen ice activity varies widely from one plant species to the next ([Kinney et al. 2024](https://doi.org/10.5194/bg-21-3201-2024)), yet before that study only about 30 plant species had ever had their pollen tested this way. Peach, cherry, apple and chestnut pollen, and the fungal spores of orchards and forests, could each start ice at a different temperature, and most are missing from this table.
