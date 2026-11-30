@@ -38,6 +38,10 @@ Monitoring stations track CO₂ every day. Cloud seeds get a fraction of that at
 
 The seeds over a valley come from what grows in it, and the mix changes week by week. Each orchard or forest region needs its own inventory: collect the pollen, spores, leaf litter and leaf-surface bacteria of its dominant species, measure each one's lab ice start and κ, and sample the air through the year to chart which ice seeds and droplet seeds are available when.
 
+### An idea worth testing: planting for steadier rain
+
+Morris and colleagues propose a bioprecipitation feedback: vegetation releases ice seeds, the seeds help clouds rain, and the rain feeds the vegetation. They found mounting evidence supports its plausibility ([Morris et al. 2014](https://doi.org/10.1111/gcb.12447)). That opens a hypothesis: forest and orchard regions with more diverse native plants and healthy soil fungi would release cloud seeds across more weeks of the year, which might bring milder, more regular rain and snow. A fair test would favour native species, keep crop diseases such as *Pseudomonas syringae* and *Fusarium* off the planting list, track where downwind the rain lands, and compare diversified and conventional landscapes for years.
+
 ## What's in the interactive version
 
 - A cloud-temperature slider: tiles light up as each particle becomes able to start rain or snow.
