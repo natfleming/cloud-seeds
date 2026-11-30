@@ -1,10 +1,10 @@
-# Periodic Table of Cloud Seeds
+# Atmospheric Periodic Table of Cloud Seeds
 
 **Created by Natalie M. Fleming · © 2026 · [CC BY 4.0](LICENSE)**
 
 **Explore it live: https://natfleming.github.io/cloud-seeds/** · **New to this? Start with the [beginner's guide](https://natfleming.github.io/cloud-seeds/beginners-guide.html)** · **Full [field guide](https://natfleming.github.io/cloud-seeds/field-guide.html)**
 
-![Periodic Table of Cloud Seeds](media/poster-wide.png)
+![Atmospheric Periodic Table of Cloud Seeds](media/poster-wide.png)
 
 Every cloud droplet forms on a tiny airborne particle, so the particles in the air are the scaffolding clouds are built on. Rain and snow take two steps:
 
@@ -13,7 +13,7 @@ Rain can also form without ice, when droplets in warm clouds bump together and m
 1. **Condense.** Water vapor collects on a particle the way a cold soda can beads with water on a humid day. Water-loving particles such as sea salt do this best.
 2. **Freeze and fall.** A rare few particles freeze those supercooled droplets. The ice grows heavy and falls as snow, or melts into rain on the way down.
 
-The **Periodic Table of Cloud Seeds** arranges 88 kinds of airborne particle by the second step: the warmest temperature at which each one starts freezing cloud droplets. In lab tests, some bacteria start ice near −2 °C. Mineral dust waits until about −15 to −25 °C. Sea salt freezes droplets only in cirrus cold, below −38 °C. (It lists cloud-seeding particles, not chemical elements.)
+The **Atmospheric Periodic Table of Cloud Seeds** arranges 88 kinds of airborne particle by the second step: the warmest temperature at which each one starts freezing cloud droplets. In lab tests, some bacteria start ice near −2 °C. Mineral dust waits until about −15 to −25 °C. Sea salt freezes droplets only in cirrus cold, below −38 °C. (It lists cloud-seeding particles, not chemical elements.)
 
 - **Rows** are temperature bands, from warmest to coldest onset.
 - **Columns** are particle families: bacteria, fungi and lichen, pollen and plant, ocean, soil and desert dust, pure minerals, volcanic, combustion and human-made, salts and secondary.
@@ -93,7 +93,7 @@ Morris and colleagues propose a bioprecipitation feedback: vegetation releases i
 
 | File | Contents |
 | --- | --- |
-| `index.html` | The interactive Periodic Table of Cloud Seeds (one self-contained page) |
+| `index.html` | The interactive Atmospheric Periodic Table of Cloud Seeds (one self-contained page) |
 | `beginners-guide.html` / `docs/beginners-guide.md` | **The beginner's guide:** the whole story in plain language, no formulas |
 | `field-guide.html` / `docs/field-guide.md` | **The field guide** (web page / editable text): the full plain-language write-up, from first principles to the measurements behind every number |
 | `data/particles.csv` | Every particle's onset temperature, κ, description and sources, for spreadsheets |
@@ -119,7 +119,7 @@ This project is independent; credit here honours their published work. Every val
 
 ## How to cite
 
-> Fleming, N. M. (2026). *Periodic Table of Cloud Seeds.* https://github.com/natfleming/cloud-seeds
+> Fleming, N. M. (2026). *Atmospheric Periodic Table of Cloud Seeds.* https://github.com/natfleming/cloud-seeds
 
 GitHub's **"Cite this repository"** button gives the same citation in APA and BibTeX.
 

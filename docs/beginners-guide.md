@@ -2,7 +2,7 @@
 
 **By Natalie M. Fleming** · November 30, 2026 · © 2026 Natalie M. Fleming, [CC BY 4.0](../LICENSE)
 
-A plain-language companion to the interactive [Periodic Table of Cloud Seeds](https://natfleming.github.io/cloud-seeds/). For the full scientific version, with formulas and every source, see the [field guide](https://natfleming.github.io/cloud-seeds/field-guide.html).
+A plain-language companion to the interactive [Atmospheric Periodic Table of Cloud Seeds](https://natfleming.github.io/cloud-seeds/). For the full scientific version, with formulas and every source, see the [field guide](https://natfleming.github.io/cloud-seeds/field-guide.html).
 
 ## The big idea in 30 seconds
 
@@ -54,7 +54,7 @@ There is also a second way to make rain that skips ice entirely. In warm clouds,
 
 ## Meet the cloud seeds
 
-The Periodic Table of Cloud Seeds sorts 88 kinds of particle into nine families. Here is each family in a sentence or two.
+The Atmospheric Periodic Table of Cloud Seeds sorts 88 kinds of particle into nine families. Here is each family in a sentence or two.
 
 - **Bacteria.** The warmest ice makers known. Some, like *Pseudomonas syringae*, which lives on leaves, carry special proteins that hold water in an ice-like pattern and can start ice near −2 °C. It turns up in rain, snow, streams and lakes all year.
 - **Fungi and lichens.** Some fungi and many lichens make ice almost as warmly as bacteria, often through tiny protein fragments that wash off them. Mushroom spores are excellent droplet seeds but weak ice seeds.
@@ -104,7 +104,7 @@ It points to a testable idea: **hail may grow where two kinds of cloud seed coll
 
 ## What we still need to learn
 
-- **A more complete list of particles.** The Periodic Table of Cloud Seeds holds 88 kinds of particle, and that is only a start. Thousands of plant species, fungi, bacterial strains, soils, ocean microbes and human-made particles have yet to be catalogued, and each could be a cloud seed with its own temperature and its own season. The list needs to grow, species by species and place by place.
+- **A more complete list of particles.** The Atmospheric Periodic Table of Cloud Seeds holds 88 kinds of particle, and that is only a start. Thousands of plant species, fungi, bacterial strains, soils, ocean microbes and human-made particles have yet to be catalogued, and each could be a cloud seed with its own temperature and its own season. The list needs to grow, species by species and place by place.
 - **Fungal spores, especially.** Fungi release enormous numbers of spores, and a year of measurements in the Finnish sub-Arctic found that most of the ice seeds active at warmer temperatures there were probably fungal spores. Yet the same study found that only a small fraction of the fungi floating in that air had ever been tested for ice-making. Tested fungi range from strong ice seeds near −3.5 °C to almost none at all, so each kind needs its own measurement.
 - **Missing measurements.** Several particles on the table still need a comparable lab value for when they start ice, and many need a kappa value.
 - **Every species is different.** "Pollen" and "spores" are really thousands of different cloud seeds. Before 2024, the pollen of only about 30 plant species had been tested this way. Orchard and forest species such as peach, cherry, apple and chestnut, and the fungi that live among them, still need their own measurements.
@@ -114,9 +114,9 @@ It points to a testable idea: **hail may grow where two kinds of cloud seed coll
 - **How we water, a trade-off worth studying.** Ice-making bacteria such as *Pseudomonas syringae* multiply on wet leaves, and fields watered by overhead sprinklers carry larger leaf-bacteria populations than fields watered at the base. In principle, wetting whole trees and plants could raise the number of natural ice seeds a farm or orchard releases. The catch is real: many of these bacteria are crop diseases that spread with leaf wetness, which is exactly why growers water at the base, and the same bacteria cause frost damage to fruit trees such as pear, almond, apple and cherry. Sprinklers also lose more water to evaporation. Any test would need to weigh rain-seeding gains against disease, frost and water costs.
 - **Planting for steadier rain, an idea worth testing.** If landscapes help seed their own rain, then forests and orchards with a wider variety of native plants and healthy soil fungi might release cloud seeds over more weeks of the year, and perhaps bring gentler, more regular rain. A fair test would use native species, keep crop diseases off the planting list, and compare different landscapes for years.
 
-## How to read the Periodic Table of Cloud Seeds
+## How to read the Atmospheric Periodic Table of Cloud Seeds
 
-The Periodic Table of Cloud Seeds borrows the look of the chemistry periodic table, but it lists particles, not chemical elements.
+The Atmospheric Periodic Table of Cloud Seeds borrows the look of the chemistry periodic table, but it lists particles, not chemical elements.
 
 - **Rows** are temperature bands. The top row holds particles that started ice at the warmest temperatures, 0 to −5 °C; lower rows need colder clouds.
 - **Columns** are the nine families.

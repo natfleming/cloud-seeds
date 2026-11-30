@@ -2,7 +2,7 @@
 
 **By Natalie M. Fleming** · November 30, 2026 · © 2026 Natalie M. Fleming, [CC BY 4.0](../LICENSE)
 
-Companion to the interactive [Periodic Table of Cloud Seeds](https://natfleming.github.io/cloud-seeds/). New to the subject? Start with the plain-language [beginner's guide](https://natfleming.github.io/cloud-seeds/beginners-guide.html).
+Companion to the interactive [Atmospheric Periodic Table of Cloud Seeds](https://natfleming.github.io/cloud-seeds/). New to the subject? Start with the plain-language [beginner's guide](https://natfleming.github.io/cloud-seeds/beginners-guide.html).
 
 ## A dry field and a single match
 
@@ -29,7 +29,7 @@ Rain and snow come from two steps, and each step needs its own kind of scaffoldi
 
 Most clouds finish step one. Far fewer finish step two, and most clouds evaporate without ever raining.
 
-A cloud that finishes step one and stalls before step two can look heavy and still fade away. Its water is split among so many tiny droplets that none grows big enough to fall, and with no particle to start freezing, it can stay liquid far below 0 °C until it evaporates. The temperature at which a particle starts freezing is therefore the warmest temperature at which it can open the ice route to rain or snow. Treat it as a property of the particle, a lower limit on what a cloud needs; whether a real cloud rains also depends on its depth, updrafts, moisture and how many seeds it holds. That single number is what this guide and the Periodic Table of Cloud Seeds are about. (The Periodic Table of Cloud Seeds arranges airborne particles the way the chemistry periodic table arranges elements; it is a different chart and lists no chemical elements.)
+A cloud that finishes step one and stalls before step two can look heavy and still fade away. Its water is split among so many tiny droplets that none grows big enough to fall, and with no particle to start freezing, it can stay liquid far below 0 °C until it evaporates. The temperature at which a particle starts freezing is therefore the warmest temperature at which it can open the ice route to rain or snow. Treat it as a property of the particle, a lower limit on what a cloud needs; whether a real cloud rains also depends on its depth, updrafts, moisture and how many seeds it holds. That single number is what this guide and the Atmospheric Periodic Table of Cloud Seeds are about. (The Atmospheric Periodic Table of Cloud Seeds arranges airborne particles the way the chemistry periodic table arranges elements; it is a different chart and lists no chemical elements.)
 
 Every raindrop and snowflake starts on a speck of airborne material, and the specks that can start ice at the warmest temperatures are biological material: living cells, but also dead cells, detached fragments and single molecules. The warmer a particle freezes cloud water, the sooner and lower a cloud can make precipitation. A plant bacterium, *Pseudomonas syringae*, turns supercooled cloud water to ice near −2 °C. Desert dust needs about −12 °C or colder, soot about −35 °C, and sea salt waits for the deep cold of cirrus clouds below −38 °C.
 
@@ -46,9 +46,9 @@ Five findings carry the rest of this guide:
 4. **The best droplet makers are the worst ice makers.** Salts and sulfates carry the highest κ and freeze only by homogeneous freezing.
 5. **Large gaps remain.** Of 88 particle types catalogued here, 8 still need a measured ice-onset temperature and 26 need a measured κ: we found no comparable published value for them yet. The [data file](https://github.com/natfleming/cloud-seeds/blob/main/data/particles.csv) invites researchers to fill them.
 
-The companion [Periodic Table of Cloud Seeds](https://natfleming.github.io/cloud-seeds/) shows all 88 particles on one interactive chart, plus a week-by-week calendar of biological rainmakers for both hemispheres. The sections below expand each point, from first principles to the measurements behind every number.
+The companion [Atmospheric Periodic Table of Cloud Seeds](https://natfleming.github.io/cloud-seeds/) shows all 88 particles on one interactive chart, plus a week-by-week calendar of biological rainmakers for both hemispheres. The sections below expand each point, from first principles to the measurements behind every number.
 
-## How to read the Periodic Table of Cloud Seeds
+## How to read the Atmospheric Periodic Table of Cloud Seeds
 
 *In plain words: each tile is one kind of particle, placed by how warm it can start ice. The details below explain each part of a tile.*
 
@@ -168,13 +168,13 @@ The two effects are measured differently, so the comparison needs care:
 - **Aerosols** change clouds, and their combined effect partly offsets greenhouse warming. The IPCC Sixth Assessment puts net aerosol effective radiative forcing at −1.3 W m⁻² (range −2.0 to −0.6) for 1750 to 2014, and aerosols are the primary source of uncertainty in total climate forcing.
 - **Ice-nucleating particles** are one of the least constrained pieces of that aerosol effect. Their concentrations vary by orders of magnitude at any one temperature, and most climate models still represent them with a few dust and sea-spray formulas.
 
-The honest conclusion: particles do not outweigh CO₂ as the driver of long-term global warming, but they control where, when and how clouds release water, and they carry the largest uncertainty in how much warming CO₂ has produced so far. For rainfall, drought, snowpack and cloud brightness at regional scales, the particle question can matter as much as the greenhouse question, and it is far less settled. CO₂ sets the temperature trend; particles help decide what clouds do with the water that warming puts in the air. Monitoring stations track CO₂ every day, while cloud seeds get a fraction of that attention: every grey tile on the Periodic Table of Cloud Seeds is a particle still waiting for its first published measurement, and a blind spot in forecasts of rain, snowpack and drought. Closing those gaps takes laboratory measurements for each one, long-term ice-nucleus monitoring downwind of farms, forests, coasts and cities, and richer particle types in weather and climate models.
+The honest conclusion: particles do not outweigh CO₂ as the driver of long-term global warming, but they control where, when and how clouds release water, and they carry the largest uncertainty in how much warming CO₂ has produced so far. For rainfall, drought, snowpack and cloud brightness at regional scales, the particle question can matter as much as the greenhouse question, and it is far less settled. CO₂ sets the temperature trend; particles help decide what clouds do with the water that warming puts in the air. Monitoring stations track CO₂ every day, while cloud seeds get a fraction of that attention: every grey tile on the Atmospheric Periodic Table of Cloud Seeds is a particle still waiting for its first published measurement, and a blind spot in forecasts of rain, snowpack and drought. Closing those gaps takes laboratory measurements for each one, long-term ice-nucleus monitoring downwind of farms, forests, coasts and cities, and richer particle types in weather and climate models.
 
 ## Family by family
 
 *In plain words: here is what each group of particles does, starting with a one-line summary and then the evidence.*
 
-Each family below opens with its one-line verdict, then the evidence. Every value appears on the Periodic Table of Cloud Seeds and, with its source, in the [data file](https://github.com/natfleming/cloud-seeds/blob/main/data/particles.csv).
+Each family below opens with its one-line verdict, then the evidence. Every value appears on the Atmospheric Periodic Table of Cloud Seeds and, with its source, in the [data file](https://github.com/natfleming/cloud-seeds/blob/main/data/particles.csv).
 
 ### Bacteria: the warmest ice makers known
 
@@ -278,7 +278,7 @@ This is the chart Cindy Morris presents from Murray et al. (2012). The original 
 
 *In plain words: this turns the chart into something easier to picture, how many particles out of a million freeze a droplet.*
 
-nₛ describes surfaces; clouds count particles. The [Periodic Table of Cloud Seeds](https://natfleming.github.io/cloud-seeds/) converts both into parts per million: of every million particles of a type, how many freeze a droplet at a given temperature. Natural *P*seudomonas strains in a cloud chamber reached about 100 ppm (1 cell in 10,000) between −7 and −11 °C (Möhler et al. 2008); the most active laboratory samples start near −2 °C. A 1 µm grain of K-feldspar or desert dust reaches 100 ppm only near −16 °C, and then climbs much faster.
+nₛ describes surfaces; clouds count particles. The [Atmospheric Periodic Table of Cloud Seeds](https://natfleming.github.io/cloud-seeds/) converts both into parts per million: of every million particles of a type, how many freeze a droplet at a given temperature. Natural *P*seudomonas strains in a cloud chamber reached about 100 ppm (1 cell in 10,000) between −7 and −11 °C (Möhler et al. 2008); the most active laboratory samples start near −2 °C. A 1 µm grain of K-feldspar or desert dust reaches 100 ppm only near −16 °C, and then climbs much faster.
 
 ### Why scarcity limits biology's global share
 
@@ -294,7 +294,7 @@ The local picture differs sharply. In fresh snow, ice-active bacteria detected b
 
 Biological ice seeds follow the growing season: at mid-latitudes they rise from early spring, peak in summer and early autumn, and fall to a winter minimum. The Southern Hemisphere runs the same cycle about six months later.
 
-The [Periodic Table of Cloud Seeds](https://natfleming.github.io/cloud-seeds/) carries a week-by-week calendar of 24 biological ice makers, with a Northern/Southern Hemisphere switch, a marker for the current week, and each row labelled with its ice-onset temperature. Read down any week to see which warm-onset seeds are available.
+The [Atmospheric Periodic Table of Cloud Seeds](https://natfleming.github.io/cloud-seeds/) carries a week-by-week calendar of 24 biological ice makers, with a Northern/Southern Hemisphere switch, a marker for the current week, and each row labelled with its ice-onset temperature. Read down any week to see which warm-onset seeds are available.
 
 ### The Northern Hemisphere year in four stages
 
@@ -445,7 +445,7 @@ To contribute:
 1. Open the [data file](https://github.com/natfleming/cloud-seeds/blob/main/data/particles.csv) and find a particle marked "needs measurement", or one that is missing.
 2. Find the onset temperature, the temperature at which most droplets froze, and κ where known.
 3. [Open an issue](https://github.com/natfleming/cloud-seeds/issues/new) with the value, the paper or DOI, the figure or table it comes from, the instrument and the droplet size.
-4. Reviewed values move onto the Periodic Table of Cloud Seeds, with credit to the contributor.
+4. Reviewed values move onto the Atmospheric Periodic Table of Cloud Seeds, with credit to the contributor.
 
 ## Glossary
 
@@ -565,8 +565,8 @@ To contribute:
 
 **Companion tools**
 
-- [Periodic Table of Cloud Seeds](https://natfleming.github.io/cloud-seeds/): interactive table and charts
-- [Periodic Table of Cloud Seeds data](https://github.com/natfleming/cloud-seeds/blob/main/data/particles.csv): every value and source
+- [Atmospheric Periodic Table of Cloud Seeds](https://natfleming.github.io/cloud-seeds/): interactive table and charts
+- [Atmospheric Periodic Table of Cloud Seeds data](https://github.com/natfleming/cloud-seeds/blob/main/data/particles.csv): every value and source
 
 ## The people behind the science
 
@@ -583,4 +583,4 @@ This project is independent; credit here honours their published work.
 
 ## How to cite
 
-The Periodic Table of Cloud Seeds and this field guide were created by Natalie M. Fleming, © 2026. Values are compiled from the published studies listed above. Cite as: *Fleming, N. M. (2026). Periodic Table of Cloud Seeds: A Field Guide to the Particles That Make Rain and Snow.*
+The Atmospheric Periodic Table of Cloud Seeds and this field guide were created by Natalie M. Fleming, © 2026. Values are compiled from the published studies listed above. Cite as: *Fleming, N. M. (2026). Atmospheric Periodic Table of Cloud Seeds: A Field Guide to the Particles That Make Rain and Snow.*
