@@ -65,6 +65,19 @@ Morris and colleagues propose a bioprecipitation feedback: vegetation releases i
 
 Eleven particles still need an ice-onset temperature and 27 need a κ value. If you know a published measurement, or have data of your own, open an [issue](https://github.com/natfleming/cloud-seeds/issues) with the value, the paper, and the figure or table it comes from. Contributors are credited by name.
 
+## The people behind the science
+
+This project stands on decades of research. A few whose work shaped it most:
+
+- **Cindy E. Morris** (INRAE), with **David C. Sands** and colleagues, who developed the bioprecipitation idea: plants and their microbes help seed the rain they live on.
+- **Benjamin J. Murray** (University of Leeds) and co-authors, whose 2012 review assembled the ice-nucleation curves rebuilt here.
+- **Nicholas P. Money**, **Maribeth O. Hassett** and **Mark W. F. Fischer**, who showed water condensing on mushroom spores and called mushrooms rainmakers.
+- **Paul Stamets**, mycologist and author, who brought the hidden work of fungi in forests to a worldwide audience.
+- **Boris Vinatzer** and colleagues, who traced how soil fungi acquired an ice-making gene from bacteria.
+- **Markus D. Petters** and **Sonia M. Kreidenweis** (the κ scale); **Corinna Hoose**, **Ottmar Möhler**, **Zamin A. Kanji** and **Paul J. DeMott** (reviews and measurements across particle types); and pioneers **Russell C. Schnell** and **Gabor Vali**, who helped discover ice-making bacteria in the 1970s.
+
+This project is independent; credit here honours their published work. Every value links to the study it came from.
+
 ## How to cite
 
 > Fleming, N. (2026). *Periodic Table of Cloud Seeds.* https://github.com/natfleming/cloud-seeds
