@@ -562,11 +562,11 @@
   "symbol": "Sc",
   "particle": "Sarocladium implicatum",
   "family": "Fungi & lichen",
-  "lab_ice_start_C": "needs measurement",
+  "lab_ice_start_C": -9,
   "most_droplets_frozen_C": "?",
   "kappa": 0.014,
   "kappa_note": "≈0.014 (spore average, derived)",
-  "description": "Sarocladium (Acremonium) implicatum, found in air samples; ice nuclei per gram comparable to Fusarium and Snomax. Onset temperature needed.",
+  "description": "Sarocladium (formerly Acremonium) implicatum, found in air samples. Its ice activity begins near −9 °C, as compiled in Kunert et al. 2019, with ice nuclei per gram comparable to Fusarium and Snomax.",
   "where_it_matters": "Grasses and soils.",
   "sources": "Kunert et al. 2019, Ice nucleation activity in the fungal genus Fusarium, Biogeosciences 16 | Review of bioaerosol hygroscopicity, China Environmental Science 40 (2020): growth factor 1.04 for fungal spores, 1.22 for bacteria at 90% RH",
   "source_links": "https://bg.copernicus.org/articles/16/4647/2019/ | https://www.sciengine.com/doi/pdfView/07E011000F724CF098535572CCC3969B"
@@ -677,16 +677,16 @@
  },
  {
   "symbol": "Rw",
-  "particle": "Ragweed pollen",
+  "particle": "Ragweed pollen (giant ragweed)",
   "family": "Pollen & plant",
-  "lab_ice_start_C": "needs measurement",
+  "lab_ice_start_C": -27,
   "most_droplets_frozen_C": "?",
   "kappa": "needs measurement",
   "kappa_note": "?",
-  "description": "Common and giant ragweed have been tested: whole grains are moderately efficient ice nuclei, sub-pollen particles weak. Species onset value still needed.",
+  "description": "Whole giant ragweed (Ambrosia trifida) grains had a mean immersion-freezing temperature of −27.0 °C, so the first droplets freeze somewhat warmer; its sub-pollen fragments were weak ice seeds (Matthews et al. 2023). Common ragweed still needs its own value.",
   "where_it_matters": "Late-summer fields across North America.",
-  "sources": "",
-  "source_links": ""
+  "sources": "Matthews, Alsante & Brooks 2023, Pollen emissions of subpollen particles and ice nucleating particles, ACS Earth Space Chem. 7",
+  "source_links": "https://doi.org/10.1021/acsearthspacechem.3c00014"
  },
  {
   "symbol": "Sb",
@@ -783,14 +783,14 @@
   "symbol": "Mg",
   "particle": "Marine gels & polysaccharides",
   "family": "Ocean",
-  "lab_ice_start_C": "needs measurement",
+  "lab_ice_start_C": -20,
   "most_droplets_frozen_C": "?",
-  "kappa": "needs measurement",
-  "kappa_note": "?",
-  "description": "Transparent exopolymer gels in the surface microlayer; candidate marine rain seed (INP). Needs measurement.",
+  "kappa": 0.1,
+  "kappa_note": "≈0.1 (xanthan gum proxy for marine hydrogels, Dawson et al. 2016)",
+  "description": "Sugary gels and polysaccharides from the sea-surface microlayer. Marine polysaccharides from fungi and protists nucleate ice and may supply much of the ice-seed population over remote oceans (ES&T 2025). Laminarin, a seaweed and algal sugar, froze 2 µL droplets at a median −20.0 °C (Bieber et al. 2024); a single onset for marine gels is still needed.",
   "where_it_matters": "Ocean surface microlayer.",
-  "sources": "",
-  "source_links": ""
+  "sources": "Polysaccharides: important constituents of ice-nucleating particles of marine origin, Environ. Sci. Technol. (2025) | Bieber et al. 2024, The presence of nanoparticles in aqueous droplets containing plant-derived biopolymers plays a role in heterogeneous ice nucleation, J. Chem. Phys. 161 | Dawson et al. 2016, Hygroscopic growth and cloud droplet activation of xanthan gum as a proxy for marine hydrogels, JGR Atmospheres 121",
+  "source_links": "https://doi.org/10.1021/acs.est.4c08014 | https://katalog.lib.cas.cz/KNAV/EdsRecord/edb,179513509 | https://doi.org/10.1002/2016JD025143"
  },
  {
   "symbol": "At",
@@ -917,10 +917,10 @@
   "most_droplets_frozen_C": "?",
   "kappa": "needs measurement",
   "kappa_note": "?",
-  "description": "Soluble sulfate mineral common in desert dust. Needs measurement.",
+  "description": "Calcium sulfate mineral common in desert dust. Lab studies rate gypsum a weak ice seed, far weaker than its dry form anhydrite (Grawe et al. 2018); a comparable onset value is still needed.",
   "where_it_matters": "Dry lake beds.",
-  "sources": "",
-  "source_links": ""
+  "sources": "Grawe et al. 2018, Coal fly ash: linking immersion freezing behavior and physicochemical particle properties, ACP 18",
+  "source_links": "https://doi.org/10.5194/acp-18-13903-2018"
  },
  {
   "symbol": "Do",

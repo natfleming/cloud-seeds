@@ -63,7 +63,7 @@ Morris and colleagues propose a bioprecipitation feedback: vegetation releases i
 
 ## Help fill the gaps
 
-Eleven particles still need an ice-onset temperature and 27 need a κ value. If you know a published measurement, or have data of your own, open an [issue](https://github.com/natfleming/cloud-seeds/issues) with the value, the paper, and the figure or table it comes from. Contributors are credited by name.
+Eight particles still need an ice-onset temperature and 26 need a κ value. If you know a published measurement, or have data of your own, open an [issue](https://github.com/natfleming/cloud-seeds/issues) with the value, the paper, and the figure or table it comes from. Contributors are credited by name.
 
 ## The people behind the science
 
