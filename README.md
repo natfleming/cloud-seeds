@@ -34,6 +34,12 @@ A cloud feels strength times numbers: ice seeds per litre of air = particles per
 
 **Too many seeds makes haze.** Crowd the air with droplet seeds, as heavy pollution or smoke does, and the cloud's water spreads across so many tiny droplets that none grows big enough to fall. Satellite images showed pollution plumes that shrank cloud droplets and suppressed rain and snow downwind of cities and industry ([Rosenfeld 2000](https://doi.org/10.1126/science.287.5459.1793)). The right mix sits in between: enough droplet seeds to build a cloud, and enough ice seeds, warm enough, to make it rain or snow.
 
+### After the rain: a 20-day echo
+
+Heavy rain wakes up the biological ice seeds. In a North American forest, airborne biological particles rose sharply during rain and tracked the ice seeds in the air ([Huffman et al. 2013](https://doi.org/10.5194/acp-13-6151-2013)), and on leaves, populations of *Pseudomonas syringae* have been seen to grow by orders of magnitude after heavy rain. Using a century of Australian records, Bigg, Soubeyrand and Morris found that ice seeds in the air, and rainfall itself, stayed higher for up to about 20 days after a day of heavy rain, fading gradually, and they point to a biological cause ([Bigg et al. 2015](https://doi.org/10.5194/acp-15-2313-2015)). Rain may, in effect, seed more rain.
+
+This matters for cloud seeding. Silver iodide adds ice seeds to clouds; if the landscape is already releasing a surge of natural ice seeds in the weeks after heavy rain, seeding decisions that ignore it work from an incomplete count. Whether that combination raises flood risk has yet to be studied, and it is worth testing by measuring natural ice seeds before and after rain wherever seeding programs operate.
+
 ### A call for research
 
 Monitoring stations track CO₂ every day. Cloud seeds get a fraction of that attention. Every grey tile and missing κ value in this table is a particle still missing a comparable measurement, and a blind spot in forecasts of rain, snowpack and drought. Closing those gaps takes laboratory measurements for each one, long-term ice-nucleus monitoring downwind of farms, forests, coasts and cities, and richer particle types in weather and climate models.
