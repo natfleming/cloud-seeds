@@ -157,6 +157,31 @@ input[type=range]:focus-visible{outline:2px solid var(--wet);outline-offset:4px;
 @media(max-width:820px){.top{grid-template-columns:minmax(0,1fr)}.hint{display:block}}
 @media(max-width:600px){.ctrl{grid-template-columns:minmax(0,1fr)}.card{grid-template-columns:minmax(0,1fr)}.big{width:130px}.axis,.row{grid-template-columns:8.5em minmax(0,1fr);gap:8px}.row .lb{font-size:13px}}
 @media(prefers-reduced-motion:reduce){.tile{transition:none}.tile:hover{transform:none}}
+
+/* LAYOUTS: laptop = wide periodic table (two tiles per cell); phone = vertical table, bands stacked, tiles wrapping */
+@media (min-width:1180px) and (max-width:2400px){
+ .wrap{max-width:min(1600px,calc(100vw - 48px))}
+ .why .lede,.top .lede{max-width:80ch}
+ .pt{width:100%;grid-template-columns:70px repeat(9,minmax(0,1fr));gap:6px}
+ .cell{flex-direction:row;flex-wrap:wrap;align-content:flex-start;gap:5px}
+ .tile{width:calc(50% - 3px);height:80px;padding:4px 6px 6px}
+ .tile .r{font-size:11px}
+ .tile .s{font-size:28px}
+ .tile .n{font-size:11px}
+ .ch{font-size:12px}
+}
+@media (min-width:1180px) and (max-width:1359px){.wrap{max-width:calc(100vw - 32px)} .pt{grid-template-columns:62px repeat(9,minmax(0,1fr));gap:4px} .cell{gap:4px} .tile{width:calc(50% - 2px);height:74px;padding:3px 4px 5px} .tile .s{font-size:24px} .tile .r,.tile .n{font-size:10px} .rl{font-size:11px}}
+@media (max-width:600px){
+ .scroll{overflow:visible}
+ .pt{width:auto;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+ .pt>div:first-child,.pt .ch{display:none}
+ .rl{grid-column:1/-1;flex-direction:row;align-items:baseline;gap:10px;padding:8px 12px;margin-top:8px}
+ .rl b{font-size:22px}
+ .cell{display:contents}
+ .tile{width:auto;height:94px}
+ .tile .s{font-size:32px}
+ .hint{display:none!important}
+}
 </style>
 </head>
 <body>
