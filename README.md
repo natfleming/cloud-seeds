@@ -8,10 +8,12 @@
 
 Every cloud droplet forms on a tiny airborne particle, so the particles in the air are the scaffolding clouds are built on. Rain and snow take two steps:
 
+Rain can also form without ice, when droplets in warm clouds bump together and merge; this table covers the ice route.
+
 1. **Condense.** Water vapor collects on a particle the way a cold soda can beads with water on a humid day. Water-loving particles such as sea salt do this best.
 2. **Freeze and fall.** A rare few particles freeze those supercooled droplets. The ice grows heavy and falls as snow, or melts into rain on the way down.
 
-The **Periodic Table of Cloud Seeds** arranges 88 kinds of airborne particle by the second step: the warmest temperature at which each one starts freezing cloud droplets. Some bacteria start ice near −2 °C. Mineral dust waits until about −15 to −25 °C. Sea salt freezes droplets only in cirrus cold, below −38 °C. (It lists cloud-seeding particles, not chemical elements.)
+The **Periodic Table of Cloud Seeds** arranges 88 kinds of airborne particle by the second step: the warmest temperature at which each one starts freezing cloud droplets. In lab tests, some bacteria start ice near −2 °C. Mineral dust waits until about −15 to −25 °C. Sea salt freezes droplets only in cirrus cold, below −38 °C. (It lists cloud-seeding particles, not chemical elements.)
 
 - **Rows** are temperature bands, from warmest to coldest onset.
 - **Columns** are particle families: bacteria, fungi and lichen, pollen and plant, ocean, soil and desert dust, pure minerals, volcanic, combustion and human-made, salts and secondary.
@@ -20,15 +22,15 @@ The **Periodic Table of Cloud Seeds** arranges 88 kinds of airborne particle by 
 
 ## Why this matters
 
-**Carbon dioxide moves the global thermostat slowly.** Human-caused warming is now climbing about 0.27 °C per decade ([Forster et al. 2026](https://doi.org/10.5194/essd-18-3889-2026)).
+**Carbon dioxide moves the global thermostat slowly.** Human-caused warming climbed about 0.27 °C per decade over 2016 to 2025 ([Forster et al. 2026](https://doi.org/10.5194/essd-18-3889-2026)).
 
-**Cloud seeds work a different dial: how water itself behaves in the sky.** The same supercooled cloud can start snowing at −2 °C on a bacterium, or hold every drop as liquid until −38 °C on sea salt. That 36-degree spread decides whether a cloud rains early, builds into a towering storm first, or drifts on and evaporates. Change the particles in the air (dust storms, wildfire smoke, harvests, pollution, pollen season) and you change where, when and how much rain and snow fall. CO₂ sets the temperature trend; particles help decide what clouds do with the water that warming puts in the air.
+**Cloud seeds work a different dial: how water itself behaves in the sky.** In lab tests, the most active bacteria start ice near −2 °C and many dusts near −15 to −25 °C, while droplets with nothing to freeze on hold out until about −38 °C. So the seeds a cloud carries help decide whether it turns to ice early, waits until it grows taller and colder, or stays liquid and drifts on. Weather decides the rest. Change the particles in the air (dust storms, wildfire smoke, harvests, pollution, pollen season) and you change where, when and how much rain and snow fall. CO₂ sets the temperature trend; particles help decide what clouds do with the water that warming puts in the air.
 
 **This is the least understood part of the climate system.** The IPCC's latest assessment names aerosols and their effects on clouds as the largest source of uncertainty in how much humans have changed Earth's energy balance. Ice-making particles are among the least measured pieces of that puzzle.
 
 ### A call for research
 
-Monitoring stations track CO₂ every day. Cloud seeds get a fraction of that attention. Every grey tile and missing κ value in this table is a particle still waiting for its first published measurement, and a blind spot in forecasts of rain, snowpack and drought. Closing those gaps takes laboratory measurements for each one, long-term ice-nucleus monitoring downwind of farms, forests, coasts and cities, and richer particle types in weather and climate models.
+Monitoring stations track CO₂ every day. Cloud seeds get a fraction of that attention. Every grey tile and missing κ value in this table is a particle still missing a comparable measurement, and a blind spot in forecasts of rain, snowpack and drought. Closing those gaps takes laboratory measurements for each one, long-term ice-nucleus monitoring downwind of farms, forests, coasts and cities, and richer particle types in weather and climate models.
 
 ## What's in the interactive version
 
