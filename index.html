@@ -184,6 +184,18 @@ input[type=range]:focus-visible{outline:2px solid var(--wet);outline-offset:4px;
  .tile .s{font-size:32px}
  .hint{display:none!important}
 }
+
+.mx{display:grid;gap:14px;margin-top:16px}.mxc label{display:block;font-size:15px;margin-bottom:2px}.mxc label span{font-weight:700;color:var(--wet)}
+.gauges{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px;margin-top:18px}
+.gauge{background:var(--panel);border-radius:14px;padding:14px 16px}.gauge h3{margin:0 0 4px;font-size:17px}
+.gbig{font:700 34px/1.1 "Barlow Condensed",sans-serif;color:var(--wet);margin:4px 0 8px}
+.gbar{position:relative;height:16px;border-radius:8px;margin:22px 0 4px}
+.gbar.ice{background:linear-gradient(90deg,#e7f1fb,#74c0fc,#1c5fa8)}
+.gbar.hz{background:linear-gradient(90deg,#2f9e44 0 18.75%,#f59f00 18.75% 62.5%,#e03131 62.5%)}
+.gbar i{position:absolute;top:-6px;width:4px;height:28px;margin-left:-2px;background:var(--ink);border-radius:2px;transition:left .2s}
+.gref{position:absolute;top:-20px;transform:translateX(-50%);font-size:11px;color:var(--mute);white-space:nowrap;border-left:1px dashed var(--mute);padding-left:3px}
+.gax{display:flex;justify-content:space-between;font-size:11px;color:var(--mute)}.gax.lg{position:relative;height:14px;display:block}.gax.lg span{position:absolute}
+.gnote{font-size:14px;margin:8px 0 0}
 </style>
 </head>
 <body>
@@ -192,7 +204,7 @@ input[type=range]:focus-visible{outline:2px solid var(--wet);outline-offset:4px;
     <div>
       <h1>Periodic Table of Cloud Seeds</h1>
       <div class="by">Created by <b>Natalie M. Fleming</b></div>
-      <div class="toplinks"><a href="https://natfleming.github.io/cloud-seeds/beginners-guide.html" target="_blank" rel="noopener">🌱 Start here: beginner's guide</a><a href="https://natfleming.github.io/cloud-seeds/field-guide.html" target="_blank" rel="noopener">📖 Full field guide</a><a href="https://github.com/natfleming/cloud-seeds/blob/main/data/particles.csv" target="_blank" rel="noopener">Download the data</a><a href="#reference">Particle reference</a></div>
+      <div class="toplinks"><a href="https://natfleming.github.io/cloud-seeds/beginners-guide.html" target="_blank" rel="noopener">🌱 Start here: beginner's guide</a><a href="https://natfleming.github.io/cloud-seeds/field-guide.html" target="_blank" rel="noopener">📖 Full field guide</a><a href="https://github.com/natfleming/cloud-seeds/blob/main/data/particles.csv" target="_blank" rel="noopener">Download the data</a><a href="#mixer">Cloud mixer</a><a href="#reference">Particle reference</a></div>
       <p class="find">In lab tests, some bacteria start ice at −2 °C, the first step toward snow and rain. Sea salt waits for cirrus cold.</p>
       <p class="lede">The Periodic Table of Cloud Seeds arranges 88 kinds of airborne particle the way the chemistry periodic table arranges elements; it lists cloud-seeding particles, not chemical elements. <b>Rows</b> group each particle by the warmest temperature where it starts freezing supercooled cloud droplets (immersion freezing). <b>Columns</b> are particle families. The <b>blue bar</b> on each tile is κ, its hygroscopicity: how hard it pulls in water to become a cloud droplet (CCN).</p>
       <p class="lede"><b>Clouds are built on scaffolding.</b> Every cloud droplet forms around a tiny airborne particle: dust, sea salt, smoke, a bacterium, a scrap of pollen. That scaffolding decides whether a cloud rains or snows, or simply drifts and evaporates. Rain can form two ways. In warm clouds, droplets bump together and merge until they fall. Outside the tropics, most rain and snow takes the ice route, in two steps. <b>Step one, condense:</b> like a cold soda can beading with water on a humid day, vapor collects on particles and forms droplets; water-loving salts do this best. <b>Step two, freeze and fall:</b> a rare few particles freeze those droplets, and the ice grows heavy and falls as snow or melts into rain. This table is about step two.</p>
@@ -276,6 +288,47 @@ input[type=range]:focus-visible{outline:2px solid var(--wet);outline-offset:4px;
 </div>
   <div class="ask"><p><b>Help fill the grey row.</b> 8 particle types still need a measured ice-onset temperature and 26 need a measured κ. We searched the published literature (to November 2026) and found no value comparable to the rest of this table; a few have been tested under other conditions, and the rest need new laboratory measurements. If you know of a study we missed, or have data, send it in with the paper and figure number; reviewed values move onto the Periodic Table of Cloud Seeds, with credit to the contributor.</p><span style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="https://natfleming.github.io/cloud-seeds/field-guide.html" target="_blank" rel="noopener">Read the field guide</a><a class="btn" href="https://github.com/natfleming/cloud-seeds/issues/new" target="_blank" rel="noopener">Suggest a value</a><a class="btn" href="https://github.com/natfleming/cloud-seeds/blob/main/data/particles.csv" target="_blank" rel="noopener">Download the data</a></span></div>
 </div></section>
+<section class="band" id="mixer"><div class="wrap">
+  <h2>Cloud mixer: seed strength × seed numbers</h2>
+  <p class="lede" style="margin-top:0">The table shows how strong each seed is. A real cloud also feels <b>how many</b> seeds are in the air. Pick a kind of air, or set the dials yourself, and see two things: how many ice seeds the cloud gets (the ice route to rain and snow), and whether its droplets grow big enough to rain on their own or stay a haze.</p>
+  <div class="seg" role="group" aria-label="Example air" id="mxPre" style="margin-top:12px;flex-wrap:wrap">
+    <button data-p="ocean" aria-pressed="false">🌊 Clean ocean air</button><button data-p="country" aria-pressed="true">🌾 Countryside</button><button data-p="dust" aria-pressed="false">🏜️ Dust outbreak</button><button data-p="smoke" aria-pressed="false">🏭 Smoky or polluted</button>
+  </div>
+  <p style="font-size:13px;color:var(--mute);margin:6px 0 0">Example settings are illustrative starting points; slide the dials to explore.</p>
+  <div class="mx">
+    <div class="mxc">
+      <label for="mxT"><b>Dial 1, cloud temperature</b> (warm to cold): <span id="mxTv"></span></label>
+      <input id="mxT" type="range" min="-35" max="-9" step="1" value="-15" style="direction:rtl">
+    </div>
+    <div class="mxc">
+      <label for="mxN"><b>Dial 2, large particles</b> (bigger than 0.5 µm, the likely ice seeds): <span id="mxNv"></span></label>
+      <input id="mxN" type="range" min="0" max="100" step="1">
+    </div>
+    <div class="mxc">
+      <label for="mxD"><b>Dial 3, cloud droplets</b> (how many droplet seeds became droplets): <span id="mxDv"></span></label>
+      <input id="mxD" type="range" min="0" max="100" step="1">
+    </div>
+  </div>
+  <div class="gauges">
+    <div class="gauge">
+      <h3>🌨️ Ice route: ice seeds per litre of air</h3>
+      <div class="gbig" id="mxIce"></div>
+      <div class="gbar ice"><i id="mxIceM"></i><span class="gref" style="left:14.3%">0.001 at −10 °C</span><span class="gref" style="left:63.9%">3 at −20 °C</span></div>
+      <div class="gax lg"><span style="left:0">0.0001</span><span style="left:28.6%">0.01</span><span style="left:57.1%">1</span><span style="left:85.7%">100</span></div>
+      <p class="gnote" id="mxIceT"></p>
+    </div>
+    <div class="gauge">
+      <h3>🌫️ Haze gauge: can droplets rain on their own?</h3>
+      <div class="gbig" id="mxHz"></div>
+      <div class="gbar hz"><i id="mxHzM"></i></div>
+      <div class="gax"><span>0 km</span><span>2 km</span><span>4 km</span><span>6 km</span><span>8 km+</span></div>
+      <p class="gnote" id="mxHzT"></p>
+    </div>
+  </div>
+  <p class="lede" id="mxSum" style="font-weight:600;margin-top:14px"></p>
+  <p style="font-size:14px;color:var(--mute);margin:10px 0 0">How it works. <b>Ice seeds</b> come from the DeMott et al. (2010) field formula, which predicts ice seeds per standard litre from temperature and the number of particles larger than 0.5 µm; it fits typical background air from about −9 to −35 °C to within roughly a factor of 10, can overestimate for pollution, smoke and sea spray, and can miss strong biological seeds above about −15 °C. The two reference marks come from the same paper: as few as 0.001 ice seeds per litre at −10 °C, and a few per litre at −20 °C, can explain observed precipitation. <b>The haze gauge</b> uses the finding that in growing convective clouds, warm rain begins about 5 metres above cloud base for every droplet per cm³ (Braga et al. 2017), with rain starting once droplets reach an effective radius near 14 µm (Freud &amp; Rosenfeld 2012). Typical boundary-layer clouds hold around 150 droplets per cm³ over the ocean and 500 over land (Dong et al. 1998). Real clouds vary; treat the outputs as illustrations of the physics.</p>
+</div></section>
+
 
 <section class="band" style="background:var(--panel)"><div class="wrap">
   <h2>The messy chart, untangled: the temperature range where each particle makes ice in lab tests, warmest first</h2>
@@ -422,6 +475,9 @@ GZ25:["Gratzl et al. 2025, Locally emitted fungal spores serve as high-temperatu
 HU13:["Huffman et al. 2013, High concentrations of biological aerosol particles and ice nuclei during and after rain, ACP 13","https://doi.org/10.5194/acp-13-6151-2013"],
 BG15:["Bigg, Soubeyrand & Morris 2015, Persistent after-effects of heavy rain on concentrations of ice nuclei and rainfall suggest a biological cause, ACP 15","https://doi.org/10.5194/acp-15-2313-2015"],
 RO00:["Rosenfeld 2000, Suppression of rain and snow by urban and industrial air pollution, Science 287","https://doi.org/10.1126/science.287.5459.1793"],
+BR17:["Braga et al. 2017, Further evidence for CCN aerosol concentrations determining the height of warm rain and ice initiation in convective clouds over the Amazon basin, ACP 17","https://doi.org/10.5194/acp-17-14433-2017"],
+FR12:["Freud & Rosenfeld 2012, Linear relation between convective cloud drop number concentration and depth for rain initiation, JGR 117","https://cris.huji.ac.il/en/publications/linear-relation-between-convective-cloud-drop-number-concentratio/"],
+DO98:["Dong et al. 1998, Microphysical and radiative properties of boundary layer stratiform clouds deduced from ground-based measurements, JGR","https://pure.psu.edu/en/publications/microphysical-and-radiative-properties-of-boundary-layer-stratifo/"],
 BU09:["Burrows et al. 2009, Bacteria in the global atmosphere, Part 1: review and synthesis of literature data for different ecosystems, ACP 9","https://doi.org/10.5194/acp-9-9263-2009"],
 DE10:["DeMott et al. 2010, Predicting global atmospheric ice nuclei distributions and their impacts on climate, PNAS 107","https://doi.org/10.1073/pnas.0910818107"],
 BI24:["Bieber et al. 2024, The presence of nanoparticles in aqueous droplets containing plant-derived biopolymers plays a role in heterogeneous ice nucleation, J. Chem. Phys. 161","https://katalog.lib.cas.cz/KNAV/EdsRecord/edb,179513509"],
@@ -729,6 +785,42 @@ const drawRef=()=>{const q=(rq.value||'').trim().toLowerCase();let n=0;
 rq.addEventListener('input',drawRef);
 refEl.addEventListener('click',e=>{const b=e.target.closest('.bd');if(b){pick(+b.dataset.i);card.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'center'})}});
 drawRef();
+}
+</script>
+
+<script>
+{
+const P={ocean:[0.3,150],country:[2,500],dust:[30,500],smoke:[3,1500]};
+const T=document.getElementById('mxT'),N=document.getElementById('mxN'),Dd=document.getElementById('mxD');
+const nOf=v=>10**(-2+4*v/100), vOfN=n=>(Math.log10(n)+2)/4*100;
+const L0=Math.log10(20),L1=Math.log10(3000);
+const dOf=v=>10**(L0+(L1-L0)*v/100), vOfD=d=>(Math.log10(d)-L0)/(L1-L0)*100;
+const fmt=x=>x>=100?Math.round(x).toLocaleString():x>=1?x.toFixed(1):x>=0.01?x.toFixed(2):x.toPrecision(1);
+const need=t=>{const tt=Math.min(-10,Math.max(-20,t));return 10**(-3+(-10-tt)*(Math.log10(3)+3)/10)};
+function run(){
+  const t=+T.value,n=nOf(+N.value),nd=dOf(+Dd.value);
+  document.getElementById('mxTv').textContent=(t<0?'−':'')+Math.abs(t)+' °C';
+  document.getElementById('mxNv').textContent=fmt(n)+' per cm³';
+  document.getElementById('mxDv').textContent=Math.round(nd).toLocaleString()+' per cm³';
+  const dT=-t, inp=5.94e-5*dT**3.33*n**(0.0264*dT+0.0033);
+  document.getElementById('mxIce').textContent=fmt(inp)+' per litre';
+  document.getElementById('mxIceM').style.left=Math.max(0,Math.min(100,(Math.log10(inp)+4)/7*100))+'%';
+  const ok=inp>=need(t);
+  document.getElementById('mxIceT').textContent=ok?'At or above the levels studies link to observed precipitation at about this temperature: the ice route has seeds to work with.':'Below the levels studies link to observed precipitation at about this temperature: the ice route is short of seeds, unless strong biological seeds add more.';
+  const km=5*nd/1000;
+  document.getElementById('mxHz').textContent='Warm rain needs about '+km.toFixed(1)+' km of cloud';
+  document.getElementById('mxHzM').style.left=Math.min(100,km/8*100)+'%';
+  const st=km<1.5?0:km<5?1:2;
+  document.getElementById('mxHzT').textContent=['Clean: few, large droplets. Even a shallow cloud can grow drops big enough to rain.','Busy: a typical cloud over land. Droplets need a deep cloud before they rain on their own.','Haze-prone: crowded with tiny droplets. Rain from droplets alone is largely shut off; the cloud must rely on ice, as in pollution plumes downwind of cities.'][st];
+  const sum=[[ 'Rain can come either way: droplets grow big enough and ice seeds are ready.','Clean droplets can rain on their own, though ice seeds are scarce at this temperature.'],
+             [ 'A deep cloud can rain from droplets, and the ice route has seeds to help.','The cloud must grow deep to rain, and ice seeds are scarce: a cloud that may just drift by.'],
+             [ 'Droplets are too crowded to rain on their own; rain and snow now depend on the ice seeds.','Too many droplet seeds and too few ice seeds: a classic haze. The water stays up as tiny droplets.']][st][ok?0:1];
+  document.getElementById('mxSum').textContent=sum;
+}
+function preset(p){const[n,nd]=P[p];N.value=vOfN(n);Dd.value=vOfD(nd);document.querySelectorAll('#mxPre button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p===p));run();}
+document.querySelectorAll('#mxPre button').forEach(b=>b.addEventListener('click',()=>preset(b.dataset.p)));
+[T,N,Dd].forEach(e=>e.addEventListener('input',()=>{document.querySelectorAll('#mxPre button').forEach(b=>b.setAttribute('aria-pressed','false'));run();}));
+preset('country');
 }
 </script>
 </body>

@@ -105,6 +105,7 @@ The Periodic Table of Cloud Seeds borrows the look of the chemistry periodic tab
 - **Each tile** shows a short symbol, the particle's rank, the temperature where it started ice in lab tests, and a blue bar for how water-loving it is.
 - **Grey tiles** still need a comparable measurement.
 - **Two buttons** switch between the two steps. *Step 1: Cloud forms* shows which particles turn vapor into cloud droplets. *Step 2: Rain & snow begin* has a temperature slider; slide it colder and watch each particle light up once it can start ice.
+- **The cloud mixer**, below the table, lets you dial the cloud temperature, how many large particles and how many droplets the air holds. It shows how many ice seeds the cloud gets and a haze gauge for whether its droplets can rain on their own.
 
 ## Words to know
 
