@@ -82,7 +82,7 @@ Morris and colleagues propose a bioprecipitation feedback: vegetation releases i
 
 - **Step 1: Cloud forms.** See which particles turn invisible water vapor into visible cloud droplets, by particle size and humidity.
 - **Step 2: Rain & snow begin.** Slide the cloud temperature and watch each particle light up once it can start ice, the first step toward rain and snow in most clouds outside the tropics.
-- **Cloud mixer.** Dial the temperature, the large particles and the cloud droplets to see how many ice seeds a cloud gets and whether its droplets can rain on their own or stay a haze.
+- **Cloud mixer.** Choose a particle, raise the humidity past 100% to make a cloud form, then dial the temperature and seed numbers to make rain or snow form. An animated panel follows one droplet: it grows, freezes, steals water from its neighbours, falls as snow and melts into rain.
 - A full reference sheet for every particle: what it is, where it comes from, and its sources.
 - A week-by-week calendar of biological rainmakers for both hemispheres.
 - Charts rebuilt from Murray et al. (2012), *Chem. Soc. Rev.* 41, 6519, Fig. 18 and Table 2.
