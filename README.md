@@ -28,6 +28,12 @@ The **Periodic Table of Cloud Seeds** arranges 88 kinds of airborne particle by 
 
 **This is the least understood part of the climate system.** The IPCC's latest assessment names aerosols and their effects on clouds as the largest source of uncertainty in how much humans have changed Earth's energy balance. Ice-making particles are among the least measured pieces of that puzzle.
 
+### How many seeds: concentration is half the story
+
+A cloud feels strength times numbers: ice seeds per litre of air = particles per litre × the share that are ice-active at that temperature. Over land, bacteria typically number more than 10,000 cells per cubic metre ([Burrows et al. 2009](https://doi.org/10.5194/acp-9-9263-2009)), yet only about 1 in 10,000 natural *Pseudomonas* cells was ice-active near −7 to −11 °C, so they supply strong but few seeds; dust starts ice colder but can vastly outnumber them. Ice-seed counts track temperature and the number of particles larger than 0.5 µm, and each tenfold change shifted global cloud forcing by about 1 W m⁻² in one climate model ([DeMott et al. 2010](https://doi.org/10.1073/pnas.0910818107)).
+
+**Too many seeds makes haze.** Crowd the air with droplet seeds, as heavy pollution or smoke does, and the cloud's water spreads across so many tiny droplets that none grows big enough to fall. Satellite images showed pollution plumes that shrank cloud droplets and suppressed rain and snow downwind of cities and industry ([Rosenfeld 2000](https://doi.org/10.1126/science.287.5459.1793)). The right mix sits in between: enough droplet seeds to build a cloud, and enough ice seeds, warm enough, to make it rain or snow.
+
 ### A call for research
 
 Monitoring stations track CO₂ every day. Cloud seeds get a fraction of that attention. Every grey tile and missing κ value in this table is a particle still missing a comparable measurement, and a blind spot in forecasts of rain, snowpack and drought. Closing those gaps takes laboratory measurements for each one, long-term ice-nucleus monitoring downwind of farms, forests, coasts and cities, and richer particle types in weather and climate models.
