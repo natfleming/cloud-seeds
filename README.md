@@ -1,6 +1,6 @@
 # Periodic Table of Cloud Seeds
 
-**Created by Natalie Fleming · © 2026 · [CC BY 4.0](LICENSE)**
+**Created by Natalie M. Fleming · © 2026 · [CC BY 4.0](LICENSE)**
 
 **Explore it live: https://natfleming.github.io/cloud-seeds/**
 
@@ -80,12 +80,12 @@ This project is independent; credit here honours their published work. Every val
 
 ## How to cite
 
-> Fleming, N. (2026). *Periodic Table of Cloud Seeds.* https://github.com/natfleming/cloud-seeds
+> Fleming, N. M. (2026). *Periodic Table of Cloud Seeds.* https://github.com/natfleming/cloud-seeds
 
 GitHub's **"Cite this repository"** button gives the same citation in APA and BibTeX.
 
 ## License
 
-© 2026 Natalie Fleming. Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE): you may share and adapt this work for any purpose, including commercially, as long as you credit Natalie Fleming and link back here. Individual measured values come from the published studies cited for each particle.
+© 2026 Natalie M. Fleming. Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE): you may share and adapt this work for any purpose, including commercially, as long as you credit Natalie M. Fleming and link back here. Individual measured values come from the published studies cited for each particle.
 
 Compiled with AI assistance and checked against the cited sources.
