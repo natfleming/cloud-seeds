@@ -1,9 +1,22 @@
 {
   "title": "Atmospheric Periodic Table of Cloud Seeds",
   "upload_type": "dataset",
-  "creators": [{"name": "Fleming, Natalie M."}],
-  "description": "An interactive periodic-table layout of 88 airborne particle types, arranged by the warmest temperature at which each starts freezing supercooled cloud droplets (immersion ice nucleation) and showing each particle's hygroscopicity (kappa), with sources for every value. Compiled with AI assistance and checked against the cited sources.",
+  "creators": [
+    {
+      "name": "Fleming, Natalie M."
+    }
+  ],
+  "description": "Version 1 of an open, interactive guide to the cloud seeds: the airborne particles that act as droplet seeds (cloud condensation nuclei, CCN) and ice seeds (ice-nucleating particles, INPs). The Atmospheric Periodic Table of Cloud Seeds arranges 88 particle types by the warmest temperature at which each starts freezing supercooled cloud droplets in lab tests (immersion freezing) and shows each particle's hygroscopicity (kappa), with a source for every value. The release includes the interactive page, a biological rainmaker calendar, a cloud mixer, a technical field guide, a plain-language beginner's guide, and the data as CSV and JSON. Created by Natalie M. Fleming; compiled with AI assistance and checked against the cited sources. This is a beginning, meant to grow as new measurements arrive.",
   "license": "cc-by-4.0",
   "access_right": "open",
-  "keywords": ["ice-nucleating particles", "cloud condensation nuclei", "bioprecipitation", "aerosol-cloud interactions", "hygroscopicity"]
+  "keywords": [
+    "ice-nucleating particles",
+    "cloud condensation nuclei",
+    "cloud seeds",
+    "bioprecipitation",
+    "aerosol-cloud interactions",
+    "hygroscopicity",
+    "immersion freezing"
+  ],
+  "version": "1.0.0"
 }
