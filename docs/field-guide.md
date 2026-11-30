@@ -46,6 +46,8 @@ The companion [Periodic Table of Cloud Seeds](https://natfleming.github.io/cloud
 
 ## How to read the Periodic Table of Cloud Seeds
 
+*In plain words: each tile is one kind of particle, placed by how warm it can start ice. The details below explain each part of a tile.*
+
 The table sorts particles by the warmest temperature at which they start freezing cloud droplets, which is the warmest temperature at which they can open the ice route to rain or snow. The higher a tile sits, the warmer its reported lab ice onset.
 
 - **Rows (periods I to V)** are temperature bands: I is 0 to −5 °C, II is −5 to −15 °C, III is −15 to −25 °C, IV is −25 to −38 °C, and V holds particles that make ice only in cirrus cold below −38 °C. A grey row collects particles still missing data.
@@ -62,9 +64,13 @@ Below the table, three charts expand the story: a freezing-range bar for every p
 
 ## The physics: two jobs, two scales
 
+*In plain words: a particle can help water in two ways, by catching vapor to make a droplet, or by freezing a droplet into ice. Scientists measure each with its own number, explained below.*
+
 A cloud forms in two steps that need different kinds of particle: first vapor condenses into liquid droplets, then a few droplets freeze. The droplet step is governed by how strongly a particle attracts water (κ); the ice step by how well its surface mimics an ice crystal (the onset temperature and the ice-site density, nₛ).
 
 ### Step one: droplets and κ
+
+*In plain words: some particles pull water toward them more strongly than others, and that decides how easily they become cloud droplets. Scientists capture this with one number, kappa (κ). The formulas below show how.*
 
 Even clear sky holds water as invisible vapor that has yet to condense into a cloud. Pure water vapor will hardly condense on its own; it needs a surface. Rising air cools until it is slightly supersaturated, typically 0.1 to 1 % above saturation, and vapor condenses onto aerosol particles called cloud condensation nuclei (CCN). A particle that dissolves lowers the vapor pressure over its droplet (the solute or Raoult effect), while the droplet's curvature raises it (the Kelvin effect). The balance sets a critical supersaturation: above it the droplet grows freely into a cloud droplet.
 
@@ -87,6 +93,8 @@ A = \frac{4\,\sigma_w M_w}{R\,T\,\rho_w}
 with $\sigma_w$ the surface tension of water, $M_w$ its molar mass, $\rho_w$ its density, $R$ the gas constant and $T$ the temperature. Their review gives κ between 0.5 and 1.4 for highly CCN-active salts, 0.01 to 0.5 for organics, and 0 for nonhygroscopic material. A 100 nm ammonium sulfate particle (κ 0.61) activates at about 0.15 % supersaturation at 25 °C; a 100 nm quartz grain (κ about 0.001) would need several percent, far above what real clouds reach.
 
 ### Step two: ice and the onset temperature
+
+*In plain words: cloud droplets can stay liquid far below freezing, and a particle's job here is to make them freeze. The warmer it can do that, the better an ice seed it is.*
 
 **Clouds are cold because altitude is cold.** Air cools with height, on average by about 6.5 °C per kilometre in the standard atmosphere (about 3.5 °F per 1,000 ft). On a 25 °C day at the surface, the freezing level sits near 4 km (13,000 ft) and −15 °C near 6 km (20,000 ft), heights many clouds reach. Every temperature in this guide refers to the cloud itself, often its cold upper part, well above a mild day on the ground.
 
@@ -112,21 +120,31 @@ nₛ lets scientists compare a bacterium, a pollen grain and a dust grain fairly
 
 ### Why the two skills rarely overlap
 
+*In plain words: the particles best at making droplets are usually poor at making ice, and the reverse.*
+
 A dissolving salt is excellent for droplets, but dissolving erases the solid surface that ice would need as a template. A good ice template must stay solid and present a surface that matches ice: K-feldspar's surface defects, the repeating protein arrays on a bacterium's outer membrane, the crystal faces of silver iodide. Those surfaces usually repel or merely wet water, giving low κ. The result is the table's central pattern: high κ at the bottom row, warm ice onsets at the top, and very few particles strong in both.
 
 ## Why the freezing temperature matters
+
+*In plain words: the temperature where ice first appears decides how soon, how low and how easily a cloud can make rain or snow.*
 
 The temperature at which a cloud first makes ice decides when, where and how hard it rains or snows. A cloud seeded by warm-onset INPs (rain seeds that work near 0 °C) can start precipitating lower, sooner and from shallower clouds; a cloud waiting for cold-onset dust must climb higher and grow taller first.
 
 ### Ice grows at the expense of droplets
 
+*In plain words: once ice appears in a cloud, it steals water from the droplets around it and grows big enough to fall.*
+
 Below 0 °C the saturation vapor pressure over ice is lower than over liquid water. Once a few ice crystals appear among many supercooled droplets, vapor migrates from droplets to crystals: the Wegener–Bergeron–Findeisen process. The crystals grow fast, become heavy enough to fall, and collect more droplets on the way down. In mid-latitudes most rain begins this way, as snow that melts before it lands.
 
 ### Ice can multiply between −3 and −8 °C
 
+*In plain words: in a narrow temperature band, growing ice can shatter off splinters that start more ice, like sparks spreading a fire.*
+
 In this narrow window, rimed ice particles shed splinters as droplets freeze onto them (the Hallett–Mossop process), and each splinter seeds a new crystal. A handful of primary ice crystals can become thousands. Only biological INPs (living rain seeds), and a few unusual minerals, start freezing inside this window, which gives them influence out of proportion to their numbers. Murray et al. (2012) cite a glaciating cumulus cloud in which about 10⁻⁵ ice nuclei per cm³ (one per 100 litres of air) near −7.5 °C was enough to glaciate the cloud through this mechanism.
 
 ### What changes for weather and climate
+
+*In plain words: when and where ice forms changes how much it rains and how much sunlight clouds reflect.*
 
 - **Precipitation timing and location.** Earlier ice means precipitation from shallower, warmer clouds and closer to where the particles were emitted.
 - **Cloud reflectivity.** Liquid clouds of many small droplets reflect more sunlight than ice clouds. Turning a shallow supercooled cloud to ice can thin it out and darken it, which matters for mid- to high-latitude climate.
@@ -135,6 +153,8 @@ In this narrow window, rimed ice particles shed splinters as droplets freeze ont
 The weight of evidence supports a strong local and regional biological effect, concentrated in shallow mixed-phase clouds, mountain clouds and air downwind of crops, forests and grasslands. Global models still assign most primary ice to mineral dust, because dust is so abundant at colder temperatures. Both statements hold at once, and Section 6 shows why.
 
 ### Why this ranks alongside CO₂ as a climate question
+
+*In plain words: CO₂ slowly warms the whole planet, while cloud seeds change what clouds do with their water right now.*
 
 Carbon dioxide moves the global thermostat slowly: human-caused warming climbed about 0.27 °C per decade over 2016 to 2025 (Forster et al. 2026, Indicators of Global Climate Change 2025). Cloud seeds work a different dial, how water itself behaves in the sky. The particles matter enormously: in lab tests, the best biological seeds start ice around 30 °C warmer than many dusts, clays and soot, and more than 35 °C warmer than cloud droplets with nothing to freeze on. A cloud carrying those seeds can begin making snow and rain at temperatures where the same cloud without them would stay liquid. Particles act on clouds quickly and locally, and the spread in their behaviour is enormous: in lab tests the most active bacteria start ice near −2 °C, many dusts near −15 to −25 °C, and droplets with nothing to freeze on hold out until about −38 °C. The seeds a cloud carries therefore help decide whether it glaciates early from a shallow layer, waits until it towers higher and colder, or persists as a bright liquid sheet; its depth, updrafts and moisture decide the rest.
 
@@ -148,9 +168,13 @@ The honest conclusion: particles do not outweigh CO₂ as the driver of long-ter
 
 ## Family by family
 
+*In plain words: here is what each group of particles does, starting with a one-line summary and then the evidence.*
+
 Each family below opens with its one-line verdict, then the evidence. Every value appears on the Periodic Table of Cloud Seeds and, with its source, in the [data file](https://github.com/natfleming/cloud-seeds/blob/main/data/particles.csv).
 
 ### Bacteria: the warmest ice makers known
+
+*In plain words: certain bacteria carry proteins that make ice at the warmest temperatures of any particle known.*
 
 Ice-active bacteria freeze water from about −1.5 to −8 °C, warmer than any common mineral.
 
@@ -162,6 +186,8 @@ Only a minority of cells in a culture carry the warmest aggregates. Natural stra
 
 ### Fungi and lichens: proteins that wash off
 
+*In plain words: some fungi and lichens make ice almost as well as bacteria, often through tiny protein pieces that come off them.*
+
 Several fungi match bacteria in warmth, and their ice-active molecules detach from the cells and travel on their own.
 
 *Fusarium* species freeze water from about −1 to −9 °C; about 16 % of more than 100 tested strains were active above −12 °C (Kunert et al. 2019). Their ice nuclei are cell-free proteins smaller than 100 kDa, so nanometre-scale fragments far outnumber the spores (O'Sullivan et al. 2015). The soil fungus *Mortierella alpina* starts at −5 to −6 °C. Lichens nucleate ice almost universally, mostly through their fungal partner, with onsets as warm as −2.3 °C (*Rhizoplaca*; Kieft 1988, compiled in Murray et al. 2012); a separate 2025 survey of *Peltigera* found onsets near −5.6 °C. Cereal rust urediospores were all ice active, with onsets as warm as −4 °C, partly from bacteria riding on them (Morris et al. 2013).
@@ -169,6 +195,8 @@ Several fungi match bacteria in warmth, and their ice-active molecules detach fr
 The common airborne spores are far weaker. *Cladosporium* spores wear a water-repelling hydrophobin coat and freeze only near −28 °C. Across 12 species of mushroom, smut and mould spores, 1 spore in 1,000 was active between −19 and −29 °C, with smut spores (*Ustilago*) the most active (Haga et al. 2014). Mushroom basidiospores are a special case for droplets: they launch with a drop of water built by mannitol and hexose sugars, and droplets re-form on airborne spores in humid air (Hassett, Fischer and Money 2015). They are effective droplet seeds and weak ice seeds.
 
 ### Pollen and plant material: macromolecules on the surface
+
+*In plain words: pollen carries large molecules on its surface that can make ice, and they wash off into rain and cloud water.*
 
 Pollen grains freeze water between about −15 and −33 °C, and the active ingredient is a macromolecule that rinses off the grain.
 
@@ -178,11 +206,15 @@ Plant debris adds more candidates. Microcrystalline cellulose becomes atmospheri
 
 ### Ocean: the main source over remote seas
 
+*In plain words: far from land, the ocean's spray supplies most of the ice seeds.*
+
 Sea spray delivers few ice nuclei per particle, but over the Southern Ocean and other dust-poor regions it supplies most of them.
 
 Bursting bubbles loft salt coated with organic material from the sea-surface microlayer. That microlayer contains ice-active material smaller than 0.2 µm, active from about −6 °C (Wilson et al. 2015). Sea spray as a whole carries far fewer ice sites per surface area than dust (DeMott et al. 2016). Diatom exudates and sea-ice diatoms (*Fragilariopsis cylindrus*) add ice activity between about −14 and −35 °C (Eickhoff et al. 2023). Sea salt itself is the opposite case: the planet's largest droplet source by mass (κ 1.28) and an ice seed only as dry crystals in cirrus near −50 °C. Dimethyl sulfide gas from phytoplankton oxidises into methanesulfonic acid and sulfate particles with κ of 0.46 to 0.52, important droplet seeds over remote oceans.
 
 ### Soil and desert dust: the global workhorse
+
+*In plain words: dust is a weaker ice seed than biology, but there is so much of it that it matters most worldwide.*
 
 Wind-blown dust supplies most of the world's ice nuclei below about −15 °C because it is so plentiful.
 
@@ -190,11 +222,15 @@ Desert dust from the Sahara and Asia starts near −12 °C, and its activity is 
 
 ### Pure minerals: feldspar is king
 
+*In plain words: of the minerals that make up dust, one family called feldspar makes ice best.*
+
 Among common minerals, K-feldspar freezes water warmest, and a few percent of it in a dust sample can control that sample's ice activity.
 
 Atkinson et al. (2013) measured the temperature at which half of the droplets froze, with equal dust surface area: K-feldspar at 250.5 K (−22.6 °C), Na/Ca-feldspar at 247 K, quartz at 242.5 K, and the clay minerals and calcite below 237.5 K. This overturned the older view that clays drive dust ice nucleation. Within the K-feldspars, ordered microcline beats orthoclase and sanidine (Welti et al. 2019). Feldspar activity also varies sharply between samples: one hyper-active albite froze from −4 °C, then lost about 16 °C of activity over 16 months in water (Harrison et al. 2016). Calcite, dolomite and muscovite act as ice-inactive in immersion tests (Kaufmann et al. 2016).
 
 ### Volcanic ash: variable and glassy
+
+*In plain words: volcanic ash acts like dust, but how well it makes ice varies a lot from one eruption to the next.*
 
 Volcanic ash freezes water from about −10 to −35 °C, and its activity differs by orders of magnitude between eruptions.
 
@@ -202,17 +238,23 @@ Ash is mostly glass with embedded crystals; its ice activity tracks its pyroxene
 
 ### Combustion and human-made particles
 
+*In plain words: smoke, soot and other particles people make are mostly weak ice seeds, though some act as droplet seeds.*
+
 Human activity adds both a powerful deliberate ice seed and several weak accidental ones.
 
 Silver iodide, the cloud-seeding agent, has a crystal lattice close to ice and works as warm as −3 °C in the laboratory, yet in real seeding at −5 to −8 °C only about 0.1 to 1 % of particles formed ice (Miller et al. 2025). Fresh soot repels water (κ near 0) and nucleates ice mainly in cirrus through its pores; aged, coated soot gains κ but loses ice sites. Coal fly ash behaves like dust. Three of seven microplastic samples froze heterogeneously, with medians of −20.9 to −23.2 °C; ozone and UV aging weakened some and left others unchanged (Seifried et al. 2024). Tire-wear particles fall between feldspar and quartz. Lead-containing particles were strongly enriched in ice residues compared with the surrounding aerosol (Cziczo et al. 2009), and lab tests confirmed they can nucleate ice efficiently.
 
 ### Salts and secondary particles: droplet seeds, ice laggards
 
+*In plain words: salts and pollution particles are excellent at making droplets but make ice only in the coldest clouds.*
+
 This family supplies most of the planet's cloud droplets and almost none of its mixed-phase ice.
 
 Ammonium sulfate (κ 0.61), ammonium nitrate (0.67), sulfuric acid (about 0.9) and secondary organic aerosol (about 0.1) dissolve or stay liquid, so in mixed-phase clouds their droplets freeze mainly homogeneously, near −38 °C. In cirrus cold, some act as true ice nuclei once they crystallise or turn glassy: crystalline ammonium sulfate by deposition in cirrus, and secondary organic aerosol that turns glassy near −65 °C. Oxalic acid dihydrate crystals raise freezing by only 2 to 5 °C above homogeneous (Zobrist et al. 2006), and humic-like substances by 5 to 15 °C (Rigg et al. 2013).
 
 ## Efficiency versus abundance
+
+*In plain words: a strong seed that is rare can matter less than a weak seed that is everywhere. This chart compares strength.*
 
 Per unit of surface, the best biological ice nuclei outperform minerals by 15 to 25 °C, but minerals win globally because the air holds vastly more of them.
 
@@ -222,21 +264,29 @@ Per unit of surface, the best biological ice nuclei outperform minerals by 15 to
 
 ### Reading the chart
 
+*In plain words: higher on the chart means more ice-making spots per bit of surface; further left means it works at warmer temperatures.*
+
 Each line shows the number of ice-active sites on one square centimetre of particle surface as the temperature falls. Higher and further left means a better ice seed. The most active *P. syringae* passes one million sites per cm² near −4 °C; K-feldspar reaches that level near −21 °C, desert dust near −27 °C and volcanic ash near −31 °C. The soot curve sits higher than soot's reputation because its data come from millimetre-sized drops in one laboratory; most studies find fresh soot a poor immersion ice nucleus.
 
 This is the chart Cindy Morris presents from Murray et al. (2012). The original overlays dozens of data sets in one cloud of symbols. Here each material is one line, drawn from the published equation and stopped where the measurements stop.
 
 ### Turning ice sites into particle counts
 
+*In plain words: this turns the chart into something easier to picture, how many particles out of a million freeze a droplet.*
+
 nₛ describes surfaces; clouds count particles. The [Periodic Table of Cloud Seeds](https://natfleming.github.io/cloud-seeds/) converts both into parts per million: of every million particles of a type, how many freeze a droplet at a given temperature. Natural *P*seudomonas strains in a cloud chamber reached about 100 ppm (1 cell in 10,000) between −7 and −11 °C (Möhler et al. 2008); the most active laboratory samples start near −2 °C. A 1 µm grain of K-feldspar or desert dust reaches 100 ppm only near −16 °C, and then climbs much faster.
 
 ### Why scarcity limits biology's global share
+
+*In plain words: biological ice seeds are powerful but rare, so dust still supplies most ice seeds worldwide.*
 
 Ice-nucleating particles are rare in any air mass. Measured INP concentrations (rain and snow seeds) range from below 10⁻⁵ to above 10³ per standard litre of air between −10 and −35 °C (Kanji et al. 2017), while the same litre holds hundreds of thousands to millions of aerosol particles. Biological particles are a small slice of that population, and only a fraction of them are ice active.
 
 The local picture differs sharply. In fresh snow, ice-active bacteria detected by genetic markers explained only a small share of the ice nuclei active at −10 °C, yet heating the samples removed about 85 % of that activity on average, the signature of heat-sensitive biological material (Hill et al. 2014). Which organisms or molecules supply the rest remains open. Above about −15 °C, where dust is nearly inactive, these biological sources dominate.
 
 ## When biological rainmakers are in the air
+
+*In plain words: living cloud seeds follow the seasons, rising in spring, peaking in summer and fading in winter.*
 
 Biological ice seeds follow the growing season: at mid-latitudes they rise from early spring, peak in summer and early autumn, and fall to a winter minimum. The Southern Hemisphere runs the same cycle about six months later.
 
@@ -261,9 +311,13 @@ Timings describe typical conditions at roughly 35 to 55° latitude. Seasons star
 
 ## When particles switch from water-repelling to water-loving
 
+*In plain words: some particles start out shedding water but become water-loving as they age in the air.*
+
 There is no single temperature at which particles flip from hydrophobic to hydrophilic. The switch is driven mainly by chemistry (coatings gained during aging) and humidity (deliquescence), with temperature acting as a modest dial on top.
 
 ### Aging: the main switch, measured in hours to days
+
+*In plain words: as particles float for hours or days, they pick up coatings that make them grab water.*
 
 Fresh soot is the textbook case. Freshly emitted black carbon repels water and activates into droplets only at supersaturations real clouds rarely reach. As it travels, it collects sulfuric acid, nitrate and organic coatings. Laboratory work found that initially hydrophobic soot gains enough sulfate to become an efficient cloud seed within a few hours to a few days, depending on how much sulfuric acid is around. Models commonly treat the conversion as an exponential turnover with an e-folding time of 24 to 39 hours, and particle-resolved simulations put the range from hours to weeks.
 
@@ -271,9 +325,13 @@ Water uptake changes in stages as coatings build: adsorption on a few active sit
 
 ### Humidity: the deliquescence threshold
 
+*In plain words: salty particles suddenly soak up water and dissolve once the air gets humid enough.*
+
 Soluble crystals stay dry until the relative humidity crosses their deliquescence point, then abruptly take up water and dissolve. Sodium chloride deliquesces near 75 % relative humidity and ammonium sulfate near 80 % at room temperature. Below those thresholds the crystals act as dry solids; above them they become swollen solution droplets. This humidity switch, far more than any temperature switch, decides when a salt particle turns from a dry speck into haze.
 
 ### Temperature: a modest dial and one sharp exception
+
+*In plain words: temperature changes how particles take up water only a little, with one notable exception.*
 
 For most particles, κ drifts only slightly with temperature:
 
@@ -284,6 +342,8 @@ For most particles, κ drifts only slightly with temperature:
 The sharp exception is the glass transition of organic aerosol. In the cold, dry upper troposphere, secondary organic particles can turn glassy, like boiled sweets. Glassy particles take up water extremely slowly and behave as solids, and some then nucleate ice by deposition near −65 °C. Warm or humid air softens them back into liquids that absorb water freely.
 
 ## Haze makers versus ice makers
+
+*In plain words: some particles fill the air with haze and droplets, others start ice. Here is who does which.*
 
 Haze comes from small, numerous, water-loving particles; ice comes from large, rare, insoluble ones. The two groups barely overlap, and that split has consequences for both air quality and rain.
 
@@ -310,6 +370,8 @@ Ice nucleators tend to be larger (often above 0.5 µm), solid and insoluble, wit
 | Main cloud role | Set droplet number and size | Start freezing and precipitation |
 
 ## Methods, definitions and data quality
+
+*In plain words: this section explains how the numbers were gathered and how much to trust them.*
 
 Every number in this project comes from a peer-reviewed paper or conference abstract, but the numbers were measured with different instruments and definitions, so they compare as ranges, not as exact values.
 
