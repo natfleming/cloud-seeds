@@ -369,6 +369,8 @@ CH16:["China et al. 2016, Rupturing of biological spores as a source of secondar
 MK04:["Mikhailov et al. 2004, Interaction of aerosol particles composed of protein and salts with water vapor, ACP 4","https://acp.copernicus.org/articles/4/323/2004/"],
 AL24:["Alsante et al. 2024, RuBisCO immersion freezing from −6.8 to −31.6 °C controlled by concentration and aggregation","https://pmc.ncbi.nlm.nih.gov/articles/PMC10938890"],
 MO14:["Morris et al. 2014, Bioprecipitation: a feedback cycle linking Earth history, ecosystem dynamics and land use, Global Change Biology 20","https://doi.org/10.1111/gcb.12447"],
+MS08:["Morris et al. 2008, The life history of the plant pathogen Pseudomonas syringae is linked to the water cycle, ISME J. 2","https://www.nature.com/articles/ismej2007113"],
+CH08:["Christner et al. 2008, Geographic, seasonal and precipitation chemistry influence on the abundance and activity of biological ice nucleators in rain and snow, PNAS 105","https://hal.inrae.fr/hal-02660850/document"],
 MA23:["Matthews, Alsante & Brooks 2023, Pollen emissions of subpollen particles and ice nucleating particles, ACS Earth Space Chem. 7","https://doi.org/10.1021/acsearthspacechem.3c00014"],
 PS25:["Polysaccharides: important constituents of ice-nucleating particles of marine origin, Environ. Sci. Technol. (2025)","https://doi.org/10.1021/acs.est.4c08014"],
 BI24:["Bieber et al. 2024, The presence of nanoparticles in aqueous droplets containing plant-derived biopolymers plays a role in heterogeneous ice nucleation, J. Chem. Phys. 161","https://katalog.lib.cas.cz/KNAV/EdsRecord/edb,179513509"],
@@ -378,7 +380,7 @@ J19:['Jahn et al. 2019, Feldspar and pyroxene in volcanic ash ice nucleation','h
 };
 // s symbol, n name, f family, t onset °C (null = cirrus only), c cold end °C, k kappa, kr kappa text, tx surface & mechanism, w where it matters, r refs
 const D=[
-{"s":"Ps","n":"Pseudomonas syringae","f":"bac","t":-1.5,"c":-10,"k":0.02,"kr":"≈0.01–0.05","tx":"Rod-shaped cell. INA proteins cluster on the outer membrane and template an ice-like lattice. The most active samples freeze water near −1.5 to −2 °C; most strains tested in a cloud chamber were active between −7 and −11 °C.","w":"Leaf surfaces, rain, snow and cloud water. Scarce in air, yet among the most active ice makers known above −10 °C.","r":["H13","MO08","HM12"],"ns":"psH"},
+{"s":"Ps","n":"Pseudomonas syringae","f":"bac","t":-1.5,"c":-10,"k":0.02,"kr":"≈0.01–0.05","tx":"Rod-shaped cell. INA proteins cluster on the outer membrane and template an ice-like lattice. The most active samples freeze water near −1.5 to −2 °C; most strains tested in a cloud chamber were active between −7 and −11 °C.","w":"Leaf surfaces in the growing season, and rain, snow, snowpack, cloud water, streams and lakes all year (Morris et al. 2008; Christner et al. 2008). Scarce in air, yet among the most active ice makers known above −10 °C.","r":["H13","MO08","HM12","MS08","CH08"],"ns":"psH"},
 {"s":"Pa","n":"Pantoea agglomerans","f":"bac","t":-2,"c":-8,"k":0.02,"kr":"≈0.01–0.05","tx":"Same family of membrane ice-nucleation proteins as Pseudomonas.","w":"Crop and plant surfaces; lofted by harvest and wind.","r":["HM12"]},
 {"s":"Xc","n":"Xanthomonas campestris","f":"bac","t":-3,"c":-10,"k":0.02,"kr":"≈0.01–0.05","tx":"Plant pathogen carrying membrane ice-nucleation proteins.","w":"Brassica crops and leaf litter.","r":["HM12"]},
 {"s":"Fu","n":"Fusarium avenaceum","f":"fun","t":-2,"c":-10,"k":0.05,"kr":"≈0.02–0.1","tx":"Cell-free proteins under 100 kDa wash off hyphae and spores; each nano-scale fragment freezes water on its own and can seed rain.","w":"Soil and crop fungus; found in cloud water. About 16% of tested Fusarium strains freeze above −12 °C.","r":["K19","O15"]},
@@ -597,7 +599,7 @@ const CAL=[
  {s:'Bp',seg:[[14,22]],pk:[[16,19]]},
  {s:'Oa',seg:[[14,22]],pk:[[17,20]]},
  {s:'Si',name:'Sea-ice diatoms (polar melt season)',seg:[[14,28]],pk:[[18,24]]},
- {s:'Ps',name:'P. syringae & INA bacteria on leaves',seg:[[14,44]],pk:[[24,36]]},
+ {s:'Ps',name:'P. syringae & INA bacteria (year-round)',seg:[[1,52]],pk:[[24,36]]},
  {s:'Rb',name:'RuBisCO (green leaves, algae)',seg:[[14,44]],pk:[[22,34]]},
  {s:'Cl',seg:[[14,46]],pk:[[27,35]]},
  {s:'Sb',name:'Sub-pollen particles (spring storms)',seg:[[14,28]],pk:[[17,24]]},

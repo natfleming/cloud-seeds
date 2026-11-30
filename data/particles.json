@@ -8,9 +8,9 @@
   "kappa": 0.02,
   "kappa_note": "≈0.01–0.05",
   "description": "Rod-shaped cell. INA proteins cluster on the outer membrane and template an ice-like lattice. The most active samples freeze water near −1.5 to −2 °C; most strains tested in a cloud chamber were active between −7 and −11 °C.",
-  "where_it_matters": "Leaf surfaces, rain, snow and cloud water. Scarce in air, yet among the most active ice makers known above −10 °C.",
-  "sources": "Hartmann et al. 2013, Immersion freezing of Pseudomonas syringae INA proteins, ACP 13 | Möhler et al. 2008, Ice nucleation activity of bacteria at simulated cloud conditions, Biogeosciences 5 | Hoose & Möhler 2012, Heterogeneous ice nucleation on atmospheric aerosols, ACP 12",
-  "source_links": "https://acp.copernicus.org/articles/13/5751/2013/ | https://bg.copernicus.org/articles/5/1425/2008/ | https://acp.copernicus.org/articles/12/9817/2012/"
+  "where_it_matters": "Leaf surfaces in the growing season, and rain, snow, snowpack, cloud water, streams and lakes all year (Morris et al. 2008; Christner et al. 2008). Scarce in air, yet among the most active ice makers known above −10 °C.",
+  "sources": "Hartmann et al. 2013, Immersion freezing of Pseudomonas syringae INA proteins, ACP 13 | Möhler et al. 2008, Ice nucleation activity of bacteria at simulated cloud conditions, Biogeosciences 5 | Hoose & Möhler 2012, Heterogeneous ice nucleation on atmospheric aerosols, ACP 12 | Morris et al. 2008, The life history of the plant pathogen Pseudomonas syringae is linked to the water cycle, ISME J. 2 | Christner et al. 2008, Geographic, seasonal and precipitation chemistry influence on the abundance and activity of biological ice nucleators in rain and snow, PNAS 105",
+  "source_links": "https://acp.copernicus.org/articles/13/5751/2013/ | https://bg.copernicus.org/articles/5/1425/2008/ | https://acp.copernicus.org/articles/12/9817/2012/ | https://www.nature.com/articles/ismej2007113 | https://hal.inrae.fr/hal-02660850/document"
  },
  {
   "symbol": "Pa",
