@@ -6,12 +6,14 @@
 
 ![Atmospheric Periodic Table of Cloud Seeds](media/poster-wide.png)
 
-Every cloud droplet forms on a tiny airborne particle, so the particles in the air are the scaffolding clouds are built on. Rain and snow take two steps:
+Every raindrop and snowflake begins with a speck of something: a grain of desert dust, a fleck of sea salt, a bacterium lifted off a leaf. These specks are cloud seeds. Invisible water vapor needs one to condense into a cloud, and cloud droplets need a rarer kind to freeze into the ice that becomes most of the world's rain and snow. Each kind of seed does this at its own temperature, so the mix of particles drifting up from a forest, a farm, a city or the open ocean helps decide whether the sky stays clear, builds a cloud, or lets the water fall. This table gathers 88 of those seeds, from plankton gas to silver iodide, and ranks them by how readily they turn cloud water into ice.
 
-Rain can also form without ice, when droplets in warm clouds bump together and merge; this table covers the ice route.
+Every cloud droplet forms on a tiny airborne particle, so the particles in the air are the scaffolding clouds are built on. Rain and snow take two steps:
 
 1. **Condense.** Water vapor collects on a particle the way a cold soda can beads with water on a humid day. Water-loving particles such as sea salt do this best.
 2. **Freeze and fall.** A rare few particles freeze those supercooled droplets. The ice grows heavy and falls as snow, or melts into rain on the way down.
+
+Rain can also form without ice, when droplets in warm clouds bump together and merge; this table covers the ice route.
 
 The **Atmospheric Periodic Table of Cloud Seeds** arranges 88 kinds of airborne particle by the second step: the warmest temperature at which each one starts freezing cloud droplets. In lab tests, some bacteria start ice near −2 °C. Mineral dust waits until about −15 to −25 °C. Sea salt freezes droplets only in cirrus cold, below −38 °C. (It lists cloud-seeding particles, not chemical elements.)
 
