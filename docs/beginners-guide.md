@@ -92,6 +92,12 @@ This is also one of the least understood parts of the climate system. The world'
 
 It points to a testable idea: **hail may grow where two kinds of cloud seed collide.** Smoke crowds a cloud with tiny droplets, which in some studies holds back warm rain and lets more supercooled water rise into the freezing zone. Meanwhile warm-starting ice seeds from tea litter, and ice-active ash from the fires, start freezing early. Hail needs both: plenty of supercooled water, and ice embryos to grow on. If this holds, the mix of particles in the air could decide whether a storm brings gentle rain or crop-destroying hail. That is the significance of studying these particles.
 
+## When different clouds collide
+
+**The statement.** When clouds or air masses built on different scaffolding meet, the mix can change a storm. Ice falling from a high cloud can seed a lower cloud full of supercooled droplets, the seeder–feeder process, which can amplify freezing and has been linked to extreme precipitation ([Dedekind et al. 2024](https://doi.org/10.5194/acp-24-5389-2024)). In storm simulations, cool, moist sea-breeze air clashing with polluted city air strengthened convection over Houston, and urban land and aerosols together raised the frequency of large hail by roughly 20 percent in a Kansas City storm ([Phys.org summary, 2020](https://phys.org/news/2020-12-urban-aerosols-amplify-hazardous-weather.html)). The effect can also run the other way: heavy aerosol loading weakened tropical sea-breeze storms in other simulations ([Park & van den Heever 2022](https://doi.org/10.5194/acp-22-10527-2022)).
+
+**The question.** Are the boundaries where different cloud seeds collide (smoke meeting forest air, dusty farmland meeting a sea breeze, a polluted city meeting clean country air, a high ice cloud dropping crystals into a supercooled one below) hot spots for extreme weather such as hail, cloudbursts and flash floods? And can we predict which mixes intensify a storm and which calm it?
+
 ## What we still need to learn
 
 - **A more complete list of particles.** The Periodic Table of Cloud Seeds holds 88 kinds of particle, and that is only a start. Thousands of plant species, fungi, bacterial strains, soils, ocean microbes and human-made particles have yet to be catalogued, and each could be a cloud seed with its own temperature and its own season. The list needs to grow, species by species and place by place.
