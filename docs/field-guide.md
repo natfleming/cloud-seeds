@@ -4,6 +4,14 @@
 
 Companion to the interactive [Periodic Table of Cloud Seeds](https://natfleming.github.io/cloud-seeds/).
 
+## A dry field and a single match
+
+Picture a field at the end of a hot, dry summer. The grass is brittle, the air is warm, and everyone knows better than to toss a cigarette or strike a match. The field sits quiet until a spark arrives. Then one match can sweep fire across the whole field in minutes, because the conditions were already primed.
+
+A supercooled cloud is that dry field. Its droplets stay liquid below 0 °C, primed to freeze, waiting for a spark. **Ice-nucleating particles (INPs), the ice seeds, are the match.** A few per litre of air can be enough. Once the first crystals form, they grow fast by pulling water from the droplets around them, and between about −3 and −8 °C growing ice sheds tiny splinters that seed still more ice. A handful of particles can set off a chain reaction that turns a cloud of liquid droplets into falling snow or rain.
+
+Like a fire, it takes both: primed conditions and a spark. A dry field with no match stays a field; a match on wet grass fizzles. A cloud too warm or too thin to sustain ice will stay liquid however many seeds it holds, and a primed cloud with no seeds can hang in the sky and drift away.
+
 ## The point in brief
 
 **Clouds are built on scaffolding.** A cloud is far more than pure water. Every cloud droplet forms around a tiny particle floating in the air: a grain of dust, a crystal of sea salt, a fleck of smoke, a bacterium, a scrap of pollen. Water vapor needs these specks to gather on, so the particles in the air are the scaffolding that every cloud is built on.
