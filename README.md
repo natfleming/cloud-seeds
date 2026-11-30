@@ -32,6 +32,12 @@ The **Periodic Table of Cloud Seeds** arranges 88 kinds of airborne particle by 
 
 Monitoring stations track CO₂ every day. Cloud seeds get a fraction of that attention. Every grey tile and missing κ value in this table is a particle still missing a comparable measurement, and a blind spot in forecasts of rain, snowpack and drought. Closing those gaps takes laboratory measurements for each one, long-term ice-nucleus monitoring downwind of farms, forests, coasts and cities, and richer particle types in weather and climate models.
 
+### Every species, every landscape
+
+"Pollen" and "spores" are thousands of different cloud seeds. Pollen ice activity varies widely from one plant species to the next ([Kinney et al. 2024](https://doi.org/10.5194/bg-21-3201-2024)), yet before that study only about 30 plant species had ever had their pollen tested this way. Peach, cherry, apple and chestnut pollen, and the fungal spores of orchards and forests, could each start ice at a different temperature, and most are missing from this table.
+
+The seeds over a valley come from what grows in it, and the mix changes week by week. Each orchard or forest region needs its own inventory: collect the pollen, spores, leaf litter and leaf-surface bacteria of its dominant species, measure each one's lab ice start and κ, and sample the air through the year to chart which ice seeds and droplet seeds are available when.
+
 ## What's in the interactive version
 
 - A cloud-temperature slider: tiles light up as each particle becomes able to start rain or snow.
