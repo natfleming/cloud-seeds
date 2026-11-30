@@ -424,6 +424,10 @@ This raises a research question of our own for cloud seeding, beyond what the 20
 
 **How we water, a trade-off worth studying.** Ice-active bacteria such as *Pseudomonas syringae* multiply on wet leaves, and overhead sprinkler irrigation has been linked to larger leaf-bacteria populations than furrow irrigation (for example, *Xanthomonas* on common bean). In principle, wetting whole canopies could raise the ice seeds a farm or orchard releases. Against that, many ice-active strains are plant pathogens whose disease severity rises with leaf wetness, which is why growers favour drip and furrow irrigation; ice-active bacteria also cause frost injury to crops and fruit trees such as pear, almond, apple and cherry; and sprinklers lose more water to evaporation. Any field test would need to weigh rain-seeding gains against disease, frost and water costs.
 
+## Living seeds and cloud brightness
+
+*In plain words: over the ocean, tiny particles made by plankton give low clouds more and smaller droplets, and those clouds reflect more sunlight back to space.* Low, thick clouds reflect sunlight and cool the surface, while high, thin ice clouds let sunlight through and trap heat ([NASA Earth Observatory](https://earthobservatory.nasa.gov/features/Clouds)). Over a large plankton bloom in the Southern Ocean, satellites counted twice as many cloud droplets as in clouds away from the bloom, with droplets about 30% smaller; the authors traced the extra droplets to isoprene, another gas the plankton release ([Meskhidze & Nenes 2006](https://doi.org/10.1126/science.1131779)). Across the whole Southern Ocean, natural particles from marine life, sulfate formed from plankton's dimethyl sulfide and organic matter in sea spray, explain more than half of the changes in satellite-measured droplet counts, and add more than 10 watts per square metre of reflected summer sunlight over parts of that ocean, comparable to pollution's effect over heavily polluted regions ([McCoy et al. 2015](https://doi.org/10.1126/sciadv.1500157)). Whether plankton use this to steady the climate, the CLAW hypothesis ([Charlson et al. 1987](https://doi.org/10.1038/326655a0)), is still debated ([Quinn & Bates 2011](https://doi.org/10.1038/nature10580)). The open question for land: do forests, crops and soils seed brighter, longer-lived clouds in the same way? In technical terms, added droplet seeds raise droplet number concentration (Nd) at fixed liquid water path, shrinking effective radius and raising cloud albedo (the Twomey effect).
+
 ## Hail: when two kinds of cloud seed collide
 
 **A case study: hail in Kenya's tea country.** Kericho, in Kenya's tea-growing highlands, has the earth's largest known hailfall frequency: up to about 50 hail days in a typical year, and a reported record of 132 hail days in a single year, more than one day in three. In 1982, Russell Schnell found a strong source of ice seeds in the leaf litter of its tea plantations, and aerosols made from that litter kept their ice-making activity ([Schnell 1982](https://doi.org/10.1111/j.2153-3490.1982.tb01796.x)). A rough, unreviewed count of our own, using one year (2024) of NASA satellite active-fire detections, found about 20 times as many fire detections in the sugarcane lowlands about 35 km west of the tea as in the tea zone itself (detections, not separately identified fires; we offer this as a lead for others to check, with the method to be published alongside the data), with fire peaks in March and August that line up with Kericho's historic hail seasons (February to March and August to September), and afternoon lake breezes that carry lowland air upslope just as storms build. One year of matching timing is a clue, not proof.
@@ -571,6 +575,14 @@ To contribute:
 
 - [Atmospheric Periodic Table of Cloud Seeds](https://natfleming.github.io/cloud-seeds/): interactive table and charts
 - [Atmospheric Periodic Table of Cloud Seeds data](https://github.com/natfleming/cloud-seeds/blob/main/data/particles.csv): every value and source
+
+
+**Ocean life and cloud brightness**
+
+- [Charlson, Lovelock, Andreae & Warren 1987, Oceanic phytoplankton, atmospheric sulphur, cloud albedo and climate, Nature 326](https://doi.org/10.1038/326655a0)
+- [McCoy et al. 2015, Natural aerosols explain seasonal and spatial patterns of Southern Ocean cloud albedo, Science Advances 1](https://doi.org/10.1126/sciadv.1500157)
+- [Meskhidze & Nenes 2006, Phytoplankton and cloudiness in the Southern Ocean, Science 314](https://doi.org/10.1126/science.1131779)
+- [Quinn & Bates 2011, The case against climate regulation via oceanic phytoplankton sulphur emissions, Nature 480](https://doi.org/10.1038/nature10580)
 
 ## The people behind the science
 
