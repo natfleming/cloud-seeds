@@ -14,7 +14,7 @@ Like a fire, it takes both: primed conditions and a spark. A dry field with no m
 
 ## The point in brief
 
-**Clouds are built on scaffolding.** A cloud is far more than pure water. Every cloud droplet forms around a tiny particle floating in the air: a grain of dust, a crystal of sea salt, a fleck of smoke, a bacterium, a scrap of pollen. Water vapor needs these specks to gather on, so the particles in the air are the scaffolding that every cloud is built on.
+**Clouds are built on scaffolding.** A cloud is far more than pure water. Even a clear blue sky is full of water: invisible water vapor that has yet to condense into a cloud. Every cloud droplet forms around a tiny particle floating in the air: a grain of dust, a crystal of sea salt, a fleck of smoke, a bacterium, a scrap of pollen. Water vapor needs these specks to gather on, so the particles in the air are the scaffolding that every cloud is built on.
 
 **The scaffolding decides what the cloud does.** Each cloud reaches a fork: rain or snow, or quietly evaporate. A cloud built on the right particles grows ice, and the ice falls as snow or melts into rain on the way down. A cloud built on poor scaffolding holds its water as countless tiny droplets, too small to fall, that drift, thin out and turn back into vapor. Same water, same sky, different scaffolding, different outcome.
 
@@ -66,7 +66,7 @@ A cloud forms in two steps that need different kinds of particle: first vapor co
 
 ### Step one: droplets and κ
 
-Pure water vapor will hardly condense on its own; it needs a surface. Rising air cools until it is slightly supersaturated, typically 0.1 to 1 % above saturation, and vapor condenses onto aerosol particles called cloud condensation nuclei (CCN). A particle that dissolves lowers the vapor pressure over its droplet (the solute or Raoult effect), while the droplet's curvature raises it (the Kelvin effect). The balance sets a critical supersaturation: above it the droplet grows freely into a cloud droplet.
+Even clear sky holds water as invisible vapor that has yet to condense into a cloud. Pure water vapor will hardly condense on its own; it needs a surface. Rising air cools until it is slightly supersaturated, typically 0.1 to 1 % above saturation, and vapor condenses onto aerosol particles called cloud condensation nuclei (CCN). A particle that dissolves lowers the vapor pressure over its droplet (the solute or Raoult effect), while the droplet's curvature raises it (the Kelvin effect). The balance sets a critical supersaturation: above it the droplet grows freely into a cloud droplet.
 
 Petters and Kreidenweis (2007) folded all of a particle's chemistry into one hygroscopicity parameter, κ. Water activity $a_w$ of the solution droplet is
 

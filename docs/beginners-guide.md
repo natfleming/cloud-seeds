@@ -6,7 +6,7 @@ A plain-language companion to the interactive [Periodic Table of Cloud Seeds](ht
 
 ## The big idea in 30 seconds
 
-Every cloud, every raindrop and every snowflake starts on a speck of something floating in the air: dust, salt, smoke, pollen, even bacteria. Water needs these specks twice. First it needs a speck to condense on, and that makes a cloud. Then, in most rain and snow, it needs a rarer speck to freeze on, and that makes the cloud rain or snow.
+Even a clear blue sky is full of water: invisible water vapor that has yet to condense into a cloud. Every cloud, every raindrop and every snowflake starts on a speck of something floating in the air: dust, salt, smoke, pollen, even bacteria. Water needs these specks twice. First it needs a speck to condense on, and that makes a cloud. Then, in most rain and snow, it needs a rarer speck to freeze on, and that makes the cloud rain or snow.
 
 Change the specks in the air, and you change what the clouds do with their water. This guide calls those specks **cloud seeds**.
 
@@ -23,6 +23,8 @@ Like a fire, it takes both: the right conditions and a spark. A match on wet gra
 A cloud is far more than pure water. Every droplet in it formed around a particle, so the particles in the air are the scaffolding the cloud is built on. Different scaffolding builds different clouds. A cloud built on the right particles can grow ice and rain. A cloud built on poor scaffolding can hold its water as countless tiny droplets, too small to fall, until it thins out and evaporates.
 
 ## Step 1: The soda can in the sky (a cloud forms)
+
+Even a clear blue sky is full of water: invisible water vapor that has yet to condense into a cloud. A cloud appears only when that vapor finds particles to condense on.
 
 Take a cold can of soda out of the fridge on a humid day, and within seconds it beads with water. That water was in the air all along as invisible vapor. It needed a cold surface to cling to.
 
