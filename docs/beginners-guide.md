@@ -4,6 +4,8 @@
 
 A plain-language companion to the interactive [Atmospheric Periodic Table of Cloud Seeds](https://natfleming.github.io/cloud-seeds/). For the full scientific version, with formulas and every source, see the [field guide](https://natfleming.github.io/cloud-seeds/field-guide.html).
 
+*This is just the beginning. The table and these guides gather what is known so far about a small share of the thousands of particles that seed clouds, and each new measurement will add to them.*
+
 ## The big idea in 30 seconds
 
 Even a clear blue sky is full of water: invisible water vapor that has yet to condense into a cloud. Every cloud, every raindrop and every snowflake starts on a speck of something floating in the air: dust, salt, smoke, pollen, even bacteria. Water needs these specks twice. First it needs a speck to condense on, and that makes a cloud. Then, in most rain and snow, it needs a rarer speck to freeze on, and that makes the cloud rain or snow.
@@ -107,6 +109,8 @@ It points to a testable idea: **hail may grow where two kinds of cloud seed coll
 **The question.** Are the boundaries where different cloud seeds collide (smoke meeting forest air, dusty farmland meeting a sea breeze, a polluted city meeting clean country air, a high ice cloud dropping crystals into a supercooled one below) hot spots for extreme weather such as hail, cloudbursts and flash floods? And can we predict which mixes intensify a storm and which calm it?
 
 ## What we still need to learn
+
+This project is just the beginning. Here is where it needs to grow next.
 
 - **A more complete list of particles.** The Atmospheric Periodic Table of Cloud Seeds holds 88 kinds of particle, and that is only a start. Thousands of plant species, fungi, bacterial strains, soils, ocean microbes and human-made particles have yet to be catalogued, and each could be a cloud seed with its own temperature and its own season. The list needs to grow, species by species and place by place.
 - **Fungal spores, especially.** Fungi release enormous numbers of spores, and a year of measurements in the Finnish sub-Arctic found that most of the ice seeds active at warmer temperatures there were probably fungal spores. Yet the same study found that only a small fraction of the fungi floating in that air had ever been tested for ice-making. Tested fungi range from strong ice seeds near −3.5 °C to almost none at all, so each kind needs its own measurement.

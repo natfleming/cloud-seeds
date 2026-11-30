@@ -6,7 +6,7 @@
 
 ![Atmospheric Periodic Table of Cloud Seeds](media/poster-wide.png)
 
-Every raindrop and snowflake begins with a speck of something: a grain of desert dust, a fleck of sea salt, a bacterium lifted off a leaf. These specks are cloud seeds. Invisible water vapor needs one to condense into a cloud, and cloud droplets need a rarer kind to freeze into the ice that becomes most of the world's rain and snow. Each kind of seed does this at its own temperature, so the mix of particles drifting up from a forest, a farm, a city or the open ocean helps decide whether the sky stays clear, builds a cloud, or lets the water fall. This table gathers 88 of those seeds, from plankton gas to silver iodide, and ranks them by how readily they turn cloud water into ice.
+Every raindrop and snowflake begins with a speck of something: a grain of desert dust, a fleck of sea salt, a bacterium lifted off a leaf. These specks are cloud seeds. Invisible water vapor needs one to condense into a cloud, and cloud droplets need a rarer kind to freeze into the ice that becomes most of the world's rain and snow. Each kind of seed does this at its own temperature, so the mix of particles drifting up from a forest, a farm, a city or the open ocean helps decide whether the sky stays clear, builds a cloud, or lets the water fall. This table gathers 88 of those seeds, from plankton gas to silver iodide, and ranks them by how readily they turn cloud water into ice. It is a beginning: a first map of 88 seeds out of thousands, built from the lab tests published so far and meant to grow as new measurements arrive.
 
 Every cloud droplet forms on a tiny airborne particle, so the particles in the air are the scaffolding clouds are built on. Rain and snow take two steps:
 
