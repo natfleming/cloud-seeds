@@ -18,6 +18,18 @@ The **Periodic Table of Cloud Seeds** arranges 88 kinds of airborne particle by 
 - **The blue bar** on each tile is κ (kappa), how strongly the particle pulls in water to become a cloud droplet.
 - **Grey "?" tiles** need laboratory measurement.
 
+## Why this matters
+
+**Carbon dioxide moves the global thermostat slowly.** Human-caused warming is now climbing about 0.27 °C per decade ([Forster et al. 2026](https://doi.org/10.5194/essd-18-3889-2026)).
+
+**Cloud seeds work a different dial: how water itself behaves in the sky.** The same supercooled cloud can start snowing at −2 °C on a bacterium, or hold every drop as liquid until −38 °C on sea salt. That 36-degree spread decides whether a cloud rains early, builds into a towering storm first, or drifts on and evaporates. Change the particles in the air (dust storms, wildfire smoke, harvests, pollution, pollen season) and you change where, when and how much rain and snow fall. CO₂ sets the temperature trend; particles help decide what clouds do with the water that warming puts in the air.
+
+**This is the least understood part of the climate system.** The IPCC's latest assessment names aerosols and their effects on clouds as the largest source of uncertainty in how much humans have changed Earth's energy balance. Ice-making particles are among the least measured pieces of that puzzle.
+
+### A call for research
+
+Monitoring stations track CO₂ every day. Cloud seeds get a fraction of that attention. Every grey tile and missing κ value in this table is a particle still waiting for its first published measurement, and a blind spot in forecasts of rain, snowpack and drought. Closing those gaps takes laboratory measurements for each one, long-term ice-nucleus monitoring downwind of farms, forests, coasts and cities, and richer particle types in weather and climate models.
+
 ## What's in the interactive version
 
 - A cloud-temperature slider: tiles light up as each particle becomes able to start rain or snow.
