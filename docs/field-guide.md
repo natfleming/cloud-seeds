@@ -12,13 +12,15 @@ Picture a field at the end of a hot, dry summer. The grass is brittle, the air i
 
 A supercooled cloud is that dry field. Its droplets stay liquid below 0 °C, primed to freeze, waiting for a spark. **Ice-nucleating particles (INPs), the ice seeds, are the match.** A few per litre of air can be enough. Once the first crystals form, they grow fast by pulling water from the droplets around them, and between about −3 and −8 °C, when falling ice collides with a mix of large and small supercooled droplets, it sheds tiny splinters that seed still more ice. A handful of particles can set off a chain reaction that turns a cloud of liquid droplets into falling snow or rain.
 
-Like a fire, it takes both: primed conditions and a spark. A dry field with no match stays a field; a match on wet grass fizzles. A cloud too warm or too thin to sustain ice will stay liquid however many seeds it holds, and a primed cloud with no seeds can hang in the sky and drift away.
+Like a fire, it takes both: primed conditions and a spark. A dry field with no match stays a field; a match on wet grass fizzles. A cloud too warm or too thin to sustain ice will stay liquid however many ice seeds it holds, and a primed cloud with no ice seeds can hang in the sky and drift away.
 
 ## The whole journey in one picture
 
 ![How a cloud makes rain and snow: the whole journey from invisible vapor to rain, with gauges along the way](../media/rainmaking-journey.png)
 
 ## The point in brief
+
+**Two kinds of cloud seed.** This guide uses *cloud seed* for any particle that helps water form a cloud or precipitation, *droplet seed* for a cloud condensation nucleus (CCN), the particle vapor condenses on, and *ice seed* for an ice-nucleating particle (INP), the rarer particle that freezes a supercooled droplet. The same particle can be both, with very different skill at each: sea salt is an excellent CCN and a poor INP, while ice-active bacteria are strong INPs that pull in water only weakly (low κ), although their large size still lets them form droplets. The table ranks ice-seed strength by temperature; its blue bar shows droplet-seed strength (κ).
 
 **Clouds are built on scaffolding.** A cloud is far more than pure water. Even a clear blue sky is full of water: invisible water vapor that has yet to condense into a cloud. Every cloud droplet forms around a tiny particle floating in the air: a grain of dust, a crystal of sea salt, a fleck of smoke, a bacterium, a scrap of pollen. Water vapor needs these specks to gather on, so the particles in the air are the scaffolding that every cloud is built on.
 
@@ -31,14 +33,14 @@ Rain and snow come from two steps, and each step needs its own kind of scaffoldi
 
 Most clouds finish step one. Far fewer finish step two, and most clouds evaporate without ever raining.
 
-A cloud that finishes step one and stalls before step two can look heavy and still fade away. Its water is split among so many tiny droplets that none grows big enough to fall, and with no particle to start freezing, it can stay liquid far below 0 °C until it evaporates. The temperature at which a particle starts freezing is therefore the warmest temperature at which it can open the ice route to rain or snow. Treat it as a property of the particle, a lower limit on what a cloud needs; whether a real cloud rains also depends on its depth, updrafts, moisture and how many seeds it holds. That single number is what this guide and the Atmospheric Periodic Table of Cloud Seeds are about. (The Atmospheric Periodic Table of Cloud Seeds arranges airborne particles the way the chemistry periodic table arranges elements; it is a different chart and lists no chemical elements.)
+A cloud that finishes step one and stalls before step two can look heavy and still fade away. Its water is split among so many tiny droplets that none grows big enough to fall, and with no particle to start freezing, it can stay liquid far below 0 °C until it evaporates. The temperature at which a particle starts freezing is therefore the warmest temperature at which it can open the ice route to rain or snow. Treat it as a property of the particle, a lower limit on what a cloud needs; whether a real cloud rains also depends on its depth, updrafts, moisture and how many ice seeds it holds. That single number is what this guide and the Atmospheric Periodic Table of Cloud Seeds are about. (The Atmospheric Periodic Table of Cloud Seeds arranges airborne particles the way the chemistry periodic table arranges elements; it is a different chart and lists no chemical elements.)
 
 Every raindrop and snowflake starts on a speck of airborne material, and the specks that can start ice at the warmest temperatures are biological material: living cells, but also dead cells, detached fragments and single molecules. The warmer a particle freezes cloud water, the sooner and lower a cloud can make precipitation. A plant bacterium, *Pseudomonas syringae*, turns supercooled cloud water to ice near −2 °C. Desert dust needs about −12 °C or colder, soot about −35 °C, and sea salt waits for the deep cold of cirrus clouds below −38 °C.
 
 Particles do two separate jobs in a cloud, and almost no particle excels at both:
 
 - **Seeding droplets.** Water-loving (hygroscopic) particles such as sea salt and sulfate pull vapor onto themselves and become cloud droplets. Scientists score this with a single number, κ (kappa), from about 0 for soot to 1.28 for sodium chloride (the value for cloud-droplet activation of pure NaCl).
-- **Seeding ice.** A rare few particles, called ice-nucleating particles (INPs, the seeds that start rain and snow), arrange water into an ice lattice. Each type has its own warmest working temperature, its "onset": the warmest temperature at which it can start the ice that leads to precipitation. Outside the tropics, most rain and snow begins as ice in a cloud, so this temperature decides how early, how low and how easily a cloud can rain or snow.
+- **Seeding ice.** A rare few particles, called ice-nucleating particles (INPs, the ice seeds that start rain and snow), arrange water into an ice lattice. Each type has its own warmest working temperature, its "onset": the warmest temperature at which it can start the ice that leads to precipitation. Outside the tropics, most rain and snow begins as ice in a cloud, so this temperature decides how early, how low and how easily a cloud can rain or snow.
 
 Five findings carry the rest of this guide:
 
@@ -108,9 +110,9 @@ with $\sigma_w$ the surface tension of water, $M_w$ its molar mass, $\rho_w$ its
 
 **The sidewalk-salt comparison.** The 0 °C figure is the equilibrium melting point of ice, the temperature at which ice and liquid water coexist. Freezing begins only once an ice embryo forms, and what the water contains shifts that temperature in either direction. Dissolved solutes lower it: road salt melts sidewalk ice by depressing the melting point, and the same water-activity effect pushes the homogeneous freezing threshold of solution droplets below −38 °C ([Koop et al. 2000](https://doi.org/10.1038/35020537)). Ice-nucleating particles raise it, giving droplets a template that freezes them anywhere from about −38 °C up to −2 °C. Atmospheric particles act on both sides of this balance, so the aerosol a cloud carries sets when its supercooled water glaciates, and through that, whether and where it precipitates.
 
-Liquid cloud water stays liquid well below 0 °C. Small droplets supercool, and pure droplets freeze spontaneously (homogeneous freezing) only near −38 °C. Between 0 and −38 °C, ice needs a template: an ice-nucleating particle (INP, a rain and snow seed) whose surface holds water molecules in an ice-like arrangement long enough for a stable ice embryo to form (heterogeneous nucleation).
+Liquid cloud water stays liquid well below 0 °C. Small droplets supercool, and pure droplets freeze spontaneously (homogeneous freezing) only near −38 °C. Between 0 and −38 °C, ice needs a template: an ice-nucleating particle (INP, a ice seed) whose surface holds water molecules in an ice-like arrangement long enough for a stable ice embryo to form (heterogeneous nucleation).
 
-INPs (rain and snow seeds) act through several pathways:
+INPs (ice seeds) act through several pathways:
 
 - **Immersion freezing**, the pathway in this guide: the particle sits inside a supercooled droplet and triggers freezing as it cools. It dominates in mixed-phase clouds.
 - **Condensation freezing**: ice forms as the particle activates into a droplet.
@@ -138,7 +140,7 @@ A dissolving salt is excellent for droplets, but dissolving erases the solid sur
 
 *In plain words: the temperature where ice first appears decides how soon, how low and how easily a cloud can make rain or snow.*
 
-The temperature at which a cloud first makes ice decides when, where and how hard it rains or snows. A cloud seeded by warm-onset INPs (rain seeds that work near 0 °C) can start precipitating lower, sooner and from shallower clouds; a cloud waiting for cold-onset dust must climb higher and grow taller first.
+The temperature at which a cloud first makes ice decides when, where and how hard it rains or snows. A cloud seeded by warm-onset INPs (ice seeds that work near 0 °C) can start precipitating lower, sooner and from shallower clouds; a cloud waiting for cold-onset dust must climb higher and grow taller first.
 
 ### Ice grows at the expense of droplets
 
@@ -150,7 +152,7 @@ Below 0 °C the saturation vapor pressure over ice is lower than over liquid wat
 
 *In plain words: in a narrow temperature band, growing ice can shatter off splinters that start more ice, like sparks spreading a fire.*
 
-In this narrow window, rimed ice particles shed splinters as droplets freeze onto them (the Hallett–Mossop process), and each splinter seeds a new crystal. A handful of primary ice crystals can become thousands. Only biological INPs (living rain seeds), and a few unusual minerals, start freezing inside this window, which gives them influence out of proportion to their numbers. Murray et al. (2012) cite a glaciating cumulus cloud in which about 10⁻⁵ ice nuclei per cm³ (one per 100 litres of air) near −7.5 °C was enough to glaciate the cloud through this mechanism.
+In this narrow window, rimed ice particles shed splinters as droplets freeze onto them (the Hallett–Mossop process), and each splinter seeds a new crystal. A handful of primary ice crystals can become thousands. Only biological INPs (living ice seeds), and a few unusual minerals, start freezing inside this window, which gives them influence out of proportion to their numbers. Murray et al. (2012) cite a glaciating cumulus cloud in which about 10⁻⁵ ice nuclei per cm³ (one per 100 litres of air) near −7.5 °C was enough to glaciate the cloud through this mechanism.
 
 ### What changes for weather and climate
 
@@ -158,7 +160,7 @@ In this narrow window, rimed ice particles shed splinters as droplets freeze ont
 
 - **Precipitation timing and location.** Earlier ice means precipitation from shallower, warmer clouds and closer to where the particles were emitted.
 - **Cloud reflectivity.** Liquid clouds of many small droplets reflect more sunlight than ice clouds. Turning a shallow supercooled cloud to ice can thin it out and darken it, which matters for mid- to high-latitude climate.
-- **Feedbacks with the land surface.** Rain splashes bacteria, fungal spores and plant fragments back into the air. Morris and colleagues call this loop the bioprecipitation cycle: vegetation that supplies warm-onset INPs (rain seeds) may help seed the rain that sustains it. It remains a proposed feedback; their review finds the evidence supports its plausibility (Morris et al. 2014).
+- **Feedbacks with the land surface.** Rain splashes bacteria, fungal spores and plant fragments back into the air. Morris and colleagues call this loop the bioprecipitation cycle: vegetation that supplies warm-onset INPs (ice seeds) may help seed the rain that sustains it. It remains a proposed feedback; their review finds the evidence supports its plausibility (Morris et al. 2014).
 
 The weight of evidence supports a strong local and regional biological effect, concentrated in shallow mixed-phase clouds, mountain clouds and air downwind of crops, forests and grasslands. Global models still assign most primary ice to mineral dust, because dust is so abundant at colder temperatures. Both statements hold at once, and Section 6 shows why.
 
@@ -166,7 +168,7 @@ The weight of evidence supports a strong local and regional biological effect, c
 
 *In plain words: CO₂ slowly warms the whole planet, while cloud seeds change what clouds do with their water right now.*
 
-Carbon dioxide moves the global thermostat slowly: human-caused warming climbed about 0.27 °C per decade over 2016 to 2025 (Forster et al. 2026, Indicators of Global Climate Change 2025). Cloud seeds work a different dial, how water itself behaves in the sky. The particles matter enormously: in lab tests, the best biological seeds start ice around 30 °C warmer than many dusts, clays and soot, and more than 35 °C warmer than cloud droplets with nothing to freeze on. A cloud carrying those seeds can begin making snow and rain at temperatures where the same cloud without them would stay liquid. Particles act on clouds quickly and locally, and the spread in their behaviour is enormous: in lab tests the most active bacteria start ice near −2 °C, many dusts near −15 to −25 °C, and droplets with nothing to freeze on hold out until about −38 °C. The seeds a cloud carries therefore help decide whether it glaciates early from a shallow layer, waits until it towers higher and colder, or persists as a bright liquid sheet; its depth, updrafts and moisture decide the rest.
+Carbon dioxide moves the global thermostat slowly: human-caused warming climbed about 0.27 °C per decade over 2016 to 2025 (Forster et al. 2026, Indicators of Global Climate Change 2025). Cloud seeds work a different dial, how water itself behaves in the sky. The particles matter enormously: in lab tests, the best biological ice seeds start ice around 30 °C warmer than many dusts, clays and soot, and more than 35 °C warmer than cloud droplets with nothing to freeze on. A cloud carrying those ice seeds can begin making snow and rain at temperatures where the same cloud without them would stay liquid. Particles act on clouds quickly and locally, and the spread in their behaviour is enormous: in lab tests the most active bacteria start ice near −2 °C, many dusts near −15 to −25 °C, and droplets with nothing to freeze on hold out until about −38 °C. The ice seeds a cloud carries therefore help decide whether it glaciates early from a shallow layer, waits until it towers higher and colder, or persists as a bright liquid sheet; its depth, updrafts and moisture decide the rest.
 
 The two effects are measured differently, so the comparison needs care:
 
@@ -264,7 +266,7 @@ Ammonium sulfate (κ 0.61), ammonium nitrate (0.67), sulfuric acid (about 0.9) a
 
 ## Efficiency versus abundance
 
-*In plain words: a strong seed that is rare can matter less than a weak seed that is everywhere. This chart compares strength.*
+*In plain words: a strong ice seed that is rare can matter less than a weak ice seed that is everywhere. This chart compares strength.*
 
 Per unit of surface, the best biological ice nuclei outperform minerals by 15 to 25 °C, but minerals win globally because the air holds vastly more of them.
 
@@ -290,7 +292,7 @@ nₛ describes surfaces; clouds count particles. The [Atmospheric Periodic Table
 
 *In plain words: biological ice seeds are powerful but rare, so dust still supplies most ice seeds worldwide.*
 
-Ice-nucleating particles are rare in any air mass. Measured INP concentrations (rain and snow seeds) range from below 10⁻⁵ to above 10³ per standard litre of air between −10 and −35 °C (Kanji et al. 2017), while the same litre holds hundreds of thousands to millions of aerosol particles. Biological particles are a small slice of that population, and only a fraction of them are ice active.
+Ice-nucleating particles are rare in any air mass. Measured INP concentrations (ice seeds) range from below 10⁻⁵ to above 10³ per standard litre of air between −10 and −35 °C (Kanji et al. 2017), while the same litre holds hundreds of thousands to millions of aerosol particles. Biological particles are a small slice of that population, and only a fraction of them are ice active.
 
 The local picture differs sharply. In fresh snow, ice-active bacteria detected by genetic markers explained only a small share of the ice nuclei active at −10 °C, yet heating the samples removed about 85 % of that activity on average, the signature of heat-sensitive biological material (Hill et al. 2014). Which organisms or molecules supply the rest remains open. Above about −15 °C, where dust is nearly inactive, these biological sources dominate.
 
@@ -300,13 +302,13 @@ The local picture differs sharply. In fresh snow, ice-active bacteria detected b
 
 Biological ice seeds follow the growing season: at mid-latitudes they rise from early spring, peak in summer and early autumn, and fall to a winter minimum. The Southern Hemisphere runs the same cycle about six months later.
 
-The [Atmospheric Periodic Table of Cloud Seeds](https://natfleming.github.io/cloud-seeds/) carries a week-by-week calendar of 24 biological ice makers, with a Northern/Southern Hemisphere switch, a marker for the current week, and each row labelled with its ice-onset temperature. Read down any week to see which warm-onset seeds are available.
+The [Atmospheric Periodic Table of Cloud Seeds](https://natfleming.github.io/cloud-seeds/) carries a week-by-week calendar of 24 biological ice makers, with a Northern/Southern Hemisphere switch, a marker for the current week, and each row labelled with its ice-onset temperature. Read down any week to see which warm-onset ice seeds are available.
 
 ### The Northern Hemisphere year in four stages
 
 1. **Winter to early spring (December to April).** Juniper pollen from December (Ashe juniper, the Texas "mountain cedar", peaks in mid-January; eastern red cedar follows from February to April), alder pollen from late January to March, then the spring phytoplankton bloom feeding the sea-surface microlayer, and soil dust from spring tillage.
 2. **Spring (April to June).** Birch, oak, pine and spruce pollen, with sub-pollen particles released when spring storms burst wet grains, and a first, smaller wave of mushroom spores in May and June ([Hernández Trejo et al. 2013](https://www.aaem.pl/Airborne-spores-of-Basidiomycetes-in-Merida-SW-Spain-,71993,0,2.html)). Norway spruce flowers from mid-April to mid-June; in Alaska spruce releases its pollen from June to mid-July.
-3. **Summer (June to September).** The warm-onset peak: ice-active bacteria on leaves, *Fusarium* on crops, rust and smut spores (smut can rise from late spring as cereal heads emerge and lawns are mown), grass pollen, and the heaviest load of common fungal spores. Year-long measurements in a boreal forest found INP (rain seed) concentrations lowest in winter, with maxima in early and late summer (Schneider et al. 2021).
+3. **Summer (June to September).** The warm-onset peak: ice-active bacteria on leaves, *Fusarium* on crops, rust and smut spores (smut can rise from late spring as cereal heads emerge and lawns are mown), grass pollen, and the heaviest load of common fungal spores. Year-long measurements in a boreal forest found INP (ice seed) concentrations lowest in winter, with maxima in early and late summer (Schneider et al. 2021).
 4. **Autumn (September to November).** The main peak of mushroom basidiospores, ragweed pollen until the first frost, harvest dust and *Mortierella*-bearing soil, then decaying leaf litter.
 
 Lichens and mosses supply ice nuclei year-round wherever they grow.
@@ -410,7 +412,7 @@ Every number in this project comes from a peer-reviewed paper or conference abst
 
 ## How many seeds: concentration and haze
 
-A cloud feels strength times numbers: ice seeds per litre of air = particles per litre × the share that are ice-active at that temperature. Over land, bacteria typically number more than 10,000 cells per cubic metre (Burrows et al. 2009), and about 1 natural *Pseudomonas* cell in 10,000 was ice-active between −7 and −11 °C (Möhler et al. 2008), giving roughly 0.001 ice seeds per litre: strong seeds, but few. Dust starts ice colder but can vastly outnumber them. Measured ice-seed counts span from below 0.00001 to above 1,000 per litre between −10 and −35 °C, and DeMott et al. (2010) found they track temperature and the number of particles larger than 0.5 µm; in their climate model each tenfold change shifted global cloud radiative forcing by about 1 W m⁻².
+A cloud feels strength times numbers: ice seeds per litre of air = particles per litre × the share that are ice-active at that temperature. Over land, bacteria typically number more than 10,000 cells per cubic metre (Burrows et al. 2009), and about 1 natural *Pseudomonas* cell in 10,000 was ice-active between −7 and −11 °C (Möhler et al. 2008), giving roughly 0.001 ice seeds per litre: strong ice seeds, but few. Dust starts ice colder but can vastly outnumber them. Measured ice-seed counts span from below 0.00001 to above 1,000 per litre between −10 and −35 °C, and DeMott et al. (2010) found they track temperature and the number of particles larger than 0.5 µm; in their climate model each tenfold change shifted global cloud radiative forcing by about 1 W m⁻².
 
 Concentration also cuts the other way. When the air is crowded with droplet seeds, cloud water spreads across so many tiny droplets that none grows big enough to fall: a haze that holds its water. Rosenfeld (2000) used satellite images to show pollution plumes downwind of cities, power plants and a lead smelter where cloud droplets shrank and rain and snow were suppressed. The right mix sits in between: enough droplet seeds to build a cloud, and enough ice seeds, warm enough, to turn it into rain or snow.
 
@@ -426,7 +428,7 @@ This raises a research question of our own for cloud seeding, beyond what the 20
 
 **How we water, a trade-off worth studying.** Ice-active bacteria such as *Pseudomonas syringae* multiply on wet leaves, and overhead sprinkler irrigation has been linked to larger leaf-bacteria populations than furrow irrigation (for example, *Xanthomonas* on common bean). In principle, wetting whole canopies could raise the ice seeds a farm or orchard releases. Against that, many ice-active strains are plant pathogens whose disease severity rises with leaf wetness, which is why growers favour drip and furrow irrigation; ice-active bacteria also cause frost injury to crops and fruit trees such as pear, almond, apple and cherry; and sprinklers lose more water to evaporation. Any field test would need to weigh rain-seeding gains against disease, frost and water costs.
 
-## Living seeds and cloud brightness
+## Living droplet seeds and cloud brightness
 
 *In plain words: over the ocean, tiny particles made by plankton give low clouds more and smaller droplets, and those clouds reflect more sunlight back to space.* Low, thick clouds reflect sunlight and cool the surface, while high, thin ice clouds let sunlight through and trap heat ([NASA Earth Observatory](https://earthobservatory.nasa.gov/features/Clouds)). Over a large plankton bloom in the Southern Ocean, satellites counted twice as many cloud droplets as in clouds away from the bloom, with droplets about 30% smaller; the authors traced the extra droplets to isoprene, another gas the plankton release ([Meskhidze & Nenes 2006](https://doi.org/10.1126/science.1131779)). Across the whole Southern Ocean, natural particles from marine life, sulfate formed from plankton's dimethyl sulfide and organic matter in sea spray, explain more than half of the changes in satellite-measured droplet counts, and add more than 10 watts per square metre of reflected summer sunlight over parts of that ocean, comparable to pollution's effect over heavily polluted regions ([McCoy et al. 2015](https://doi.org/10.1126/sciadv.1500157)). Whether plankton use this to steady the climate, the CLAW hypothesis ([Charlson et al. 1987](https://doi.org/10.1038/326655a0)), is still debated ([Quinn & Bates 2011](https://doi.org/10.1038/nature10580)). Forests do it too. Over Finland's boreal forest, gases released by trees formed particles that added cloud droplets and made clouds brighter, and both steps strengthen as the air warms, so this natural effect could slow warming ([Yli-Juuti et al. 2021](https://doi.org/10.1038/s41467-021-25850-7)). The open question: which forests, crops and soils seed the brightest, longest-lived clouds, and in which seasons? In technical terms, added droplet seeds raise droplet number concentration (Nd) at fixed liquid water path, shrinking effective radius and raising cloud albedo (the Twomey effect).
 
@@ -463,7 +465,7 @@ To contribute:
 | --- | --- |
 | Aerosol | Tiny solid or liquid particles suspended in air |
 | CCN (cloud condensation nucleus) | A particle on which vapor condenses to form a cloud droplet |
-| INP (ice-nucleating particle, rain and snow seed) | A particle that triggers freezing of supercooled water above −38 °C |
+| INP (ice-nucleating particle, ice seed) | A particle that triggers freezing of supercooled water above −38 °C |
 | Supercooled water | Liquid water below 0 °C, common in clouds |
 | Homogeneous freezing | Spontaneous freezing of pure droplets near −38 °C |
 | Heterogeneous nucleation | Freezing triggered by a foreign surface |
