@@ -56,8 +56,8 @@ Morris and colleagues propose a bioprecipitation feedback: vegetation releases i
 
 ## What's in the interactive version
 
-- A cloud-temperature slider: tiles light up as each particle becomes able to start rain or snow.
-- A droplet view showing which particles form cloud droplets, by size and supersaturation.
+- **Step 1: Cloud forms.** See which particles turn invisible water vapor into visible cloud droplets, by particle size and humidity.
+- **Step 2: Rain & snow begin.** Slide the cloud temperature and watch each particle light up once it can start ice, the first step toward rain and snow in most clouds outside the tropics.
 - A full reference sheet for every particle: what it is, where it comes from, and its sources.
 - A week-by-week calendar of biological rainmakers for both hemispheres.
 - Charts rebuilt from Murray et al. (2012), *Chem. Soc. Rev.* 41, 6519, Fig. 18 and Table 2.

@@ -47,6 +47,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 #temp,#dtemp{direction:rtl}
 .cnt{font-variant-numeric:tabular-nums}
 @media(min-width:821px){#tcnt,#dcnt{width:26em}}
+.vnote{margin:4px 0 0;font-size:15px;line-height:1.5;color:var(--mute);max-width:90ch}.vnote b{color:var(--ink)}
 .toplinks{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 10px}.toplinks a{font-size:15px;font-weight:600;color:var(--wet);text-decoration:none;border:1px solid var(--wet);border-radius:999px;padding:5px 12px}.toplinks a:first-child{background:var(--wet);color:#fff}
 .by{font-size:17px;color:var(--mute);margin:2px 0 6px;letter-spacing:.01em}.by b{color:var(--ink)}
 .credit{margin-top:28px;padding-top:16px;border-top:1px solid var(--line);font-size:15px;color:var(--mute)}.credit b{color:var(--ink)}
@@ -204,19 +205,21 @@ input[type=range]:focus-visible{outline:2px solid var(--wet);outline-offset:4px;
   </div>
   <div class="ctrl">
     <div class="segs">
-      <div class="seg" role="group" aria-label="View"><button id="vIce" aria-pressed="true">Ice view</button><button id="vDrop" aria-pressed="false">Droplet view</button></div>
+      <div class="seg" role="group" aria-label="View"><button id="vDrop" aria-pressed="false">☁️ Step 1: Cloud forms</button><button id="vIce" aria-pressed="true">🌨️ Step 2: Rain &amp; snow begin</button></div>
       <div class="seg" role="group" aria-label="Colour tiles by"><button id="mFam" aria-pressed="true">Family</button><button id="mAff" aria-pressed="false">Water affinity</button></div>
     </div>
+    <p class="vnote" id="iceNote"><b>Step 2, ice: how rain and snow begin.</b> Cloud droplets stay liquid far below 0 °C until something freezes them. Outside the tropics, most rain and snow starts this way: a few droplets freeze on ice seeds, the ice grows heavy and falls. Slide the cloud temperature: a tile lights up once the cloud is as cold as the temperature where that particle started ice in lab tests. Lit means it <i>can</i> start ice there; whether the cloud actually rains also depends on the weather.</p>
     <div class="temp" id="iceCtl">
       <div class="read" id="tread">−15 °C</div>
       <div class="slide"><label for="temp">Cloud temperature, warm to cold: tiles light up once the cloud is as cold as that particle's lab ice start</label><input id="temp" type="range" min="-40" max="0" step="1" value="-15"></div>
       <div class="cnt" id="tcnt"></div>
     </div>
+    <p class="vnote" id="dropNote" hidden><b>Step 1, droplets: how a cloud forms.</b> Water vapor is invisible. When rising air cools, the vapor condenses onto particles and becomes droplets, and billions of droplets make the cloud you can see. A tile lights up when that particle, at the chosen size, can become a cloud droplet (a cloud condensation nucleus) at the chosen humidity. Clouds form just past 100% relative humidity; the tiny excess, called supersaturation, is usually 0.1 to 1%. Water-loving salts do this easily; water-repelling soot and dust need much wetter air.</p>
     <div class="temp" id="dropCtl" hidden>
       <div class="read" id="dread">10 °C</div>
       <div class="slide"><label for="dtemp">Cloud-base temperature, warm to cold: tiles light up when a particle of the chosen size becomes a cloud droplet (CCN) at the chosen supersaturation</label><input id="dtemp" type="range" min="-20" max="35" step="1" value="10"></div>
       <div class="seg" role="group" aria-label="Particle size"><button data-sz="typ" aria-pressed="true">Typical size</button><button data-sz="0.1" aria-pressed="false">All 0.1 µm</button><button data-sz="1" aria-pressed="false">All 1 µm</button></div>
-      <div class="seg" role="group" aria-label="Supersaturation"><button data-ss="0.1" aria-pressed="false">0.1%</button><button data-ss="0.3" aria-pressed="true">0.3%</button><button data-ss="1" aria-pressed="false">1%</button></div>
+      <div class="seg" role="group" aria-label="Humidity (supersaturation)"><button data-ss="0.1" aria-pressed="false">Humidity 100.1%</button><button data-ss="0.3" aria-pressed="true">100.3%</button><button data-ss="1" aria-pressed="false">101%</button></div>
       <div class="cnt" id="dcnt"></div>
     </div>
   </div>
@@ -628,7 +631,7 @@ const paint=()=>{
   document.getElementById('tread').textContent=deg(T)+' C';
   document.getElementById('dread').textContent=deg(DT)+' C';
   document.getElementById('tcnt').innerHTML=T<=-38?'<b>Below −38 °C</b> every droplet freezes on its own, with or without a rain seed.':`<b>${on} of ${D.length}</b> particle types started ice at this temperature or warmer in lab tests. Ice is the first step toward snow and rain in most clouds outside the tropics.`;
-  document.getElementById('dcnt').innerHTML=`<b>${on} of ${D.length}</b> become cloud droplets at ${SS}% supersaturation, ${SZ==='typ'?'each at its typical airborne size':'all at '+fsz(+SZ)}. Corner shows the supersaturation each needs. Big particles activate easily even when they repel water; small ones need salt.`;
+  document.getElementById('dcnt').innerHTML=`<b>${on} of ${D.length}</b> become cloud droplets at ${(100+ +SS).toFixed(1)}% humidity (${SS}% supersaturation), ${SZ==='typ'?'each at its typical airborne size':'all at '+fsz(+SZ)}. Corner shows the supersaturation each needs. Big particles activate easily even when they repel water; small ones need salt.`;
   showCard();drawF();drawN();drawCal();
 };
 
@@ -695,7 +698,7 @@ szb.forEach(b=>b.addEventListener('click',()=>{SZ=b.dataset.sz;szb.forEach(x=>x.
 const ssb=[...document.querySelectorAll('[data-ss]')];
 ssb.forEach(b=>b.addEventListener('click',()=>{SS=+b.dataset.ss;ssb.forEach(x=>x.setAttribute('aria-pressed',x===b));paint()}));
 const vI=document.getElementById('vIce'),vD=document.getElementById('vDrop');
-const setView=v=>{view=v;vI.setAttribute('aria-pressed',v==='ice');vD.setAttribute('aria-pressed',v==='drop');document.getElementById('iceCtl').hidden=v!=='ice';document.getElementById('dropCtl').hidden=v!=='drop';paint()};
+const setView=v=>{view=v;vI.setAttribute('aria-pressed',v==='ice');vD.setAttribute('aria-pressed',v==='drop');document.getElementById('iceCtl').hidden=v!=='ice';document.getElementById('dropCtl').hidden=v!=='drop';document.getElementById('iceNote').hidden=v!=='ice';document.getElementById('dropNote').hidden=v!=='drop';paint()};
 vI.addEventListener('click',()=>setView('ice'));vD.addEventListener('click',()=>setView('drop'));
 const mF=document.getElementById('mFam'),mA=document.getElementById('mAff'),lg=document.getElementById('legend');
 const setMode=m=>{mode=m;mF.setAttribute('aria-pressed',m==='fam');mA.setAttribute('aria-pressed',m==='aff');
