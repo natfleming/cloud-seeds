@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Periodic Table of Cloud Seeds · Natalie Fleming</title>
+<meta name="author" content="Natalie Fleming">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday science reference, precise and calm
+   IDEA a wall periodic table from a chemistry classroom, re-ordered by the temperature where each particle makes ice
+   PICTURE the table itself: rows = freezing temperature band, columns = particle family, tile bar = hygroscopicity
+   COLOUR white ground, ice-blue temperature rail, one hue per family, tan-to-blue for water affinity
+   TYPE Barlow Condensed for symbols and titles + Inter
+   LAYOUT title and finding across top, controls strip, table full width (sideways scroll on phones), detail card, range chart */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1317);--ink:light-dark(#101418,#e9eef2);--mute:light-dark(#56606a,#9aa6b1);--line:light-dark(#dde3e8,#26313a);--panel:light-dark(#f2f6f9,#161e25);
+--bac:light-dark(#2b8a3e,#69db7c);--fun:light-dark(#8d5a2b,#d9a066);--pol:light-dark(#b07d00,#ffd43b);--sea:light-dark(#1971c2,#74c0fc);--dust:light-dark(#d9480f,#ff922b);--min:light-dark(#6741d9,#b197fc);--vol:light-dark(#c92a2a,#ff8787);--cmb:light-dark(#343a40,#ced4da);--sec:light-dark(#0b7285,#66d9e8);
+--dry:light-dark(#a87a3d,#c9a06a);--wet:light-dark(#1864ab,#4dabf7)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(22px,3.5vw,48px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2{font-family:"Barlow Condensed",Inter,sans-serif;font-weight:700;letter-spacing:-.01em;line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,5vw,52px)}
+h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:8px}
+.lede{max-width:68ch;color:var(--mute);margin:12px 0 0}
+.lede b{color:var(--ink);font-weight:600}
+.top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px;align-items:end}
+.anat{display:flex;gap:14px;align-items:center;background:var(--panel);border-radius:12px;padding:14px}
+.anat p{margin:0;font-size:14px;color:var(--mute);line-height:1.45}
+.anat p b{color:var(--ink)}
+.segs{display:flex;flex-wrap:wrap;gap:10px}
+.temp[hidden]{display:none}
+.ctrl{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;align-items:center;margin-top:24px;padding:16px 18px;border:1px solid var(--line);border-radius:14px}
+.temp{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.read{min-width:3.3em;text-align:right;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:clamp(40px,6vw,56px);line-height:1;white-space:nowrap;color:var(--wet);font-variant-numeric:tabular-nums}
+.temp label{font-size:14px;color:var(--mute);display:block}
+.temp .cnt{font-size:15px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:10px;border-radius:5px;background:linear-gradient(90deg,#c5f6fa,#74c0fc,#1c5fa8,#0b2a52)}
+input[type=range]::-moz-range-track{height:10px;border-radius:5px;background:linear-gradient(90deg,#c5f6fa,#74c0fc,#1c5fa8,#0b2a52)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;margin-top:-9px;border-radius:50%;background:var(--bg);border:3px solid var(--wet)}
+input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:var(--bg);border:3px solid var(--wet)}
+#temp,#dtemp{direction:rtl}
+.cnt{font-variant-numeric:tabular-nums}
+@media(min-width:821px){#tcnt,#dcnt{width:26em}}
+.by{font-size:17px;color:var(--mute);margin:2px 0 6px;letter-spacing:.01em}.by b{color:var(--ink)}
+.credit{margin-top:28px;padding-top:16px;border-top:1px solid var(--line);font-size:15px;color:var(--mute)}.credit b{color:var(--ink)}
+input[type=range]:focus-visible{outline:2px solid var(--wet);outline-offset:4px;border-radius:6px}
+.slide{flex:1 1 260px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{font:500 15px Inter,sans-serif;min-height:44px;padding:0 16px;border:0;background:transparent;color:var(--ink);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.seg button:focus-visible{outline:2px solid var(--wet);outline-offset:-3px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:14px;font-size:14px;color:var(--mute)}
+.legend span{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.legend i{width:12px;height:12px;border-radius:3px;background:var(--c)}
+.grad{width:120px;height:10px;border-radius:5px;background:linear-gradient(90deg,var(--dry),var(--wet))}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:6px}
+.hint{display:none;font-size:13px;color:var(--mute);margin:10px 0 0}
+.pt{display:grid;grid-template-columns:76px repeat(9,108px);gap:8px;width:max-content;margin-top:18px}
+.ch{font:600 14px/1.2 Inter,sans-serif;color:var(--c);padding:0 2px 4px;border-bottom:3px solid var(--c);align-self:end}
+.rl{border-radius:10px;padding:10px 8px;font-size:13px;line-height:1.3;color:#fff;display:flex;flex-direction:column;gap:2px}
+.rl b{font:700 26px/1 "Barlow Condensed",sans-serif}
+.cell{display:flex;flex-direction:column;gap:8px;padding-block:6px;border-top:1px dashed var(--line)}
+.tile{all:unset;box-sizing:border-box;width:108px;height:106px;border-radius:9px;padding:6px 8px 8px;cursor:pointer;display:grid;grid-template-rows:auto 1fr auto auto;background:color-mix(in srgb,var(--c) 13%,var(--bg));border:1.5px solid color-mix(in srgb,var(--c) 50%,var(--bg));transition:opacity .25s,filter .25s,transform .15s}
+.tile:hover{transform:translateY(-2px)}
+.tile:focus-visible{outline:3px solid var(--wet);outline-offset:2px}
+.tile.sel{border-color:var(--ink);box-shadow:0 0 0 2px var(--ink)}
+.tile.off{opacity:.33;filter:grayscale(.85)}
+.tile .r{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+.tile .r em{font-style:normal;color:var(--ink);font-weight:600;white-space:nowrap}
+.tile .s{font:700 36px/1 "Barlow Condensed",sans-serif;color:var(--c);align-self:center}
+.tile .n{font-size:13px;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kb{height:5px;border-radius:3px;background:color-mix(in srgb,var(--ink) 10%,transparent);margin-top:5px;overflow:hidden}
+.kb i{display:block;height:100%;background:var(--wet)}
+.kb.nk{background:repeating-linear-gradient(90deg,var(--mute) 0 4px,transparent 4px 8px);opacity:.6}
+.trk .nd{position:absolute;left:0;top:0;font-size:13px;color:var(--mute);font-style:italic}
+.card{display:grid;grid-template-columns:150px minmax(0,1fr);gap:22px;background:var(--panel);border-radius:16px;padding:20px;margin-top:22px;scroll-margin-top:16px}
+.big{border-radius:12px;aspect-ratio:1;display:flex;flex-direction:column;justify-content:space-between;padding:10px 12px;background:color-mix(in srgb,var(--c) 16%,var(--bg));border:2px solid var(--c)}
+.big .s{font:700 64px/1 "Barlow Condensed",sans-serif;color:var(--c)}
+.big .r{display:flex;justify-content:space-between;font-size:14px;color:var(--mute)}
+.card h3{font:700 30px/1.05 "Barlow Condensed",sans-serif;margin:0}
+.card .fam{color:var(--c);font-weight:600;font-size:14px;margin:4px 0 12px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:10px 22px;margin-bottom:12px}
+.facts div{font-size:14px;color:var(--mute)}
+.facts b{display:block;font:700 26px/1.1 "Barlow Condensed",sans-serif;color:var(--ink);white-space:nowrap}
+.card p{margin:6px 0 0;max-width:72ch;font-size:15px}
+.card p span{font-weight:600}
+.rows{margin-top:16px}
+.axis,.row{display:grid;grid-template-columns:13em minmax(0,1fr);gap:12px;align-items:center}
+.axis .tk{position:relative;height:22px;font-size:13px;color:var(--mute)}
+.axis .tk span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.row{padding:3px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.row:hover{background:var(--panel)}
+.row .lb{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .lb b{display:inline-block;width:2.4em;font-family:"Barlow Condensed",sans-serif;font-size:17px;color:var(--c)}
+.trk{position:relative;height:16px}
+.trk .bar{position:absolute;top:2px;height:12px;border-radius:6px;background:linear-gradient(90deg,var(--c),color-mix(in srgb,var(--c) 25%,var(--bg)))}
+.trk .cir{position:absolute;top:2px;height:12px;right:0;width:5%;border-radius:6px;background:repeating-linear-gradient(135deg,var(--c) 0 3px,transparent 3px 6px)}
+.trk .hom,.axis .hom{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--ink);opacity:.5}
+.fig{position:relative;min-height:360px;margin-top:14px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig svg text{font:13px Inter,sans-serif;fill:var(--mute);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.fread{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:10px 20px;margin-top:12px}
+.fread div{border-left:4px solid var(--c);padding-left:10px;font-size:14px;color:var(--mute)}
+.fread b{display:block;font:700 24px/1.1 "Barlow Condensed",sans-serif;color:var(--ink);white-space:nowrap}
+.ask{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;margin-top:16px;padding:16px 18px;border:1.5px dashed var(--mute);border-radius:14px}
+.ask p{margin:0;max-width:70ch;font-size:15px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none;white-space:nowrap}
+.btn:focus-visible{outline:2px solid var(--wet);outline-offset:3px}
+.calctl{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 12px}
+.cal{display:grid;gap:3px}
+.crow,.chead{display:grid;grid-template-columns:15em 3.6em minmax(0,1fr);gap:10px;align-items:center}
+.crow{cursor:pointer;padding:2px 0;border-bottom:1px solid var(--line)}
+.crow:hover{background:var(--panel)}
+.crow .cn{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.crow .ct{font:700 16px "Barlow Condensed",sans-serif;text-align:right;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+.ctrk{position:relative;height:18px;background:repeating-linear-gradient(90deg,transparent 0,transparent calc(100%/12 - 1px),var(--line) calc(100%/12 - 1px),var(--line) calc(100%/12))}
+.ctrk .sg{position:absolute;top:3px;height:12px;border-radius:4px;background:color-mix(in srgb,var(--c) 35%,transparent)}
+.ctrk .pk{position:absolute;top:3px;height:12px;border-radius:4px;background:var(--c)}
+.ctrk .now,.cmon .now{position:absolute;top:-2px;bottom:-2px;width:2px;background:var(--ink)}
+.cmon{position:relative;height:20px;font-size:13px;color:var(--mute)}
+.cmon span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.cmon .nowl{position:absolute;top:-16px;transform:translateX(-50%);font-size:12px;color:var(--ink);font-weight:600;white-space:nowrap}
+@media(max-width:600px){.crow,.chead{grid-template-columns:8.5em 2.8em minmax(0,1fr);gap:6px}.crow .cn{font-size:13px}.cmon span:nth-child(even){display:none}}
+.find{font:700 clamp(22px,3vw,30px)/1.15 "Barlow Condensed",sans-serif;margin:8px 0 0;color:var(--wet)}
+.rsearch{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:16px 0 8px}
+.rsearch label{font-size:14px;color:var(--mute)}
+.rsearch input{font:16px Inter,sans-serif;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);flex:1 1 260px;max-width:440px}
+.rsearch input:focus-visible{outline:2px solid var(--wet);outline-offset:2px}
+.rsearch span{font-size:14px;color:var(--mute)}
+.rfam{margin-top:22px}
+.rfam h3{font:700 24px/1.1 "Barlow Condensed",sans-serif;margin:0 0 8px;padding-bottom:6px;border-bottom:3px solid var(--c);color:var(--ink)}
+.ent{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+.ent .bd{all:unset;cursor:pointer;width:64px;height:64px;border-radius:9px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:color-mix(in srgb,var(--c) 14%,var(--bg));border:1.5px solid color-mix(in srgb,var(--c) 50%,var(--bg))}
+.ent .bd:focus-visible{outline:2px solid var(--wet);outline-offset:2px}
+.ent .bd b{font:700 26px/1 "Barlow Condensed",sans-serif;color:var(--c)}
+.ent .bd small{font-size:12px;color:var(--mute)}
+.ent h4{margin:0;font-size:17px}
+.ent .facts2{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px;color:var(--mute);margin:4px 0 6px}
+.ent .facts2 b{color:var(--ink)}
+.ent p{margin:3px 0;font-size:15px;max-width:80ch}
+.ent p span{font-weight:600}
+.ent .src2{font-size:14px;color:var(--mute)}
+.ent .src2 a{color:var(--wet)}
+.ent .need{color:var(--vol);font-weight:600}
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px;margin-top:10px}
+.notes p{margin:0 0 10px;font-size:15px}
+.src{font-size:14px;color:var(--mute);padding-left:1.2em}
+.src li{margin-bottom:4px}
+.src a{color:var(--wet)}
+@media(max-width:820px){.top{grid-template-columns:minmax(0,1fr)}.hint{display:block}}
+@media(max-width:600px){.ctrl{grid-template-columns:minmax(0,1fr)}.card{grid-template-columns:minmax(0,1fr)}.big{width:130px}.axis,.row{grid-template-columns:8.5em minmax(0,1fr);gap:8px}.row .lb{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.tile{transition:none}.tile:hover{transform:none}}
+</style>
+</head>
+<body>
+<section class="band"><div class="wrap">
+  <div class="top">
+    <div>
+      <h1>Periodic Table of Cloud Seeds</h1>
+      <div class="by">Created by <b>Natalie Fleming</b></div>
+      <p class="find">Some bacteria can trigger the ice that starts rain and snow at −2 °C. Sea salt waits for cirrus cold.</p>
+      <p class="lede">The Periodic Table of Cloud Seeds arranges 88 kinds of airborne particle the way the chemistry periodic table arranges elements; it lists cloud-seeding particles, not chemical elements. <b>Rows</b> group each particle by the warmest temperature where it starts freezing supercooled cloud droplets (immersion freezing). <b>Columns</b> are particle families. The <b>blue bar</b> on each tile is κ, its hygroscopicity: how hard it pulls in water to become a cloud droplet (CCN).</p>
+      <p class="lede"><b>Clouds are built on scaffolding.</b> Every cloud droplet forms around a tiny airborne particle: dust, sea salt, smoke, a bacterium, a scrap of pollen. That scaffolding decides whether a cloud rains or snows, or simply drifts and evaporates. Rain takes two steps. <b>Step one, condense:</b> like a cold soda can beading with water on a humid day, vapor collects on particles and forms droplets; water-loving salts do this best. <b>Step two, freeze and fall:</b> a rare few particles freeze those droplets, and the ice grows heavy and falls as snow or melts into rain. This table is about step two.</p>
+      <p class="lede"><b>Why freezing temperature matters:</b> outside the tropics, most rain and snow starts as ice inside a cloud. Cloud droplets stay liquid far below 0 °C until a particle freezes them, and the ice crystals then grow, fall and melt into rain or land as snow. So the warmest temperature at which a particle freezes droplets is the warmest temperature at which it can open this ice route to precipitation. (Rain can also form without ice, when droplets in warm clouds collide and merge; that route is common in the tropics.) A laboratory onset is a property of the particle, not a forecast: whether a real cloud rains also depends on its depth, updrafts and moisture. These rain-starting particles are called ice-nucleating particles (INPs).</p>
+    </div>
+    <div class="anat">
+      <div class="tile" style="--c:var(--bac);cursor:default"><div class="r"><span>1</span><em>−1.5°</em></div><div class="s">Ps</div><div class="n">P. syringae</div><div class="kb"><i style="width:30%"></i></div></div>
+      <p><b>Top left:</b> rank, warmest ice maker first.<br><b>Top right:</b> warmest °C it can freeze droplets and start rain or snow.<br><b>Bar:</b> κ on a log scale, from water-repelling to salt.</p>
+    </div>
+  </div>
+  <div class="ctrl">
+    <div class="segs">
+      <div class="seg" role="group" aria-label="View"><button id="vIce" aria-pressed="true">Ice view</button><button id="vDrop" aria-pressed="false">Droplet view</button></div>
+      <div class="seg" role="group" aria-label="Colour tiles by"><button id="mFam" aria-pressed="true">Family</button><button id="mAff" aria-pressed="false">Water affinity</button></div>
+    </div>
+    <div class="temp" id="iceCtl">
+      <div class="read" id="tread">−15 °C</div>
+      <div class="slide"><label for="temp">Cloud temperature, warm to cold: tiles light up when that particle can freeze droplets and start rain or snow</label><input id="temp" type="range" min="-40" max="0" step="1" value="-15"></div>
+      <div class="cnt" id="tcnt"></div>
+    </div>
+    <div class="temp" id="dropCtl" hidden>
+      <div class="read" id="dread">10 °C</div>
+      <div class="slide"><label for="dtemp">Cloud-base temperature, warm to cold: tiles light up when a particle of the chosen size becomes a cloud droplet (CCN) at the chosen supersaturation</label><input id="dtemp" type="range" min="-20" max="35" step="1" value="10"></div>
+      <div class="seg" role="group" aria-label="Particle size"><button data-sz="typ" aria-pressed="true">Typical size</button><button data-sz="0.1" aria-pressed="false">All 0.1 µm</button><button data-sz="1" aria-pressed="false">All 1 µm</button></div>
+      <div class="seg" role="group" aria-label="Supersaturation"><button data-ss="0.1" aria-pressed="false">0.1%</button><button data-ss="0.3" aria-pressed="true">0.3%</button><button data-ss="1" aria-pressed="false">1%</button></div>
+      <div class="cnt" id="dcnt"></div>
+    </div>
+  </div>
+  <div class="legend" id="legend"></div>
+  <p class="hint">Swipe the table sideways to see all nine families.</p>
+  <div class="scroll"><div class="pt" id="pt"></div></div>
+  <div class="card" id="card"></div>
+  <p style="margin:14px 0 0;font-size:15px"><a href="#reference" style="color:var(--wet);font-weight:600">Jump to the particle reference</a>: every cloud seed in the Periodic Table of Cloud Seeds explained, with its sources.</p>
+  <div class="ask"><p><b>Help fill the grey row.</b> 11 particle types still need a measured ice-onset temperature and 27 need a measured κ. We searched the published literature (to November 2026) and found no value for these: they need new laboratory measurements. If you know of a study we missed, or have data, add it in the shared sheet; reviewed rows move onto the Periodic Table of Cloud Seeds.</p><span style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="https://claude.ai/artifact/39i5CMbQmw8oMpXjLrQ7V7" target="_blank" rel="noopener">Read the field guide</a><a class="btn" href="https://claude.ai/artifact/WTnBUALm1jLHjAbYXiW2qp" target="_blank" rel="noopener">Open the shared data sheet</a></span></div>
+</div></section>
+
+<section class="band" style="background:var(--panel)"><div class="wrap">
+  <h2>The messy chart, untangled: when each particle can start rain or snow, warmest first</h2>
+  <p class="lede" style="margin-top:0">Each bar runs from onset (first droplets freeze, the warmest point where the particle can start rain or snow) to the temperature where most droplets carrying that particle have frozen. The dark line at −38 °C marks homogeneous freezing, where pure water droplets turn to ice by themselves. Hatched bars belong to particles that only make ice in cirrus, below that line.</p>
+  <div class="rows">
+    <div class="axis"><span></span><div class="tk" id="ticks"></div></div>
+    <div id="rows"></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>How many particles does it take? Ice-active parts per million</h2>
+  <p class="lede" style="margin-top:0">Out of every million particles of each type, how many freeze a droplet, and so can start rain or snow, at a given temperature. natural Pseudomonas strains have about 100 ppm (1 cell in 10,000) active between −7 and −11 °C (Möhler et al. 2008), a level that 1 µm feldspar and desert-dust grains reach only near −16 °C. Below that, the minerals climb far faster. Move the cloud-temperature slider above to read off the values.</p>
+  <div class="fig" id="ff"><svg id="fsvg" role="img" aria-label="Ice-active fraction in parts per million versus temperature"></svg></div>
+  <div class="fread" id="fread"></div>
+  <p style="font-size:14px;color:var(--mute);margin:10px 0 0">Bacteria: natural P. syringae, P. viridiflava and Erwinia strains, about 10⁻⁴ active between −7 and −11 °C (Möhler et al. 2008); the warmer part of the curve is approximate, and Snomax® runs far higher. Feldspar: Atkinson et al. 2013 surface-site fit, valid −5 to −25 °C. Desert dust: Niemand et al. 2012 fit, valid −12 to −36 °C. Both minerals are shown for 1 µm particles; larger grains need fewer particles.</p>
+</div></section>
+
+<section class="band" id="reference" style="background:var(--panel)"><div class="wrap">
+  <h2>Particle reference for the Periodic Table of Cloud Seeds</h2>
+  <p class="lede" style="margin-top:0">Every particle on the Periodic Table of Cloud Seeds, explained: what it is, the warmest temperature at which it can freeze cloud droplets and start rain or snow, how strongly it pulls in water to form droplets (κ), where it comes from, when it is in the air, and the studies behind each number. Grouped by family, warmest rain-starter first.</p>
+  <div class="rsearch"><label for="rq">Search the reference</label><input id="rq" type="search" placeholder="Try birch, feldspar, ocean, Murray" autocomplete="off"><span id="rcount"></span></div>
+  <div id="reflist"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Biological rainmaker calendar: who is in the air, week by week</h2>
+  <p class="lede" style="margin-top:0">Each bar shows when a biological ice maker, a particle that can start rain or snow, is typically airborne at mid-latitudes; the darker part is its peak. The number on the left is its ice-onset temperature, so warm-onset seeds (near −2 °C) stand out. Switch hemispheres to shift the seasons by six months.</p>
+  <div class="calctl">
+    <div class="seg" role="group" aria-label="Hemisphere"><button id="hN" aria-pressed="true">Northern Hemisphere</button><button id="hS" aria-pressed="false">Southern Hemisphere</button></div>
+    <div class="seg" role="group" aria-label="Sort calendar"><button id="cS1" aria-pressed="true">Sort by season</button><button id="cS2" aria-pressed="false">Sort by ice onset</button></div>
+  </div>
+  <div class="cal" id="cal"></div>
+  <p style="font-size:14px;color:var(--mute);margin:12px 0 0">Typical timing for about 35–55° latitude, built from pollen calendars, flowering records and seasonal studies of rain-starting ice nuclei (INPs). Seasons start earlier at lower latitudes and later at higher ones or higher elevations (birch sheds in late April in much of Europe but mid-May in Alaska), and they vary year to year. Southern Hemisphere timing shifts temperate seasons by 26 weeks; much Southern Hemisphere pollen comes from introduced northern species, while tropical and native-flora seasons follow rainfall and differ. This is illustrative phenology: timing comes from flowering and pollen records and growing seasons; only the summer INP maximum (Schneider et al. 2021, one boreal forest) comes from airborne ice-nucleus measurements. Tap a row to open its tile.</p>
+</div></section>
+
+<section class="band" style="background:var(--panel)"><div class="wrap">
+  <h2>How many rain-starting ice sites each particle carries, per cm² of surface</h2>
+  <p class="lede" style="margin-top:0">This is the Murray et al. 2012 summary figure (Chem. Soc. Rev. 41, Fig. 18) that Cindy Morris shows, redrawn from the fitted curves in the paper's Table 2 (K-feldspar added from Atkinson et al. 2013, which postdates the figure) and plotted only across each dataset's measured range. Read across at any height: the same number of ice sites per cm² that the most active Pseudomonas reaches near −4 °C, minerals reach only near −30 °C.</p>
+  <div class="fig" id="nf"><svg id="nsvg" role="img" aria-label="Ice nucleation active site density versus temperature for bacteria, pollen, fungal spores, minerals, volcanic ash and soot"></svg></div>
+  <div class="fread" id="nread"></div>
+  <p style="font-size:14px;color:var(--mute);margin:10px 0 0">Curves: desert dust, Niemand et al. 2012; illite NX, Broadley et al. 2012; soot, Diehl &amp; Mitra 1998 and DeMott 1990; volcanic ash, Fornea, Hoyle and Steinke et al.; birch pollen, Pummer et al. 2012; Cladosporium, Iannone et al. 2011; P. syringae (low-activity strain), Murray et al. fit; K-feldspar, Atkinson et al. 2013. The high-activity P. syringae curve has no published fit (Murray et al. note none was satisfactory), so it is read approximately from the figure. Each curve normalises to the particle surface area its own study measured, and Murray et al. estimate surface-area uncertainty alone at about a factor of 10, so treat gaps smaller than one gridline as within error.</p>
+</div></section>
+
+<section class="band" ><div class="wrap">
+  <h2>How to read the two scales together</h2>
+  <div class="notes">
+    <div>
+      <p><b>Ice makers are rare.</b> Roughly one aerosol particle in 100,000 acts as an ice nucleus, a seed that can start rain or snow, in a mixed-phase cloud. Field measurements of these rain-starting particles (INPs) span from below 0.00001 to above 1,000 per standard litre of air between −10 and −35 °C (Kanji et al. 2017).</p>
+      <p><b>Droplet makers are common.</b> Salts and sulfates (κ 0.5 to 1.3) activate into droplets at tiny supersaturations, then stay liquid until homogeneous freezing. The most hygroscopic particles sit on the bottom row.</p>
+    </div>
+    <div>
+      <p><b>Biological material starts ice at the warmest temperatures.</b> Ice-nucleating proteins on bacteria and fungi, and macromolecules washed off pollen, order water into an ice-like lattice above −10 °C. Mineral dust takes over below about −15 °C, through sheer numbers; K-feldspar leads the minerals.</p>
+      <p><b>Coatings shift both scales.</b> Sulfate or nitrate coatings raise κ on dust and soot while often dulling ice activity. Calcite reacting with nitric acid becomes calcium nitrate, swinging from water-repelling to strongly hygroscopic.</p>
+    </div>
+    <div>
+      <p><b>Read numbers as ranges.</b> Onset temperatures depend on particle surface area, droplet size and instrument. Values here are typical laboratory immersion-freezing results, rounded. κ for biological particles comes from few measurements, so treat those bars as rough.</p>
+    </div>
+  </div>
+  <h2 style="margin-top:26px;font-size:26px">Sources</h2>
+  <ol class="src" id="src"></ol>
+  <div class="credit"><b>Periodic Table of Cloud Seeds</b> was created by <b>Natalie Fleming</b>, © 2026. Values are compiled from the published studies listed above. When you share or reuse this work, please credit it as: <i>Fleming, N. (2026). Periodic Table of Cloud Seeds.</i></div>
+</div></section>
+
+<script>
+{
+const FAM=[['bac','Bacteria'],['fun','Fungi & lichen'],['pol','Pollen & plant'],['sea','Ocean'],['dust','Soil & desert dust'],['min','Pure minerals'],['vol','Volcanic'],['cmb','Combustion & human-made'],['sec','Salts & secondary']];
+const FN=Object.fromEntries(FAM);
+const REF={
+K17:['Kanji et al. 2017, Overview of Ice Nucleating Particles, Meteor. Monogr. 58','https://dspace.mit.edu/handle/1721.1/118344'],
+HM12:['Hoose & Möhler 2012, Heterogeneous ice nucleation on atmospheric aerosols, ACP 12','https://acp.copernicus.org/articles/12/9817/2012/'],
+M12:['Murray et al. 2012, Ice nucleation by particles immersed in supercooled cloud droplets, Chem. Soc. Rev.','https://doi.org/10.1039/c2cs35200a'],
+PK07:['Petters & Kreidenweis 2007, single-parameter (κ) hygroscopicity, ACP 7','https://acp.copernicus.org/articles/7/1961/2007/'],
+A13:['Atkinson et al. 2013, The importance of feldspar for ice nucleation by mineral dust, Nature 498','https://eprints.whiterose.ac.uk/id/eprint/76495/'],
+KM18:['Kumar et al. 2018, Ice nucleation by the K-feldspar microcline, ACP 18','https://acp.copernicus.org/articles/18/7057/2018/'],
+P12:['Pummer et al. 2012, Ice nucleation by birch and conifer pollen, ACP 12','https://acp.copernicus.org/articles/12/2541/2012/'],
+K19:['Kunert et al. 2019, Ice nucleation activity in the fungal genus Fusarium, Biogeosciences 16','https://bg.copernicus.org/articles/16/4647/2019/'],
+O15:['O\'Sullivan et al. 2015, Fusarium and pollen nano-scale INPs, Sci. Rep.','https://pmc.ncbi.nlm.nih.gov/articles/PMC4308702'],
+H13:['Hartmann et al. 2013, Immersion freezing of Pseudomonas syringae INA proteins, ACP 13','https://acp.copernicus.org/articles/13/5751/2013/'],
+W15:['Wilson et al. 2015, A marine biogenic source of atmospheric ice-nucleating particles, Nature 525','https://doi.org/10.1038/nature14986'],
+D16:['DeMott et al. 2016, Sea spray aerosol as a unique source of INPs, PNAS 113','https://doi.org/10.1073/pnas.1514034112'],
+U21:['Umo et al. 2021, Immersion freezing by volcanic ash particles, KIT','https://publikationen.bibliothek.kit.edu/1000137159'],
+AG16:['Marcolli et al. 2016, Ice nucleation efficiency of AgI: review, ACP 16','https://acp.copernicus.org/articles/16/8915/2016/'],
+AG25:['Miller et al. 2025, AgI seeding particles in natural clouds, ACP 25','https://acp.copernicus.org/articles/25/5387/2025/'],
+R22:['Rosati et al. 2022, Hygroscopicity and CCN potential of DMS-derived particles, ACP 22','https://acp.copernicus.org/articles/22/13449/2022/'],
+MO08:['Möhler et al. 2008, Ice nucleation activity of bacteria at simulated cloud conditions, Biogeosciences 5','https://bg.copernicus.org/articles/5/1425/2008/'],
+N12:['Niemand et al. 2012, Surface-area parameterization of immersion freezing on desert dust, J. Atmos. Sci. 69','https://doi.org/10.1175/JAS-D-11-0249.1'],
+CH12:['Christensen 2012, The role of temperature in cloud droplet activation (thesis; J. Phys. Chem. A 116)','https://repository.lib.ncsu.edu/server/api/core/bitstreams/8a32dd75-5627-403d-af41-99bc9f945810/content'],
+AA09:['Asa-Awuku et al. 2009, CCN activity and volatility of β-caryophyllene SOA, ACP 9','https://acp.copernicus.org/articles/9/795/2009/'],
+HS15:['Hassett, Fischer & Money 2015, Mushrooms as rainmakers: how spores act as nuclei for raindrops, PLOS ONE 10','https://pmc.ncbi.nlm.nih.gov/articles/PMC4624964'],
+LL19:["Vasebi et al. 2019, Comprehensive characterization of an aspen leaf litter sample that maintained ice nucleation activity for 48 years, Biogeosciences 16","https://bg.copernicus.org/articles/16/1675/2019/"],
+SH17:['Heterogeneous ice nucleation by Soufrière Hills volcanic ash, PLOS ONE 2017','https://pmc.ncbi.nlm.nih.gov/articles/PMC5215928'],
+MO13:["Morris et al. 2013, Urediospores of rust fungi are ice nucleation active at > −10 °C, ACP 13","https://acp.copernicus.org/articles/13/4223/2013/"],
+HA13:["Haga et al. 2013, Ice nucleation of rust and bunt fungal spores, JGR 118","https://chem.ubc.ca/node/13363"],
+HA14:["Haga et al. 2014, Ice nucleation by fungal spores (Agaricomycetes, Ustilaginomycetes, Eurotiomycetes), ACP 14","https://acp.copernicus.org/articles/14/8611/2014/"],
+FA17:["Failor et al. 2017, Ice nucleation active bacteria in precipitation are genetically diverse, ISME J 11","https://pmc.ncbi.nlm.nih.gov/articles/PMC5702730"],
+MO25:["Antarctic moss ice nucleation, EGU 2025 abstract","https://meetingorganizer.copernicus.org/EGU25/EGU25-18964.html"],
+HI15:["Hiranuma et al. 2015, Ice nucleation by cellulose and its potential contribution to ice formation in clouds, Nat. Geosci.","https://www.nature.com/articles/ngeo2374"],
+HI19:["Hiranuma et al. 2019, Ice nucleation by three types of cellulose particles, ACP 19","https://acp.copernicus.org/articles/19/4823/2019/"],
+SE24:["Seifried et al. 2024, Microplastic particles contain ice nucleation sites, Environ. Sci. Technol. 58","https://chem.ubc.ca/node/36468"],
+BU24:["Busse et al., Pristine and aged microplastics can nucleate ice through immersion freezing","https://pure.psu.edu/en/publications/pristine-and-aged-microplastics-can-nucleate-ice-through-immersio/"],
+HU26:["Huh et al. 2026, Tire-wear particles as potential ice-nucleating agents, ACS ES&T Air 3","https://eprints.whiterose.ac.uk/id/eprint/239544"],
+CZ09:["Cziczo et al. 2009, Inadvertent climate modification due to anthropogenic lead, Nat. Geosci. 2","https://www.nature.com/articles/ngeo499"],
+ZO06:["Zobrist et al. 2006, Oxalic acid as a heterogeneous ice nucleus, ACP 6","https://acp.copernicus.org/articles/6/3115/2006/acp-6-3115-2006.pdf"],
+RI13:["Rigg, Alpert & Knopf 2013, Immersion freezing initiated by humic-like substances, ACP 13","https://acp.copernicus.org/articles/13/6603/2013/"],
+WE19:["Welti, Lohmann & Kanji 2019, Ice nucleation properties of K-feldspar polymorphs and plagioclase, ACP 19","https://acp.copernicus.org/articles/19/10901/2019/"],
+HR16:["Harrison et al. 2016, Not all feldspars are equal: a survey of feldspar ice nucleation, ACP 16","https://acp.copernicus.org/articles/16/10927/2016/"],
+KA16:["Kaufmann et al. 2016, Ice nucleation efficiency of natural dust samples, ACP 16","https://acp.copernicus.org/articles/16/11177/2016/"],
+AL23:["Alsante, Thornton & Brooks 2023, Ice nucleation catalyzed by RuBisCO, Commun. Earth Environ.","https://www.nature.com/articles/s43247-023-00707-7"],
+MF15:["Moffett et al. 2015, Ubiquity of ice nucleation in lichen, Lindbergia 38; Peltigera survey (separate 2025 study)","https://par.nsf.gov/servlets/purl/10624078"],
+BE21:["Beall et al. 2021, Cultivable halotolerant ice-nucleating bacteria and fungi in coastal precipitation, ACP 21","https://acp.copernicus.org/articles/21/9031/2021/"],
+JU07:["Junge & Swanson 2008, High-resolution ice nucleation spectra of sea-ice bacteria","https://hal.archives-ouvertes.fr/hal-00297700"],
+ST11:["Steinke et al. 2011, Ice nucleation properties of fine ash particles from Eyjafjallajökull, ACP 11","https://acp.copernicus.org/articles/11/9911/2011/acp-11-9911-2011.pdf"],
+EI23:["Eickhoff et al. 2023, Ice nucleating properties of the sea ice diatom Fragilariopsis cylindrus, Biogeosciences 20","https://bg.copernicus.org/articles/20/1/2023/"],
+SM20:["Sanchez-Marroquin et al. 2020, Iceland is an episodic source of atmospheric INPs, Sci. Adv. 6","https://eprints.whiterose.ac.uk/162863/7/eaba8137.full.pdf"],
+CH21:["Chong et al. 2021, Ice nucleation activity of iron oxides via immersion freezing, PCCP","https://pubs.rsc.org/en/content/articlelanding/2021/cp/d0cp04220j"],
+TA19:["Tang et al. 2019, Water adsorption and hygroscopic growth of six anemophilous pollen species, ACP 19","https://acp.copernicus.org/articles/19/2247/2019/"],
+WSL:["WSL Switzerland, Norway spruce flowering mid-April to mid-June","https://mastweb.wsl.ch/en/recognise-seed-mast/norway-spruce/"],
+ANC:["Municipality of Anchorage pollen and mold calendar","https://www.muni.org/departments/health/admin/environment/airq/documents/pollwn%202010/pollen%20and%20mold%20calendar%20for%20anchorages.pdf"],
+CAN:["ANU Reporter, Canberra tree and grass pollen seasons","https://reporter.anu.edu.au/all-stories/the-trees-that-make-you-sneeze"],
+SCH21:["Schneider et al. 2021, The seasonal cycle of INPs linked to biogenic aerosol in boreal forests, ACP 21","https://acp.copernicus.org/articles/21/3899/2021/"],
+BHR:["Review of bioaerosol hygroscopicity, China Environmental Science 40 (2020): growth factor 1.04 for fungal spores, 1.22 for bacteria at 90% RH","https://www.sciengine.com/doi/pdfView/07E011000F724CF098535572CCC3969B"],
+CH16:["China et al. 2016, Rupturing of biological spores as a source of secondary particles in Amazonia, Environ. Sci. Technol.","https://escholarship.org/content/qt33v7t47h/qt33v7t47h.pdf?t=opomjq"],
+MK04:["Mikhailov et al. 2004, Interaction of aerosol particles composed of protein and salts with water vapor, ACP 4","https://acp.copernicus.org/articles/4/323/2004/"],
+AL24:["Alsante et al. 2024, RuBisCO immersion freezing from −6.8 to −31.6 °C controlled by concentration and aggregation","https://pmc.ncbi.nlm.nih.gov/articles/PMC10938890"],
+MO14:["Morris et al. 2014, Bioprecipitation: a feedback cycle linking Earth history, ecosystem dynamics and land use, Global Change Biology 20","https://doi.org/10.1111/gcb.12447"],
+J19:['Jahn et al. 2019, Feldspar and pyroxene in volcanic ash ice nucleation','https://par.nsf.gov/servlets/purl/10164333']
+};
+// s symbol, n name, f family, t onset °C (null = cirrus only), c cold end °C, k kappa, kr kappa text, tx surface & mechanism, w where it matters, r refs
+const D=[
+{"s":"Ps","n":"Pseudomonas syringae","f":"bac","t":-1.5,"c":-10,"k":0.02,"kr":"≈0.01–0.05","tx":"Rod-shaped cell. INA proteins cluster on the outer membrane and template an ice-like lattice. The most active samples freeze water near −1.5 to −2 °C; most strains tested in a cloud chamber were active between −7 and −11 °C.","w":"Leaf surfaces, rain, snow and cloud water. Scarce in air, yet dominant wherever ice forms above −10 °C.","r":["H13","MO08","HM12"],"ns":"psH"},
+{"s":"Pa","n":"Pantoea agglomerans","f":"bac","t":-2,"c":-8,"k":0.02,"kr":"≈0.01–0.05","tx":"Same family of membrane ice-nucleation proteins as Pseudomonas.","w":"Crop and plant surfaces; lofted by harvest and wind.","r":["HM12"]},
+{"s":"Xc","n":"Xanthomonas campestris","f":"bac","t":-3,"c":-10,"k":0.02,"kr":"≈0.01–0.05","tx":"Plant pathogen carrying membrane ice-nucleation proteins.","w":"Brassica crops and leaf litter.","r":["HM12"]},
+{"s":"Fu","n":"Fusarium avenaceum","f":"fun","t":-2,"c":-10,"k":0.05,"kr":"≈0.02–0.1","tx":"Cell-free proteins under 100 kDa wash off hyphae and spores; each nano-scale fragment freezes water on its own and can seed rain.","w":"Soil and crop fungus; found in cloud water. About 16% of tested Fusarium strains freeze above −12 °C.","r":["K19","O15"]},
+{"s":"Lc","n":"Lichen (Rhizoplaca)","f":"fun","t":-2.3,"c":-8,"k":0.02,"kr":"≈0.01–0.05","tx":"Fungal partner produces proteinaceous ice nuclei inside a crusty, porous thallus. The −2.3 °C onset comes from Kieft (1988), cited in Murray et al. 2012.","w":"Rocks and bark in cold, dry regions.","r":["M12","P12","HM12"]},
+{"s":"Ma","n":"Mortierella alpina","f":"fun","t":-5,"c":-8,"k":0.05,"kr":"≈0.02–0.1","tx":"Soil fungus releasing protein ice nuclei that pass through filters.","w":"Alpine and high-latitude soils.","r":["K19"]},
+{"s":"Cl","n":"Common spores (Cladosporium)","f":"fun","t":-28,"c":-35,"k":0.01,"kr":"≈0.005–0.05","tx":"Spores wear a hydrophobin protein coat that repels water; poor ice makers despite huge numbers.","w":"The most abundant fungal spores in outdoor air.","r":["HM12"],"ns":"clad"},
+{"s":"Bp","n":"Birch pollen","f":"pol","t":-15,"c":-22,"k":0.047,"kr":"0.034–0.061","tx":"Polysaccharide-like macromolecules sit outside the sporopollenin shell and wash off; one grain carries tens of thousands.","w":"Spring pollen season; fragments reach cloud level after rain bursts grains.","r":["P12","O15","TA19"],"ns":"birch"},
+{"s":"Pi","n":"Scots pine pollen","f":"pol","t":-16,"c":-24,"k":0.047,"kr":"0.034–0.061","tx":"Air-sacs on a waxy grain; extractable macromolecules freeze as well as whole grains.","w":"Boreal forests, huge seasonal pollen loads.","r":["P12","TA19"]},
+{"s":"Ju","n":"Juniper pollen","f":"pol","t":-16,"c":-24,"k":0.047,"kr":"0.034–0.061","tx":"Among the most efficient conifer pollen in lab tests.","w":"Semi-arid West and Mediterranean shrublands.","r":["P12","TA19"]},
+{"s":"Gr","n":"Grass pollen","f":"pol","t":-22,"c":-33,"k":0.047,"kr":"0.034–0.061","tx":"Smooth grain with weaker macromolecular nuclei than birch or pine.","w":"Summer grasslands and prairie.","r":["P12","TA19"]},
+{"s":"Sm","n":"Sea-surface microlayer","f":"sea","t":-6,"c":-27,"k":0.2,"kr":"≈0.1–0.4","tx":"Organic film of phytoplankton exudates on the ocean skin; ice-active material under 0.2 µm.","w":"Remote oceans, where desert dust is sparse.","r":["W15"]},
+{"s":"Sp","n":"Sea spray (mixed)","f":"sea","t":-10,"c":-30,"k":0.8,"kr":"≈0.4–1.1","tx":"Salt core with an organic and biological shell; far fewer ice sites per surface area than dust.","w":"Southern Ocean clouds; a key source of rain-starting ice nuclei (INPs) over open water.","r":["D16"]},
+{"s":"Dt","n":"Diatom exudates","f":"sea","t":-20,"c":-30,"k":0.2,"kr":"≈0.1–0.4","tx":"Polysaccharide and protein exudates released by blooming diatoms.","w":"Plankton blooms in productive seas.","r":["W15","K17"]},
+{"s":"Ss","n":"Sea salt (NaCl)","f":"sea","t":null,"c":null,"k":1.28,"kr":"1.28","tx":"Cubic crystal that dissolves completely; droplets stay liquid until homogeneous freezing. Dry crystals seed ice by deposition near −50 °C.","w":"The planet's biggest CCN source by mass.","r":["PK07","K17"]},
+{"s":"Sl","n":"Fertile soil dust","f":"dust","t":-6,"c":-25,"k":0.05,"kr":"≈0.02–0.1","tx":"Mineral grains coated in heat-sensitive biological and humic matter, which lifts freezing 10 °C or more above clean minerals.","w":"Plowed fields, harvest dust, dry-land farming regions.","r":["O15","K17"]},
+{"s":"Sd","n":"Desert dust (Sahara, Asia)","f":"dust","t":-12,"c":-35,"k":0.02,"kr":"≈0.01 fresh, 0.1 aged","tx":"Rough mix of clays, quartz and feldspar; feldspar content drives most of its ice activity.","w":"The dominant rain-starting ice nucleus (INP) below −15 °C worldwide; Saharan plumes cross the Atlantic.","r":["N12","A13","K17"],"ns":"dust"},
+{"s":"Kf","n":"K-feldspar (microcline)","f":"min","t":-10,"c":-30,"k":0.003,"kr":"≈0.003","tx":"Surface defects and cracks along the crystal face host ice-active sites; 50% of droplets frozen at −22.6 °C.","w":"A few percent of desert dust, yet the strongest mineral ice maker.","r":["A13","KM18"],"ns":"kf"},
+{"s":"Pl","n":"Na/Ca feldspar","f":"min","t":-16,"c":-32,"k":0.003,"kr":"≈0.003","tx":"Plagioclase; 50% frozen near −26 °C.","w":"Common in crustal and volcanic dust.","r":["A13"]},
+{"s":"Qz","n":"Quartz","f":"min","t":-18,"c":-34,"k":0.001,"kr":"≈0.001","tx":"Freshly fractured surfaces are active and dull with aging; 50% frozen near −30.5 °C.","w":"Abundant in all dust.","r":["A13"]},
+{"s":"Il","n":"Illite","f":"min","t":-22,"c":-36,"k":0.003,"kr":"≈0.003","tx":"Platy clay; the most active of the clays, still well below feldspar.","w":"Largest clay share of desert dust.","r":["A13","HM12"]},
+{"s":"Mt","n":"Montmorillonite","f":"min","t":-26,"c":-37,"k":0.003,"kr":"≈0.003","tx":"Swelling clay that absorbs water between its sheets.","w":"Arid soils and lake beds.","r":["HM12"]},
+{"s":"Ka","n":"Kaolinite","f":"min","t":-27,"c":-37,"k":0.002,"kr":"≈0.002","tx":"Smooth hexagonal plates; warm results in older studies trace back to feldspar impurities.","w":"Tropical and Saharan soils.","r":["A13","KM18"]},
+{"s":"He","n":"Hematite","f":"min","t":-28,"c":-37,"k":0.002,"kr":"≈0.002","tx":"Iron oxide that colours dust red; better at deposition ice than immersion.","w":"Red Saharan dust.","r":["HM12"]},
+{"s":"Cc","n":"Calcite","f":"min","t":-34,"c":-37.5,"k":0.001,"kr":"0.001 fresh, ≈0.5 after HNO₃","tx":"Reacts with nitric acid to form calcium nitrate, flipping from water-repelling to deliquescent.","w":"Asian and Middle Eastern dust.","r":["A13","K17"]},
+{"s":"Mu","n":"Micas","f":"min","t":null,"c":null,"k":0.002,"kr":"≈0.002","tx":"Muscovite and biotite show freezing indistinguishable from pure water.","w":"Minor dust component.","r":["KM18"]},
+{"s":"Va","n":"Volcanic ash","f":"vol","t":-10,"c":-35,"k":0.002,"kr":"≈0.002 fresh","tx":"Glassy, angular shards with pyroxene and feldspar crystals; activity varies 3,000-fold between volcanoes.","w":"Eruption plumes; resuspended ash fields.","r":["U21","J19"],"ns":"ash"},
+{"s":"Fy","n":"Coal fly ash","f":"cmb","t":-15,"c":-35,"k":0.01,"kr":"≈0.01","tx":"Glassy spheres with quartz and mullite crystals; dust-like ice activity.","w":"Coal power plants and industrial stacks.","r":["K17"]},
+{"s":"Bb","n":"Wildfire smoke","f":"cmb","t":-18,"c":-32,"k":0.2,"kr":"≈0.05–0.6","tx":"Organic and black-carbon mix; lofted soil and ash inside the plume supply much of the ice activity.","w":"Western wildfire season; pyrocumulus clouds.","r":["K17"]},
+{"s":"Ag","n":"Silver iodide (cloud seeding)","f":"cmb","t":-3,"c":-15,"k":0.001,"kr":"≈0 (insoluble)","tx":"Hexagonal crystal whose lattice nearly matches ice; the reason it became the seeding agent. Field seeding at −5 to −8 °C freezes only about 0.1–1% of particles.","w":"Generator and aircraft cloud seeding for snowpack and hail suppression.","r":["AG16","AG25"]},
+{"s":"Bc","n":"Fresh soot (black carbon)","f":"cmb","t":-35,"c":-38,"k":0,"kr":"≈0","tx":"Fractal chains of graphitic spheres that repel water; pores can freeze trapped water in cirrus below −40 °C.","w":"Diesel, aircraft and fire emissions.","r":["K17","HM12"]},
+{"s":"As","n":"Aged soot","f":"cmb","t":null,"c":null,"k":0.1,"kr":"≈0.05–0.2","tx":"Sulfate and organic coatings collapse the chains and raise κ while blocking ice sites.","w":"Polluted air days after emission.","r":["K17"]},
+{"s":"Am","n":"Ammonium sulfate","f":"sec","t":null,"c":null,"k":0.61,"kr":"0.61","tx":"Dissolves fully; dry crystals seed ice by deposition in cold cirrus.","w":"Main fine-particle salt over land.","r":["PK07","K17"]},
+{"s":"An","n":"Ammonium nitrate","f":"sec","t":null,"c":null,"k":0.67,"kr":"0.67","tx":"Highly soluble; evaporates in warm air.","w":"Farm and traffic regions in winter.","r":["PK07"]},
+{"s":"Sa","n":"Sulfuric acid droplets","f":"sec","t":null,"c":null,"k":0.9,"kr":"≈0.9","tx":"Liquid from the start; freezes homogeneously in cirrus.","w":"Volcanic eruptions and fossil fuel.","r":["PK07"]},
+{"s":"Ms","n":"DMS sulfur particles (MSA)","f":"sec","t":null,"c":null,"k":0.49,"kr":"0.46–0.52","tx":"Phytoplankton emit dimethyl sulfide gas; it oxidizes into methanesulfonic acid and sulfate that condense into new particles.","w":"Largest natural sulfur source; key CCN over remote oceans.","r":["R22","CH12"]},
+{"s":"So","n":"Secondary organic","f":"sec","t":null,"c":null,"k":0.1,"kr":"≈0.05–0.2","tx":"Turns glassy at upper-tropospheric cold and seeds ice by deposition near −65 °C.","w":"Forests, cities; the largest share of fine aerosol.","r":["PK07","M12","AA09"]},
+{"s":"Pf","n":"Pseudomonas fluorescens (Ice+)","f":"bac","t":-3,"c":"?","k":0.02,"kr":"≈0.01–0.05","tx":"Ice+ strains carry the same membrane INA proteins as P. syringae; per-cell spectra plotted in Murray et al. Fig. 14.","w":"Soil and leaf surfaces.","r":["M12"]},
+{"s":"Pv","n":"Pseudomonas viridiflava","f":"bac","t":-7,"c":-11,"k":0.02,"kr":"≈0.01–0.05","tx":"Mainly ice active between −7 and −11 °C with about 1 in 10,000 cells active.","w":"Plant surfaces, alpine snow.","r":["MO08"]},
+{"s":"Sx","n":"Snomax® (P. syringae 31a)","f":"bac","t":-2,"c":-10,"k":0.02,"kr":"≈0.01–0.05","tx":"Freeze-dried, irradiated P. syringae used for snowmaking; the lab reference for biological rain seeds (INPs).","w":"Ski resorts; laboratory standard.","r":["M12","H13"]},
+{"s":"Lb","n":"Lysinibacillus & other new INA bacteria","f":"bac","t":-8,"c":"?","k":0.05,"kr":"≈0.02–0.09 (bacteria range, derived)","tx":"Lysinibacillus parviboronicapiens, cultured from Virginia freezing rain: the first Gram-positive ice-active bacterium, freezing at −8 °C with a secreted, heat- and proteinase-resistant molecule instead of the INA protein.","w":"Clouds, precipitation, soils.","r":["FA17","BHR"]},
+{"s":"Mb","n":"Marine bacteria","f":"sea","t":-2.3,"c":-18,"k":0.05,"kr":"≈0.02–0.09 (bacteria range, derived)","tx":"Halotolerant bacteria and fungi from coastal air froze ice from −2.3 to −18 °C; Brevibacterium is the first ice-active Actinobacterium. Polar sea-ice bacteria, by contrast, freeze only near the homogeneous limit.","w":"Ocean surface, sea spray.","r":["BE21","JU07","BHR"]},
+{"s":"Fa","n":"Fusarium acuminatum","f":"fun","t":-2.5,"c":"?","k":0.05,"kr":"≈0.02–0.1","tx":"Cumulative spectra per unit mass similar to Ice+ bacteria (Pouleur et al., in Murray et al.).","w":"Grain crops and soils.","r":["M12","K19"]},
+{"s":"Sc","n":"Sarocladium implicatum","f":"fun","t":"?","c":"?","k":0.014,"kr":"≈0.014 (spore average, derived)","tx":"Sarocladium (Acremonium) implicatum, found in air samples; ice nuclei per gram comparable to Fusarium and Snomax. Onset temperature needed.","w":"Grasses and soils.","r":["K19","BHR"]},
+{"s":"Pd","n":"Penicillium digitatum spores","f":"fun","t":-10,"c":"?","k":0.014,"kr":"≈0.014 (spore average, derived)","tx":"About 3% of spores active at −10 °C (Jayaweera & Flanagan, in Murray et al.).","w":"Citrus mould; indoor and orchard air.","r":["M12","BHR"]},
+{"s":"Rs","n":"Rhizopus stolonifer spores","f":"fun","t":-23,"c":"?","k":0.014,"kr":"≈0.014 (spore average, derived)","tx":"About 3% of spores active at −23 °C.","w":"Bread mould; decaying fruit.","r":["M12","BHR"]},
+{"s":"Pu","n":"Rust fungus spores (Puccinia)","f":"fun","t":-4,"c":-10,"k":0.014,"kr":"≈0.014 (spore average, derived)","tx":"Urediospores of Puccinia and other rusts; every sample tested froze with onsets as warm as −4 °C, partly from ice-active bacteria riding on the spores and a polysaccharide.","w":"Wheat belts.","r":["MO13","HA13","BHR"]},
+{"s":"Ba","n":"Mushroom basidiospores (Russula, Lactarius, Suillus)","f":"fun","t":-19,"c":-31.5,"k":0.014,"kr":"≈0.014 whole spore; fragments ≈0.5 (derived)","tx":"Spores launch with a Buller's drop built by mannitol and hexose sugars, and droplets re-form on airborne spores in humid air: strong droplet nuclei. As ice nuclei they are weak: 1 in 1,000 spores active between −19 and −29 °C, less efficient than Asian dust per surface area. Spores that rupture at high humidity release salt-bearing fragments that swell 2.3-fold at 96% RH, strongly hygroscopic.","w":"Forest floors; a large share of fungal aerosol over tropical forests.","r":["HS15","HA14","BHR","CH16"]},
+{"s":"Lp","n":"Puffball & earth-star spores (Lycoperdon, Geastrum)","f":"fun","t":"?","c":"?","k":0.014,"kr":"≈0.014 (spore average, derived)","tx":"Splash-dispersed spores puffed out by raindrop impact; studied alongside mushroom basidiospores.","w":"Woodland and lawns after rain.","r":["HS15","BHR"]},
+{"s":"Mo","n":"Mosses","f":"fun","t":-7.4,"c":"?","k":null,"kr":"?","tx":"Moss leaves and spores nucleate ice; Antarctic moss species reached −7.4 °C. Proposed as a way to harvest water.","w":"Rocks, soil crusts, tundra.","r":["MO25"]},
+{"s":"Al","n":"Alder pollen","f":"pol","t":-15,"c":-20,"k":0.047,"kr":"0.034–0.061","tx":"Active fraction approaches 1 by −20 °C (Diehl et al., in Murray et al.).","w":"Early spring riparian trees.","r":["M12","TA19"]},
+{"s":"Oa","n":"Oak pollen","f":"pol","t":-15,"c":"?","k":0.047,"kr":"0.034–0.061","tx":"One of eight pollen types freezing at or above −15 °C in contact mode.","w":"Spring deciduous forests.","r":["M12","TA19"]},
+{"s":"Rw","n":"Ragweed pollen","f":"pol","t":"?","c":"?","k":null,"kr":"?","tx":"Common and giant ragweed have been tested: whole grains are moderately efficient ice nuclei, sub-pollen particles weak. Species onset value still needed.","w":"Late-summer fields across North America.","r":[]},
+{"s":"Sb","n":"Sub-pollen particles & pollen washings","f":"pol","t":-15,"c":-25,"k":null,"kr":"?","tx":"Rain-burst pollen releases nanometre macromolecules; one birch grain carries tens of thousands.","w":"After spring rain and thunderstorms.","r":["O15","P12"]},
+{"s":"Ce","n":"Cellulose (plant debris)","f":"pol","t":-21,"c":-36,"k":null,"kr":"?","tx":"Microcrystalline cellulose from wood pulp; 20 instruments measured it from −4 to −36 °C. It becomes atmospherically significant (over 0.1 per litre) below about −21 °C.","w":"Leaf and wood debris, agricultural dust.","r":["HI15","HI19"]},
+{"s":"Ll","n":"Leaf litter","f":"pol","t":-4.5,"c":-10,"k":null,"kr":"?","tx":"Decaying leaves hold sub-micron ice nuclei; 10⁸ per gram active at −10 °C in a 1970 sample that stayed active 48 years.","w":"Forest floor, autumn.","r":["LL19"]},
+{"s":"Wx","n":"Plant wax (cuticle lipids)","f":"pol","t":"?","c":"?","k":null,"kr":"?","tx":"Carnauba wax matched vegetated-soil samples in ice activity; other waxes untested.","w":"Leaf surfaces.","r":[]},
+{"s":"Na","n":"Nannochloris atomus (microalga)","f":"sea","t":-28,"c":"?","k":null,"kr":"?","tx":"Freezes about 10 °C above the homogeneous limit.","w":"Coastal plankton.","r":["M12"]},
+{"s":"Eh","n":"Emiliania huxleyi (coccolithophore)","f":"sea","t":null,"c":null,"k":null,"kr":"?","tx":"Chalk-plated plankton with negligible immersion ice activity.","w":"Huge ocean blooms.","r":["M12"]},
+{"s":"Si","n":"Sea-ice diatom exudates","f":"sea","t":-13.7,"c":-34.5,"k":null,"kr":"?","tx":"Fragilariopsis cylindrus and other sea-ice diatoms; a mass-based fit covers −13.7 to −34.5 °C. The active material is larger than 100 kDa; its ice-binding protein alone shows no ice nucleation.","w":"Arctic and Antarctic sea ice.","r":["EI23"]},
+{"s":"Mg","n":"Marine gels & polysaccharides","f":"sea","t":"?","c":"?","k":null,"kr":"?","tx":"Transparent exopolymer gels in the surface microlayer; candidate marine rain seed (INP). Needs measurement.","w":"Ocean surface microlayer.","r":[]},
+{"s":"At","n":"Arizona Test Dust (lab reference)","f":"dust","t":-7,"c":-25,"k":0.025,"kr":"≈0.025","tx":"Milled reference dust containing K-feldspar. Bulk samples froze at −11 to −7 °C; 2 µm emulsion droplets were 50% frozen at −25 °C. Loses activity with wet heating.","w":"Instrument calibration.","r":["KA16","K17"]},
+{"s":"Ix","n":"Illite NX (lab reference)","f":"dust","t":-26,"c":-37,"k":0.003,"kr":"≈0.003","tx":"Commercial illite-rich clay with feldspar; distributed to 17 labs for an instrument comparison.","w":"Laboratory standard for mineral dust.","r":["M12"],"ns":"illite"},
+{"s":"Is","n":"Icelandic & high-latitude dust","f":"dust","t":-12.5,"c":-25,"k":null,"kr":"?","tx":"Basaltic, glass-rich dust from glacial outwash plains. Its ice activity falls off more slowly with warming than desert dust, so it beats desert dust and K-feldspar above about −17 °C.","w":"Arctic dust storms.","r":["SM20"]},
+{"s":"Hg","n":"Hoggar Mountains dust","f":"dust","t":-26,"c":"?","k":null,"kr":"?","tx":"Saharan source sample; onset near −26 °C in calorimetry.","w":"Central Sahara.","r":["M12"]},
+{"s":"Or","n":"Orthoclase (K-feldspar)","f":"min","t":-18.5,"c":"?","k":0.003,"kr":"≈0.003","tx":"Disordered K-feldspar; threshold about 8.5 °C colder than microcline. Microcline beats orthoclase and sanidine.","w":"Granitic soils.","r":["WE19"]},
+{"s":"Sn","n":"Sanidine (K-feldspar)","f":"min","t":-32,"c":"?","k":0.003,"kr":"≈0.003","tx":"Heterogeneous freezing at 241.2 K in pure water.","w":"Volcanic rocks.","r":["KM18"]},
+{"s":"Ad","n":"Andesine (plagioclase)","f":"min","t":-30.4,"c":"?","k":0.003,"kr":"≈0.003","tx":"Heterogeneous freezing at 242.8 K in pure water.","w":"Volcanic and crustal dust.","r":["KM18"]},
+{"s":"Ab","n":"Albite (Na-feldspar)","f":"min","t":-4,"c":"?","k":0.003,"kr":"≈0.003","tx":"One Amelia albite sample was hyper-active, freezing from −4 °C, then lost about 16 °C of activity over 16 months in water. Typical albite is far weaker.","w":"Crustal dust.","r":["HR16","WE19"]},
+{"s":"Gb","n":"Gibbsite","f":"min","t":null,"c":null,"k":null,"kr":"?","tx":"Aluminium hydroxide; no heterogeneous freezing signal above homogeneous.","w":"Tropical soils.","r":["KM18"]},
+{"s":"Gy","n":"Gypsum","f":"min","t":"?","c":"?","k":null,"kr":"?","tx":"Soluble sulfate mineral common in desert dust. Needs measurement.","w":"Dry lake beds.","r":[]},
+{"s":"Do","n":"Dolomite","f":"min","t":null,"c":null,"k":null,"kr":"?","tx":"Ice nucleation inactive in immersion tests, like calcite and muscovite.","w":"Carbonate dust.","r":["KA16"]},
+{"s":"Mn","n":"Magnetite & goethite","f":"min","t":"?","c":"?","k":null,"kr":"?","tx":"Chong et al. measured immersion freezing for hematite, magnetite and goethite and found similar activity, limited by a poor lattice match to ice; wüstite (FeO) is far more active. No onset value comparable to this catalogue was reported, so onset needs measurement.","w":"Dust and industrial emissions.","r":["CH21"]},
+{"s":"Ch","n":"Chlorite","f":"min","t":"?","c":"?","k":null,"kr":"?","tx":"Clay mineral. Needs measurement.","w":"Desert and loess dust.","r":[]},
+{"s":"Sh","n":"Mount St Helens ash","f":"vol","t":-18,"c":-20,"k":null,"kr":"?","tx":"Individual 250–300 µm Mount St Helens grains froze near −18 °C by immersion and about −11 °C by contact freezing (Fornea et al. 2009).","w":"1980 eruption ash.","r":["M12","ST11"]},
+{"s":"Ej","n":"Eyjafjallajökull ash (2010)","f":"vol","t":-23,"c":-29,"k":null,"kr":"?","tx":"Cloud-chamber freezing between about −23 and −29 °C.","w":"2010 European ash plume.","r":["M12"]},
+{"s":"Sf","n":"Soufrière Hills ash","f":"vol","t":-8,"c":-27,"k":null,"kr":"?","tx":"Ice nucleating from 246 to 265 K across two instruments.","w":"Montserrat, Caribbean.","r":["SH17"]},
+{"s":"Ks","n":"Kerosene soot (large drops)","f":"cmb","t":-18,"c":-28,"k":0,"kr":"≈0","tx":"4% of drops frozen at −18 °C and 70% at −28 °C in mm-size drops (Diehl & Mitra).","w":"Aircraft and burner exhaust.","r":["M12"],"ns":"soot"},
+{"s":"Pb","n":"Lead-containing particles","f":"cmb","t":"?","c":"?","k":null,"kr":"?","tx":"Lead-containing particles were strongly enriched in ice residues compared with ordinary aerosol; a co-author summarised it as lead in about every second ice nucleus versus one particle in twenty. Exact percentages differ by method and cloud type. Mixed-phase onset needs measurement.","w":"Aviation gasoline, industry.","r":["CZ09"]},
+{"s":"Mx","n":"Metal oxides (Cu, Fe, Ti)","f":"cmb","t":"?","c":"?","k":null,"kr":"?","tx":"Industrial metal oxide particles. Needs measurement.","w":"Smelters, brake wear.","r":[]},
+{"s":"Mp","n":"Microplastics","f":"cmb","t":-15,"c":-25,"k":null,"kr":"?","tx":"Three of seven microplastic samples froze heterogeneously, with medians of −20.9 to −23.2 °C; simulated ozone and UV aging weakened some samples and left others unchanged.","w":"Ocean spray, roads, laundry fibres.","r":["SE24","BU24"]},
+{"s":"Tw","n":"Tire & road wear","f":"cmb","t":-16,"c":"?","k":null,"kr":"?","tx":"Ground tire particles raised droplet freezing temperatures, landing between feldspar and quartz. Onset here is approximate.","w":"Highways.","r":["HU26"]},
+{"s":"Ox","n":"Oxalic acid crystals","f":"sec","t":-34,"c":-37,"k":null,"kr":"?","tx":"Only the dihydrate crystal is ice active, raising freezing 2–5 °C above homogeneous.","w":"Biomass burning, cloud processing.","r":["ZO06"]},
+{"s":"Hu","n":"Humic & fulvic substances (HULIS)","f":"sec","t":-23,"c":-33,"k":0.07,"kr":"≈0.07 (fulvic acid)","tx":"Leonardite and Pahokee peat (humic-like substances) freeze droplets 5–15 °C above the homogeneous limit.","w":"Soils, smoke, fog water.","r":["PK07","RI13"]},
+{"s":"Rb","n":"RuBisCO (photosynthesis protein)","f":"pol","t":-6.8,"c":-31.6,"k":0.017,"kr":"≈0.02 (protein proxy, derived)","tx":"The most abundant protein on Earth. It froze droplets between −6.8 and −31.6 °C depending on concentration, with the warmest median (−7.9 °C) at the highest concentration tested (Alsante et al. 2024). A separate study found RuBisCO in continental air (Alsante et al. 2023).","w":"Plants, algae and phytoplankton everywhere.","r":["AL24","AL23","MK04"]},
+{"s":"Ug","n":"Smut & bunt spores (Ustilago, Tilletia)","f":"fun","t":-19,"c":-31.5,"k":0.014,"kr":"≈0.014 (spore average, derived)","tx":"Smut spores (Ustilago nuda, U. nigra, U. avenae) were the best ice makers of 12 fungal species tested, with 1 in 100 spores active near −27 °C. Bunt spores (Tilletia) tested separately.","w":"Cereal fields.","r":["HA14","HA13","BHR"]},
+{"s":"Pt","n":"Lichen (Peltigera & others)","f":"fun","t":-5.6,"c":-12,"k":null,"kr":"?","tx":"Ice nucleation is ubiquitous in lichens, mostly from the fungal partner; a Peltigera fungus froze at −5.6 °C and all Peltigera samples above −12 °C.","w":"Arctic tundra, boreal and tropical forests.","r":["MF15"]},
+{"s":"Sr","n":"Spruce pollen","f":"pol","t":"?","c":"?","k":null,"kr":"?","tx":"Picea pollen with air sacs, shed in huge lime-green clouds. Close relatives (Scots pine) carry ice-nucleating macromolecules, but no spruce freezing measurement was found. Onset needed.","w":"Boreal and mountain forests; Norway spruce flowers mid-April to mid-June, Alaskan spruce June to mid-July.","r":["WSL","ANC"]}
+];
+const band=t=>t==='?'?5:t===null?4:t>=-5?0:t>=-15?1:t>=-25?2:t>=-38?3:4;
+const BANDS=[['I','0 to −5 °C','#7cc7f2'],['II','−5 to −15 °C','#3d93d6'],['III','−15 to −25 °C','#2468ad'],['IV','−25 to −38 °C','#163f75'],['V','cirrus only','#0b2140'],['?','needs measurement','#7d8893']];
+const tn=t=>typeof t==='number'?t:t===null?-99:-199;
+D.sort((a,b)=>tn(b.t)-tn(a.t)||(b.k??-1)-(a.k??-1)).forEach((d,i)=>d.i=i);
+const kp=k=>k===null||k<=0?0:Math.max(0,Math.min(1,(Math.log10(k)+3)/(Math.log10(1.3)+3)));
+const aff=k=>k===null?'Hygroscopicity needs measurement':k<.01?'Repels water':k<.1?'Wettable, barely soluble':k<.5?'Moderately hygroscopic':'Strongly hygroscopic';
+const deg=t=>t==='?'?'?':t===null?'cirrus':(t<0?'−':'')+Math.abs(t)+'°';
+let mode='fam',view='ice',T=-15,DT=10,SS=.3,SZ='typ',sel=0;
+// typical dry diameter (µm) of each particle as it floats in air; approximate, used for CCN activation
+const FSZ={bac:1,fun:4,pol:25,sea:0.2,dust:1,min:1,vol:1,cmb:0.1,sec:0.1};
+const SZO={Rs:6,Pu:25,Ug:6,Ba:8,Lc:5,Pt:5,Mo:10,Sb:0.5,Ll:2,Ce:5,Wx:1,Rb:0.05,Hu:0.1,Ox:0.5,Ss:0.3,Sm:0.1,Dt:0.1,Mb:1,Si:0.1,Mg:0.1,Eh:5,Na:3,Ag:0.05,Fy:1,Bb:0.2,As:0.15,Mp:10,Tw:10,Pb:0.2,Mx:0.5,Ms:0.08};
+const dsz=d=>SZ==='typ'?(SZO[d.s]??FSZ[d.f]):+SZ;
+const fsz=u=>u>=1?u+' µm':(u*1000)+' nm';
+// κ shifts with temperature: DMS particles rise slightly when cold (Rosati 2022); volatile organics lose their soluble fraction when warm (Asa-Awuku 2009)
+const kT=(d,t)=>d.k===null?null:d.s==='Ms'?d.k*(1+.004*(20-t)):(d.s==='So'||d.s==='Bb')&&t>20?d.k*Math.max(.5,1-.012*(t-20)):d.k;
+// κ-Köhler critical supersaturation (%) for a 100 nm dry particle; water surface tension rises as it cools
+const sc=(k,t,um=0.1)=>{if(k===null)return NaN;if(k<=0)return Infinity;const sig=.0761-.000155*t,A=4*sig*.018015/(8.314*(t+273.15)*997),Dd=um*1e-6;return 100*(Math.exp(Math.sqrt(4*A**3/(27*k*Dd**3)))-1)};
+const fsc=v=>isNaN(v)?'?':v===Infinity?'dry':v>=10?'>10%':v>=1?v.toFixed(1)+'%':v>=0.01?v.toFixed(2)+'%':'<0.01%';
+const col=d=>mode==='fam'?`var(--${d.f})`:`color-mix(in srgb,var(--wet) ${Math.round(kp(d.k)*100)}%,var(--dry))`;
+const tile=d=>`<button class="tile" data-i="${d.i}" aria-label="${d.n}"><div class="r"><span>${d.i+1}</span><em>${deg(d.t)}</em></div><div class="s">${d.s}</div><div class="n">${d.n}</div><div class="kb${d.k===null?' nk':''}"><i style="width:${d.k===null?0:Math.max(3,kp(d.k)*100)}%"></i></div></button>`;
+const pt=document.getElementById('pt');
+let h='<div></div>'+FAM.map(([k,n])=>`<div class="ch" style="--c:var(--${k})">${n}</div>`).join('');
+BANDS.forEach((b,bi)=>{
+  h+=`<div class="rl" style="background:${b[2]}"><b>${b[0]}</b>${b[1]}</div>`;
+  h+=FAM.map(([k])=>`<div class="cell">${D.filter(d=>d.f===k&&band(d.t)===bi).map(tile).join('')}</div>`).join('');
+});
+pt.innerHTML=h;
+const tiles=[...pt.querySelectorAll('.tile')];
+document.getElementById('legend').innerHTML=FAM.map(([k,n])=>`<span style="--c:var(--${k})"><i></i>${n}</span>`).join('');
+const axisPos=t=>(-t)/40*100;
+document.getElementById('ticks').innerHTML=[0,-10,-20,-30,-40].map(t=>`<span style="left:${axisPos(t)}%;${t===0?'transform:none':t===-40?'transform:translateX(-100%)':''}">${deg(t)}</span>`).join('')+`<i class="hom" style="left:${axisPos(-38)}%"></i>`;
+const rowsEl=document.getElementById('rows');
+rowsEl.innerHTML=D.map(d=>`<div class="row" data-i="${d.i}"><div class="lb"><b>${d.s}</b>${d.n}</div><div class="trk">${d.t==='?'?'<span class="nd">needs measurement</span>':d.t===null?'<span class="cir"></span>':`<span class="bar" style="left:${axisPos(d.t)}%;width:${typeof d.c==='number'?Math.max(1.5,axisPos(d.c)-axisPos(d.t)):1.5}%"></span>`}<i class="hom" style="left:${axisPos(-38)}%"></i></div></div>`).join('');
+const rows=[...rowsEl.children];
+document.getElementById('src').innerHTML=Object.values(REF).map(([t,u])=>`<li><a href="${u}" target="_blank" rel="noopener">${t}</a></li>`).join('');
+const card=document.getElementById('card');
+const showCard=()=>{
+  const d=D[sel];
+  const kk=kT(d,DT),v=sc(kk,DT,dsz(d));
+  card.style.setProperty('--c',col(d));
+  card.innerHTML=`<div class="big"><div class="r"><span>${d.i+1}</span><span>${BANDS[band(d.t)][0]}</span></div><div class="s">${d.s}</div><div class="r"><span>κ ${d.kr.split(' ')[0]}</span></div></div>
+  <div><h3>${d.n}</h3><div class="fam">${FN[d.f]} · period ${BANDS[band(d.t)][0]}</div>
+  <div class="facts"><div><b>${d.t==='?'?'Needs measurement':d.t===null?'Cirrus':deg(d.t)+'C'}</b>first droplets freeze: rain or snow can start</div><div><b>${d.c==='?'?'Needs measurement':d.t===null?'< −38°C':deg(d.c)+'C'}</b>most droplets frozen</div><div><b>κ ${d.kr}</b>${aff(d.k)}</div><div><b>${fsc(v)}</b>supersaturation to become a droplet at ${deg(DT)}C (${fsz(dsz(d))}${kk!==d.k?', κ '+kk.toFixed(2):''})</div></div>
+  <p><span>Surface and mechanism.</span> ${d.tx}</p><p><span>Where it matters.</span> ${d.w}</p>
+  <p style="font-size:14px;color:var(--mute)">${d.r.length?'Data: ':'No published measurement found yet. Add one in the shared sheet.'}${d.r.map(r=>`<a href="${REF[r][1]}" target="_blank" rel="noopener" style="color:inherit">${REF[r][0].split(',')[0]}</a>`).join('; ')}</p></div>`;
+};
+// ice-active fraction per particle at temperature t (°C); null outside each fit's valid range
+const lerp=(pts,t)=>{for(let i=0;i<pts.length-1;i++){const[a,la]=pts[i],[b,lb]=pts[i+1];if(t<=a&&t>=b)return 10**(la+(lb-la)*(a-t)/(a-b))}return null};
+const IF=[
+ {n:'P. syringae (natural strains)',c:'var(--bac)',f:t=>lerp([[-2,-6],[-4,-5],[-7,-4],[-15,-4]],t)},
+ {n:'K-feldspar, 1 µm',c:'var(--min)',f:t=>t>-5||t<-25?null:1-Math.exp(-Math.exp(-1.038*(t+273.15)+275.26)*3.1416e-8)},
+ {n:'Desert dust, 1 µm',c:'var(--dust)',f:t=>t>-12||t<-36?null:1-Math.exp(-Math.exp(-.517*t+8.934)*3.1416e-12)}
+];
+const ppm=f=>{const v=f*1e6;return v>=100?Math.round(v).toLocaleString():v>=1?v.toFixed(1):v.toPrecision(2)};
+const oneIn=f=>{const n=1/f;return n<1.5?'nearly every particle':'1 in '+Number(n.toPrecision(2)).toLocaleString()};
+const fs=document.getElementById('fsvg');
+const drawF=()=>{
+  const W=fs.clientWidth,H=fs.clientHeight;if(!W)return;
+  const m={l:W<520?62:76,r:W<520?10:150,t:14,b:34},x=t=>m.l+(-t)/36*(W-m.l-m.r),y=lp=>m.t+(6-lp)/9*(H-m.t-m.b);
+  let g='';
+  for(let lp=-3;lp<=6;lp+=W<520?3:1){g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(lp)}" y2="${y(lp)}" stroke="var(--line)"/><text x="${m.l-6}" y="${y(lp)+4}" text-anchor="end">${lp>=0?Number(10**lp).toLocaleString():'10'+['⁻¹','⁻²','⁻³'][-lp-1]}</text>`}
+  for(let t=0;t>=-36;t-=W<520?12:6)g+=`<text x="${x(t)}" y="${H-10}" text-anchor="middle">${deg(t)}</text>`;
+  g+=`<text x="${m.l}" y="${m.t-2}" style="font-size:12px">ppm ice-active</text>`;
+  IF.forEach(s=>{let p='',last=null;for(let t=0;t>=-36;t-=.25){const f=s.f(t);if(f){const lp=Math.max(-3,Math.log10(f*1e6));p+=(p?'L':'M')+x(t).toFixed(1)+','+y(lp).toFixed(1);last=[t,lp]}}
+    g+=`<path d="${p}" fill="none" stroke="${s.c}" stroke-width="3.5" stroke-linecap="round"/>`;
+    if(last&&W>=520)g+=`<text x="${x(last[0])+8}" y="${y(last[1])-10}" style="fill:var(--ink)">${s.n.split(',')[0]}</text>`});
+  if(T>=-36)g+=`<line x1="${x(T)}" x2="${x(T)}" y1="${m.t}" y2="${H-m.b}" stroke="var(--ink)" stroke-dasharray="4 4"/>`;
+  IF.forEach(s=>{const f=s.f(T);if(f)g+=`<circle cx="${x(T)}" cy="${y(Math.max(-3,Math.log10(f*1e6)))}" r="6" fill="${s.c}" stroke="var(--bg)" stroke-width="2"/>`});
+  fs.innerHTML=g;
+  document.getElementById('fread').innerHTML=IF.map(s=>{const f=s.f(T);return `<div style="--c:${s.c}"><b>${f?ppm(f)+' ppm':'outside data'}</b>${s.n} at ${deg(T)}C${f?' · '+oneIn(f):''}</div>`}).join('');
+};
+const fro=new ResizeObserver(drawF);fro.observe(fs);
+// Murray et al. 2012 Table 2 fits (ns in cm^-2, T in °C) with each dataset's measured range
+const NS=[
+ {id:'psH',n:'P. syringae, most active',c:'var(--bac)',lo:-7,hi:-1.5,f:t=>10**lerpL([[-1.5,-1],[-2,0],[-2.5,2],[-3,4],[-3.5,5.5],[-4,6.3],[-5,6.8],[-7,7]],t)},
+ {id:'psL',n:'P. syringae, low activity',c:'var(--bac)',lo:-5.5,hi:-2,dash:1,f:t=>Math.exp(-.4325*t*t-5.1067*t-10.399)},
+ {id:'birch',n:'Birch pollen',c:'var(--pol)',lo:-24,hi:-14,f:t=>Math.exp(-.0309*t**3-1.9893*t*t-42.938*t-297.26)},
+ {id:'kf',n:'K-feldspar',c:'var(--min)',lo:-25,hi:-5,f:t=>Math.exp(-1.038*(t+273.15)+275.26)},
+ {id:'ash',n:'Volcanic ash',c:'var(--vol)',lo:-36,hi:-14,f:t=>Math.exp(-.02287*t*t-1.87203*t-22.05302)},
+ {id:'soot',n:'Soot',c:'var(--cmb)',lo:-30,hi:-18,f:t=>Math.exp(-.0101*t*t-.8525*t+.7667)},
+ {id:'dust',n:'Desert dust',c:'var(--dust)',lo:-36,hi:-12,f:t=>1e-4*Math.exp(-.517*t+8.934)},
+ {id:'illite',n:'Illite NX',c:'var(--min)',lo:-37,hi:-22,dash:1,f:t=>{const k=t+273.15;return Math.exp(6.53043e4-821.5309*k+3.446885376*k*k-4.822268e-3*k**3)}},
+ {id:'clad',n:'Cladosporium spores',c:'var(--fun)',lo:-34,hi:-26,f:t=>Math.exp(-.02934*t**3-2.91415*t*t-96.59842*t-1056.63326)}
+];
+const lerpL=(pts,t)=>{for(let i=0;i<pts.length-1;i++){const[a,la]=pts[i],[b,lb]=pts[i+1];if(t<=a&&t>=b)return la+(lb-la)*(a-t)/(a-b)}return NaN};
+const nsv=document.getElementById('nsvg');
+const fmtE=v=>{const e=Math.floor(Math.log10(v));const m=v/10**e;return (m<9.95?m.toFixed(1):'10')+'×10'+String(e).replace('-','⁻').replace(/\d/g,c=>'⁰¹²³⁴⁵⁶⁷⁸⁹'[c])};
+const drawN=()=>{
+  const W=nsv.clientWidth,H=nsv.clientHeight;if(!W)return;
+  const nar=W<520,m={l:nar?40:52,r:nar?10:170,t:14,b:34},x=t=>m.l+(-t)/38*(W-m.l-m.r),y=lv=>m.t+(8-lv)/9*(H-m.t-m.b);
+  let g='';
+  for(let lv=-1;lv<=8;lv+=nar?3:1)g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(lv)}" y2="${y(lv)}" stroke="var(--line)"/><text x="${m.l-6}" y="${y(lv)+4}" text-anchor="end">10${String(lv).replace('-','⁻').replace(/\d/g,c=>'⁰¹²³⁴⁵⁶⁷⁸⁹'[c])}</text>`;
+  for(let t=0;t>=-35;t-=nar?10:5)g+=`<text x="${x(t)}" y="${H-10}" text-anchor="middle">${deg(t)}</text>`;
+  g+=`<text x="${m.l}" y="${m.t-2}" style="font-size:12px">sites per cm²</text>`;
+  const ends=[];
+  NS.forEach(s=>{let p='',last=null;for(let t=s.hi;t>=s.lo-1e-9;t-=.25){const v=s.f(t);if(!(v>0))continue;const lv=Math.log10(v);if(lv<-1||lv>8)continue;p+=(p?'L':'M')+x(t).toFixed(1)+','+y(lv).toFixed(1);last=[t,lv]}
+    g+=`<path d="${p}" fill="none" stroke="${s.c}" stroke-width="3.5" stroke-linecap="round"${s.dash?' stroke-dasharray="7 5"':''}/>`;if(last)ends.push([s,last])});
+  if(!nar){ends.sort((a,b)=>b[1][1]-a[1][1]);let prev=-1e9;ends.forEach(([s,[t,lv]])=>{let yy=y(lv)+4;if(yy<prev+15)yy=prev+15;prev=yy;g+=`<text x="${x(t)+8}" y="${yy}" style="fill:var(--ink)">${s.n}</text>`})}
+  if(T>=-38)g+=`<line x1="${x(T)}" x2="${x(T)}" y1="${m.t}" y2="${H-m.b}" stroke="var(--ink)" stroke-dasharray="4 4"/>`;
+  nsv.innerHTML=g;
+  const hit=NS.filter(s=>T>=s.lo&&T<=s.hi&&s.f(T)>0);
+  document.getElementById('nread').innerHTML=hit.length?hit.map(s=>`<div style="--c:${s.c}"><b>${fmtE(s.f(T))}</b>${s.n} sites/cm² at ${deg(T)}C</div>`).join(''):`<div style="--c:var(--line)"><b>No dataset</b>covers ${deg(T)}C. Move the cloud-temperature slider.</div>`;
+};
+const nro=new ResizeObserver(drawN);nro.observe(nsv);
+
+const paint=()=>{
+  let on=0;
+  tiles.forEach(el=>{const d=D[+el.dataset.i];el.style.setProperty('--c',col(d));let a;
+    if(view==='ice'){a=T<=-38?d.t!=='?':(typeof d.t==='number'&&d.t>=T);el.querySelector('em').textContent=deg(d.t)}
+    else{const v=sc(kT(d,DT),DT,dsz(d));a=v<=SS;el.querySelector('em').textContent=fsc(v)}
+    el.classList.toggle('off',!a);el.classList.toggle('sel',d.i===sel);if(a)on++});
+  rows.forEach(el=>{const d=D[+el.dataset.i];el.style.setProperty('--c',col(d))});
+  document.getElementById('tread').textContent=deg(T)+' C';
+  document.getElementById('dread').textContent=deg(DT)+' C';
+  document.getElementById('tcnt').innerHTML=T<=-38?'<b>Below −38 °C</b> every droplet freezes on its own, with or without a rain seed.':`<b>${on} of ${D.length}</b> particle types can freeze droplets and start rain or snow here.`;
+  document.getElementById('dcnt').innerHTML=`<b>${on} of ${D.length}</b> become cloud droplets at ${SS}% supersaturation, ${SZ==='typ'?'each at its typical airborne size':'all at '+fsz(+SZ)}. Corner shows the supersaturation each needs. Big particles activate easily even when they repel water; small ones need salt.`;
+  showCard();drawF();drawN();drawCal();
+};
+
+// Biological rainmaker calendar (weeks 1–52, Northern Hemisphere mid-latitudes); seg = airborne window(s), pk = peak
+const CAL=[
+ {s:'Ju',seg:[[6,16]],pk:[[9,13]]},
+ {s:'Al',seg:[[6,17]],pk:[[10,13]]},
+ {s:'Sm',name:'Sea-surface microlayer (blooms)',seg:[[10,22],[36,44]],pk:[[14,19]]},
+ {s:'Dt',seg:[[10,22],[36,44]],pk:[[14,19]]},
+ {s:'Sl',name:'Fertile soil dust (tillage, harvest)',seg:[[12,20],[33,44]],pk:[[15,18],[36,40]]},
+ {s:'Ma',name:'Mortierella (soil fungus, with soil dust)',seg:[[12,20],[33,44]],pk:[[15,18],[36,40]]},
+ {s:'Bp',seg:[[14,22]],pk:[[16,19]]},
+ {s:'Oa',seg:[[14,22]],pk:[[17,20]]},
+ {s:'Si',name:'Sea-ice diatoms (polar melt season)',seg:[[14,28]],pk:[[18,24]]},
+ {s:'Ps',name:'P. syringae & INA bacteria on leaves',seg:[[14,44]],pk:[[24,36]]},
+ {s:'Rb',name:'RuBisCO (green leaves, algae)',seg:[[14,44]],pk:[[22,34]]},
+ {s:'Cl',seg:[[14,46]],pk:[[27,35]]},
+ {s:'Sb',name:'Sub-pollen particles (spring storms)',seg:[[14,28]],pk:[[17,24]]},
+ {s:'Pi',seg:[[15,25]],pk:[[19,22]]},
+ {s:'Sr',name:'Spruce pollen',seg:[[16,26]],pk:[[19,23]]},
+ {s:'Gr',seg:[[19,30]],pk:[[23,27]]},
+ {s:'Fu',name:'Fusarium (crops, harvest)',seg:[[19,44]],pk:[[28,35]]},
+ {s:'Pu',seg:[[19,35]],pk:[[23,30]]},
+ {s:'Ug',seg:[[23,35]],pk:[[27,31]]},
+ {s:'Ba',name:'Mushroom basidiospores',seg:[[27,47]],pk:[[36,43]]},
+ {s:'Rw',seg:[[32,41]],pk:[[34,37]]},
+ {s:'Ll',seg:[[40,52]],pk:[[42,46]]},
+ {s:'Lc',name:'Lichens (year-round)',seg:[[1,52]],pk:[]},
+ {s:'Mo',name:'Mosses (year-round)',seg:[[1,52]],pk:[]}
+];
+const bySym=Object.fromEntries(D.map(d=>[d.s,d]));
+let hemi='N',csort='season';
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const calEl=document.getElementById('cal');
+const shiftSeg=([a,b])=>{if(hemi==='N'||(a===1&&b===52))return [[a,b]];const a2=(a-1+26)%52+1,b2=(b-1+26)%52+1;return a2<=b2?[[a2,b2]]:[[a2,52],[1,b2]]};
+const wk=w=>(w-1)/52*100;
+const nowWeek=(()=>{const n=new Date(),st=new Date(n.getFullYear(),0,1);return Math.min(52,Math.floor((n-st)/864e5/7)+1)})();
+const drawCal=()=>{
+  const rowsC=CAL.map(c=>({...c,d:bySym[c.s]})).filter(c=>c.d);
+  const t0=c=>typeof c.d.t==='number'?c.d.t:-99;
+  const first=c=>c.seg[0][0]===1&&c.seg[0][1]===52?-1:(hemi==='N'?c.seg[0][0]:(c.seg[0][0]-1+26)%52+1-27+(((c.seg[0][0]-1+26)%52+1)<27?52:0));
+  rowsC.sort(csort==='season'?(a,b)=>first(a)-first(b):(a,b)=>t0(b)-t0(a));
+  const months=MON.map((m,i)=>{const lab=hemi==='N'?m:MON[i];return `<span style="left:${wk(i*52/12+1+2.2)}%">${lab}</span>`}).join('');
+  const nowX=wk(nowWeek+0.5);
+  let h=`<div class="chead"><span></span><span style="font-size:13px;color:var(--mute);text-align:right">onset</span><div class="cmon">${months}<i class="now" style="left:${nowX}%"></i><span class="nowl" style="left:${nowX}%">this week</span></div></div>`;
+  h+=rowsC.map(c=>{const d=c.d;const segs=c.seg.flatMap(shiftSeg).map(([a,b])=>`<span class="sg" style="left:${wk(a)}%;width:${(b-a+1)/52*100}%"></span>`).join('');
+    const pks=c.pk.flatMap(shiftSeg).map(([a,b])=>`<span class="pk" style="left:${wk(a)}%;width:${(b-a+1)/52*100}%"></span>`).join('');
+    return `<div class="crow" data-i="${d.i}" style="--c:${col(d)}"><span class="cn">${c.name||d.n}</span><span class="ct">${deg(d.t)}</span><div class="ctrk">${segs}${pks}<i class="now" style="left:${nowX}%"></i></div></div>`}).join('');
+  calEl.innerHTML=h;
+};
+calEl.addEventListener('click',e=>{const r=e.target.closest('.crow');if(r){pick(+r.dataset.i);card.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'nearest'})}});
+const hN=document.getElementById('hN'),hS=document.getElementById('hS'),cS1=document.getElementById('cS1'),cS2=document.getElementById('cS2');
+hN.addEventListener('click',()=>{hemi='N';hN.setAttribute('aria-pressed',true);hS.setAttribute('aria-pressed',false);drawCal()});
+hS.addEventListener('click',()=>{hemi='S';hS.setAttribute('aria-pressed',true);hN.setAttribute('aria-pressed',false);drawCal()});
+cS1.addEventListener('click',()=>{csort='season';cS1.setAttribute('aria-pressed',true);cS2.setAttribute('aria-pressed',false);drawCal()});
+cS2.addEventListener('click',()=>{csort='onset';cS2.setAttribute('aria-pressed',true);cS1.setAttribute('aria-pressed',false);drawCal()});
+const pick=i=>{sel=i;paint();};
+pt.addEventListener('click',e=>{const b=e.target.closest('.tile');if(b)pick(+b.dataset.i)});
+rowsEl.addEventListener('click',e=>{const r=e.target.closest('.row');if(r){pick(+r.dataset.i);card.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'nearest'})}});
+document.getElementById('temp').addEventListener('input',e=>{T=+e.target.value;paint()});
+document.getElementById('dtemp').addEventListener('input',e=>{DT=+e.target.value;paint()});
+const szb=[...document.querySelectorAll('[data-sz]')];
+szb.forEach(b=>b.addEventListener('click',()=>{SZ=b.dataset.sz;szb.forEach(x=>x.setAttribute('aria-pressed',x===b));paint()}));
+const ssb=[...document.querySelectorAll('[data-ss]')];
+ssb.forEach(b=>b.addEventListener('click',()=>{SS=+b.dataset.ss;ssb.forEach(x=>x.setAttribute('aria-pressed',x===b));paint()}));
+const vI=document.getElementById('vIce'),vD=document.getElementById('vDrop');
+const setView=v=>{view=v;vI.setAttribute('aria-pressed',v==='ice');vD.setAttribute('aria-pressed',v==='drop');document.getElementById('iceCtl').hidden=v!=='ice';document.getElementById('dropCtl').hidden=v!=='drop';paint()};
+vI.addEventListener('click',()=>setView('ice'));vD.addEventListener('click',()=>setView('drop'));
+const mF=document.getElementById('mFam'),mA=document.getElementById('mAff'),lg=document.getElementById('legend');
+const setMode=m=>{mode=m;mF.setAttribute('aria-pressed',m==='fam');mA.setAttribute('aria-pressed',m==='aff');
+  lg.innerHTML=m==='fam'?FAM.map(([k,n])=>`<span style="--c:var(--${k})"><i></i>${n}</span>`).join(''):'<span>Repels water (κ≈0)</span><span class="grad"></span><span>Strongly hygroscopic (κ>1)</span>';paint()};
+mF.addEventListener('click',()=>setMode('fam'));mA.addEventListener('click',()=>setMode('aff'));
+paint();
+
+// Full particle reference below the Periodic Table of Cloud Seeds
+const MONTHS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const wkMon=w=>MONTHS[Math.min(11,Math.floor((w-1)/52*12))];
+const calText=sym=>{const c=CAL.find(x=>x.s===sym);if(!c)return '';const mr=([a,b])=>wkMon(a)===wkMon(b)?wkMon(a):`${wkMon(a)}–${wkMon(b)}`;const seg=c.seg.map(([a,b])=>a===1&&b===52?'year-round':mr([a,b])).join(' and ');const pk=c.pk.length?`, peak ${c.pk.map(mr).join(' and ')}`:'';return `Northern Hemisphere ${seg}${pk}; Southern Hemisphere about six months later`};
+const refEl=document.getElementById('reflist'),rq=document.getElementById('rq'),rcount=document.getElementById('rcount');
+const entHTML=d=>{const start=d.t==='?'?'<span class="need">needs measurement</span>':d.t===null?'only in cirrus cold, below −38 °C':`from ${deg(d.t)}C`;
+  const end=d.c==='?'||d.c===undefined?'<span class="need">needs measurement</span>':d.c===null?'—':`${deg(d.c)}C`;
+  const kap=d.k===null?'<span class="need">needs measurement</span>':`${d.kr} (${aff(d.k).toLowerCase()})`;
+  const cal=calText(d.s);
+  const src=d.r.length?d.r.map(r=>`<a href="${REF[r][1]}" target="_blank" rel="noopener">${REF[r][0]}</a>`).join('; '):'<span class="need">No published measurement found yet. Add one in the shared data sheet.</span>';
+  return `<article class="ent" data-q="${(d.s+' '+d.n+' '+FN[d.f]+' '+d.tx+' '+d.w+' '+d.r.map(r=>REF[r][0]).join(' ')).toLowerCase().replace(/"/g,'')}" style="--c:var(--${d.f})"><button class="bd" data-i="${d.i}" aria-label="Show ${d.n} on the table"><b>${d.s}</b><small>#${d.i+1}</small></button><div><h4>${d.n}</h4>
+  <div class="facts2"><span>Can start rain or snow: <b>${start}</b></span><span>Most droplets frozen: <b>${end}</b></span><span>κ: <b>${kap}</b></span><span>Row ${BANDS[band(d.t)][0]}</span></div>
+  <p><span>What it is.</span> ${d.tx}</p><p><span>Where it comes from and matters.</span> ${d.w}</p>${cal?`<p><span>When it is in the air.</span> ${cal}.</p>`:''}<p class="src2">Sources: ${src}</p></div></article>`};
+const drawRef=()=>{const q=(rq.value||'').trim().toLowerCase();let n=0;
+  refEl.innerHTML=FAM.map(([k,name])=>{const list=D.filter(d=>d.f===k).sort((a,b)=>tn(b.t)-tn(a.t));const html=list.map(entHTML).filter((h,i)=>{const ok=!q||h.slice(0,h.indexOf('style=')).includes(q);if(ok)n++;return ok});return html.length?`<section class="rfam" style="--c:var(--${k})"><h3>${name} (${html.length})</h3>${html.join('')}</section>`:''}).join('')||'<p>No particle matches that search.</p>';
+  rcount.textContent=`${n} of ${D.length} particles`};
+rq.addEventListener('input',drawRef);
+refEl.addEventListener('click',e=>{const b=e.target.closest('.bd');if(b){pick(+b.dataset.i);card.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'center'})}});
+drawRef();
+}
+</script>
+</body>
+</html>

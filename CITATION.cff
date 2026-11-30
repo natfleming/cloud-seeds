@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use or share this work, please cite it as below."
+title: "Periodic Table of Cloud Seeds"
+type: dataset
+authors:
+  - family-names: Fleming
+    given-names: Natalie
+date-released: 2026-11-30
+license: CC-BY-4.0
+repository-code: "https://github.com/natfleming/cloud-seeds"
+url: "https://natfleming.github.io/cloud-seeds/"
+abstract: >-
+  An interactive periodic-table layout of 88 airborne particle types, arranged by
+  the warmest temperature at which each starts freezing supercooled cloud droplets
+  (immersion ice nucleation) and showing each particle's hygroscopicity (kappa),
+  with sources for every value.
+keywords:
+  - ice-nucleating particles
+  - cloud condensation nuclei
+  - bioprecipitation
+  - aerosol-cloud interactions
+  - hygroscopicity

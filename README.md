@@ -1,0 +1,54 @@
+# Periodic Table of Cloud Seeds
+
+**Created by Natalie Fleming · © 2026 · [CC BY 4.0](LICENSE)**
+
+**Explore it live: https://natfleming.github.io/cloud-seeds/**
+
+![Periodic Table of Cloud Seeds](media/poster-wide.png)
+
+Every cloud droplet forms on a tiny airborne particle, so the particles in the air are the scaffolding clouds are built on. Rain and snow take two steps:
+
+1. **Condense.** Water vapor collects on a particle the way a cold soda can beads with water on a humid day. Water-loving particles such as sea salt do this best.
+2. **Freeze and fall.** A rare few particles freeze those supercooled droplets. The ice grows heavy and falls as snow, or melts into rain on the way down.
+
+The **Periodic Table of Cloud Seeds** arranges 88 kinds of airborne particle by the second step: the warmest temperature at which each one starts freezing cloud droplets. Some bacteria start ice near −2 °C. Mineral dust waits until about −15 to −25 °C. Sea salt freezes droplets only in cirrus cold, below −38 °C. (It lists cloud-seeding particles, not chemical elements.)
+
+- **Rows** are temperature bands, from warmest to coldest onset.
+- **Columns** are particle families: bacteria, fungi and lichen, pollen and plant, ocean, soil and desert dust, pure minerals, volcanic, combustion and human-made, salts and secondary.
+- **The blue bar** on each tile is κ (kappa), how strongly the particle pulls in water to become a cloud droplet.
+- **Grey "?" tiles** need laboratory measurement.
+
+## What's in the interactive version
+
+- A cloud-temperature slider: tiles light up as each particle becomes able to start rain or snow.
+- A droplet view showing which particles form cloud droplets, by size and supersaturation.
+- A full reference sheet for every particle: what it is, where it comes from, and its sources.
+- A week-by-week calendar of biological rainmakers for both hemispheres.
+- Charts rebuilt from Murray et al. (2012), *Chem. Soc. Rev.* 41, 6519, Fig. 18 and Table 2.
+
+![Ice-making sites per cm² of particle surface: biology works far warmer than minerals](media/ice-sites-chart.png)
+
+## Files
+
+| File | Contents |
+| --- | --- |
+| `index.html` | The interactive Periodic Table of Cloud Seeds (one self-contained page) |
+| `data/particles.csv` | Every particle's onset temperature, κ, description and sources, for spreadsheets |
+| `data/particles.json` | The same data for code |
+| `media/` | Posters, charts and an 18-second video of the temperature sweep |
+
+## Help fill the gaps
+
+Eleven particles still need an ice-onset temperature and 27 need a κ value. If you know a published measurement, or have data of your own, open an [issue](https://github.com/natfleming/cloud-seeds/issues) with the value, the paper, and the figure or table it comes from. Contributors are credited by name.
+
+## How to cite
+
+> Fleming, N. (2026). *Periodic Table of Cloud Seeds.* https://github.com/natfleming/cloud-seeds
+
+GitHub's **"Cite this repository"** button gives the same citation in APA and BibTeX.
+
+## License
+
+© 2026 Natalie Fleming. Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE): you may share and adapt this work for any purpose, including commercially, as long as you credit Natalie Fleming and link back here. Individual measured values come from the published studies cited for each particle.
+
+Compiled with AI assistance and checked against the cited sources.
