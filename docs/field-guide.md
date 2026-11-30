@@ -88,6 +88,8 @@ with $\sigma_w$ the surface tension of water, $M_w$ its molar mass, $\rho_w$ its
 
 ### Step two: ice and the onset temperature
 
+**Clouds are cold because altitude is cold.** Air cools with height, on average by about 6.5 °C per kilometre in the standard atmosphere (about 3.5 °F per 1,000 ft). On a 25 °C day at the surface, the freezing level sits near 4 km (13,000 ft) and −15 °C near 6 km (20,000 ft), heights many clouds reach. Every temperature in this guide refers to the cloud itself, often its cold upper part, well above a mild day on the ground.
+
 Liquid cloud water stays liquid well below 0 °C. Small droplets supercool, and pure droplets freeze spontaneously (homogeneous freezing) only near −38 °C. Between 0 and −38 °C, ice needs a template: an ice-nucleating particle (INP, a rain and snow seed) whose surface holds water molecules in an ice-like arrangement long enough for a stable ice embryo to form (heterogeneous nucleation).
 
 INPs (rain and snow seeds) act through several pathways:

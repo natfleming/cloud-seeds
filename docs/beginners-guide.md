@@ -30,6 +30,12 @@ Clouds work the same way. Water vapor on its own almost never turns into droplet
 
 **The particle decides when.** Water-loving particles such as sea salt grab water as soon as the air is barely past 100% humidity, so a cloud forms early. Water-repelling or very small particles, like fresh soot, need wetter air. Until they get it, they stay as haze and dry out again when the air sinks or warms. Scientists score how water-loving a particle is with a single number called **kappa (κ)**: near 0 for soot, about 1.3 for pure table salt.
 
+## Why clouds are cold, even in summer
+
+The higher you go, the colder the air gets. On average, the air cools by about 6.5 °C for every kilometre you climb (about 3.5 °F for every 1,000 feet). That is why mountain tops keep their snow in summer.
+
+So on a 25 °C (77 °F) summer day at the ground, the air is already at freezing, 0 °C, about 4 km (13,000 ft) up, and around −15 °C near 6 km (20,000 ft). Many clouds reach those heights. Even on a hot day, the tops of tall clouds are well below freezing, and that is where ice seeds do their work. When this guide talks about a cloud at −10 or −20 °C, picture the cold upper part of a cloud, high above a warm day on the ground.
+
 ## Step 2: Freeze and fall (rain and snow begin)
 
 Cloud droplets are tiny, about a hundredth of a millimetre across, so they float instead of falling. They also stay liquid far below 0 °C. Water this cold that refuses to freeze is called **supercooled**.
