@@ -40,6 +40,12 @@ Heavy rain wakes up the biological ice seeds. In a North American forest, airbor
 
 This matters for cloud seeding. Silver iodide adds ice seeds to clouds; if the landscape is already releasing a surge of natural ice seeds in the weeks after heavy rain, seeding decisions that ignore it work from an incomplete count. Whether that combination raises flood risk has yet to be studied, and it is worth testing by measuring natural ice seeds before and after rain wherever seeding programs operate.
 
+### Hail: when two kinds of cloud seed collide
+
+**A case study: hail in Kenya's tea country.** Kericho, in Kenya's tea-growing highlands, has the earth's largest known hailfall frequency. In 1982, Russell Schnell found a strong source of ice seeds in the leaf litter of its tea plantations, and aerosols made from that litter kept their ice-making activity ([Schnell 1982](https://doi.org/10.1111/j.2153-3490.1982.tb01796.x)). Our own look at one year of NASA satellite fire detections (2024) found the sugarcane lowlands about 35 km west of the tea burning roughly 20 times as often as the tea zone itself, with fire peaks in March and August that line up with Kericho's historic hail seasons (February to March and August to September), and afternoon lake breezes that carry lowland air upslope just as storms build. One year of matching timing is a clue, not proof.
+
+It points to a testable idea: **hail may grow where two kinds of cloud seed collide.** Smoke crowds a cloud with tiny droplets, which in some studies holds back warm rain and lets more supercooled water rise into the freezing zone. Meanwhile warm-starting ice seeds from tea litter, and ice-active ash from the fires, start freezing early. Hail needs both: plenty of supercooled water, and ice embryos to grow on. If this holds, the mix of particles in the air could decide whether a storm brings gentle rain or crop-destroying hail. That is the significance of studying these particles.
+
 ### A call for research
 
 Monitoring stations track CO₂ every day. Cloud seeds get a fraction of that attention. Every grey tile and missing κ value in this table is a particle still missing a comparable measurement, and a blind spot in forecasts of rain, snowpack and drought. Closing those gaps takes laboratory measurements for each one, long-term ice-nucleus monitoring downwind of farms, forests, coasts and cities, and richer particle types in weather and climate models.
