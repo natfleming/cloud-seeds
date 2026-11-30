@@ -12,6 +12,10 @@ A supercooled cloud is that dry field. Its droplets stay liquid below 0 °C, pri
 
 Like a fire, it takes both: primed conditions and a spark. A dry field with no match stays a field; a match on wet grass fizzles. A cloud too warm or too thin to sustain ice will stay liquid however many seeds it holds, and a primed cloud with no seeds can hang in the sky and drift away.
 
+## The whole journey in one picture
+
+![How a cloud makes rain and snow: the whole journey from invisible vapor to rain, with gauges along the way](../media/rainmaking-journey.png)
+
 ## The point in brief
 
 **Clouds are built on scaffolding.** A cloud is far more than pure water. Even a clear blue sky is full of water: invisible water vapor that has yet to condense into a cloud. Every cloud droplet forms around a tiny particle floating in the air: a grain of dust, a crystal of sea salt, a fleck of smoke, a bacterium, a scrap of pollen. Water vapor needs these specks to gather on, so the particles in the air are the scaffolding that every cloud is built on.

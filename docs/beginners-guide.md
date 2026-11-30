@@ -10,6 +10,10 @@ Even a clear blue sky is full of water: invisible water vapor that has yet to co
 
 Change the specks in the air, and you change what the clouds do with their water. This guide calls those specks **cloud seeds**.
 
+## The whole journey in one picture
+
+![How a cloud makes rain and snow: the whole journey from invisible vapor to rain, with gauges along the way](../media/rainmaking-journey.png)
+
 ## A dry field and a single match
 
 Picture a field at the end of a hot, dry summer. The grass is brittle, and everyone knows better than to toss a cigarette. The field sits quiet until a spark arrives. Then one match can sweep fire across the whole field, because the conditions were already primed.

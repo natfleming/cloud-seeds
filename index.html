@@ -201,6 +201,7 @@ input[type=range]:focus-visible{outline:2px solid var(--wet);outline-offset:4px;
 .mxfig figcaption{font-size:13px;color:var(--mute);text-align:left;margin-top:6px}
 @keyframes mxfall{from{transform:translateY(0);opacity:1}to{transform:translateY(26px);opacity:0}}
 .mxdrop{animation:mxfall 1.1s linear infinite}
+.jfig{overflow-x:auto;-webkit-overflow-scrolling:touch}.jfig svg{display:block;width:100%;min-width:760px;height:auto;border-radius:14px}
 </style>
 </head>
 <body>
@@ -209,7 +210,7 @@ input[type=range]:focus-visible{outline:2px solid var(--wet);outline-offset:4px;
     <div>
       <h1>Periodic Table of Cloud Seeds</h1>
       <div class="by">Created by <b>Natalie M. Fleming</b></div>
-      <div class="toplinks"><a href="https://natfleming.github.io/cloud-seeds/beginners-guide.html" target="_blank" rel="noopener">🌱 Start here: beginner's guide</a><a href="https://natfleming.github.io/cloud-seeds/field-guide.html" target="_blank" rel="noopener">📖 Full field guide</a><a href="https://github.com/natfleming/cloud-seeds/blob/main/data/particles.csv" target="_blank" rel="noopener">Download the data</a><a href="#mixer">Cloud mixer</a><a href="#reference">Particle reference</a></div>
+      <div class="toplinks"><a href="https://natfleming.github.io/cloud-seeds/beginners-guide.html" target="_blank" rel="noopener">🌱 Start here: beginner's guide</a><a href="https://natfleming.github.io/cloud-seeds/field-guide.html" target="_blank" rel="noopener">📖 Full field guide</a><a href="https://github.com/natfleming/cloud-seeds/blob/main/data/particles.csv" target="_blank" rel="noopener">Download the data</a><a href="#journey">How rain forms</a><a href="#mixer">Cloud mixer</a><a href="#reference">Particle reference</a></div>
       <p class="find">In lab tests, some bacteria start ice at −2 °C, the first step toward snow and rain. Sea salt waits for cirrus cold.</p>
       <p class="lede">The Periodic Table of Cloud Seeds arranges 88 kinds of airborne particle the way the chemistry periodic table arranges elements; it lists cloud-seeding particles, not chemical elements. <b>Rows</b> group each particle by the warmest temperature where it starts freezing supercooled cloud droplets (immersion freezing). <b>Columns</b> are particle families. The <b>blue bar</b> on each tile is κ, its hygroscopicity: how hard it pulls in water to become a cloud droplet (CCN).</p>
       <p class="lede"><b>Clouds are built on scaffolding.</b> Even a clear blue sky is full of water: invisible water vapor that has yet to condense into a cloud. Every cloud droplet forms around a tiny airborne particle: dust, sea salt, smoke, a bacterium, a scrap of pollen. That scaffolding decides whether a cloud rains or snows, or simply drifts and evaporates. Rain can form two ways. In warm clouds, droplets bump together and merge until they fall. Outside the tropics, most rain and snow takes the ice route, in two steps. <b>Step one, condense:</b> like a cold soda can beading with water on a humid day, vapor collects on particles and forms droplets; water-loving salts do this best. <b>Step two, freeze and fall:</b> a rare few particles freeze those droplets, and the ice grows heavy and falls as snow or melts into rain. This table is about step two.</p>
@@ -298,6 +299,306 @@ input[type=range]:focus-visible{outline:2px solid var(--wet);outline-offset:4px;
   </ul>
 </div>
   <div class="ask"><p><b>Help fill the grey row.</b> 8 particle types still need a measured ice-onset temperature and 26 need a measured κ. We searched the published literature (to November 2026) and found no value comparable to the rest of this table; a few have been tested under other conditions, and the rest need new laboratory measurements. If you know of a study we missed, or have data, send it in with the paper and figure number; reviewed values move onto the Periodic Table of Cloud Seeds, with credit to the contributor.</p><span style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="https://natfleming.github.io/cloud-seeds/field-guide.html" target="_blank" rel="noopener">Read the field guide</a><a class="btn" href="https://github.com/natfleming/cloud-seeds/issues/new" target="_blank" rel="noopener">Suggest a value</a><a class="btn" href="https://github.com/natfleming/cloud-seeds/blob/main/data/particles.csv" target="_blank" rel="noopener">Download the data</a></span></div>
+</div></section>
+
+<section class="band" id="journey"><div class="wrap">
+  <h2>How a cloud makes rain and snow</h2>
+  <p class="lede" style="margin-top:0">The whole journey in one picture, from invisible vapor in a clear sky to rain on the ground, with what the gauges would read along the way.</p>
+  <div class="jfig"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="How a cloud makes rain and snow: clear sky, air rises and cools, step 1 a cloud forms, step 2 ice seeds freeze droplets, snow falls and melts into rain, with gauges and side paths for warm rain and haze" viewBox="0 0 1600 1220" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9cc3e6"/><stop offset=".6" stop-color="#cfe3f5"/><stop offset="1" stop-color="#eef6fd"/></linearGradient><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10z" fill="#1864ab"/></marker></defs>
+<rect width="1600" height="1220" fill="#f8fafc"/><rect width="1600" height="820" fill="url(#sky)"/>
+<text x="40" y="52" font-size="38" font-weight="800" fill="#1b2733" text-anchor="start" >How a cloud makes rain and snow</text>
+<text x="40" y="84" font-size="21" font-weight="400" fill="#334155" text-anchor="start" >Water needs a seed twice: once to become a cloud, once to become rain or snow.</text>
+<text x="1560" y="52" font-size="18" font-weight="700" fill="#1864ab" text-anchor="end" >Periodic Table of Cloud Seeds</text>
+<text x="1560" y="76" font-size="15" font-weight="400" fill="#4a5563" text-anchor="end" >© 2026 Natalie M. Fleming</text>
+<text x="64" y="818" font-size="15" font-weight="600" fill="#475569" text-anchor="end" >0 km</text>
+<text x="64" y="836" font-size="14" font-weight="400" fill="#64748b" text-anchor="end" >25 °C</text>
+<line x1="72" x2="1580" y1="680" y2="680" stroke="#7b93ad" stroke-width="1" stroke-dasharray="3 7" opacity=".5"/>
+<text x="64" y="678" font-size="15" font-weight="600" fill="#475569" text-anchor="end" >2 km</text>
+<text x="64" y="696" font-size="14" font-weight="400" fill="#64748b" text-anchor="end" >12 °C</text>
+<line x1="72" x2="1580" y1="540" y2="540" stroke="#7b93ad" stroke-width="1" stroke-dasharray="3 7" opacity=".5"/>
+<text x="64" y="538" font-size="15" font-weight="600" fill="#475569" text-anchor="end" >4 km</text>
+<text x="64" y="556" font-size="14" font-weight="400" fill="#64748b" text-anchor="end" >0 °C</text>
+<line x1="72" x2="1580" y1="400" y2="400" stroke="#7b93ad" stroke-width="1" stroke-dasharray="3 7" opacity=".5"/>
+<text x="64" y="398" font-size="15" font-weight="600" fill="#475569" text-anchor="end" >6 km</text>
+<text x="64" y="416" font-size="14" font-weight="400" fill="#64748b" text-anchor="end" >−14 °C</text>
+<line x1="72" x2="1580" y1="260" y2="260" stroke="#7b93ad" stroke-width="1" stroke-dasharray="3 7" opacity=".5"/>
+<text x="64" y="258" font-size="15" font-weight="600" fill="#475569" text-anchor="end" >8 km</text>
+<text x="64" y="276" font-size="14" font-weight="400" fill="#64748b" text-anchor="end" >−27 °C</text>
+<line x1="72" x2="1580" y1="540" y2="540" stroke="#1971c2" stroke-width="3" stroke-dasharray="12 8"/>
+<text x="80" y="530" font-size="16" font-weight="700" fill="#1971c2" text-anchor="start" >0 °C freezing level</text>
+<rect x="0" y="820" width="1600" height="20" fill="#a9c98a"/><rect x="0" y="820" width="250" height="20" fill="#7fb3d5"/>
+<text x="120" y="812" font-size="15" font-weight="700" fill="#1b2733" text-anchor="middle" >ocean spray</text>
+<circle cx="88" cy="779" r="4" fill="#1c7ed6"/>
+<circle cx="101" cy="763" r="4" fill="#1c7ed6"/>
+<circle cx="111" cy="745" r="4" fill="#1c7ed6"/>
+<circle cx="129" cy="726" r="4" fill="#1c7ed6"/>
+<circle cx="140" cy="714" r="4" fill="#1c7ed6"/>
+<circle cx="150" cy="698" r="4" fill="#1c7ed6"/>
+<text x="330" y="812" font-size="15" font-weight="700" fill="#1b2733" text-anchor="middle" >forest &amp; farms</text>
+<circle cx="297" cy="779" r="4" fill="#2f9e44"/>
+<circle cx="310" cy="757" r="4" fill="#2f9e44"/>
+<circle cx="327" cy="742" r="4" fill="#2f9e44"/>
+<circle cx="338" cy="730" r="4" fill="#2f9e44"/>
+<circle cx="346" cy="711" r="4" fill="#2f9e44"/>
+<circle cx="362" cy="693" r="4" fill="#2f9e44"/>
+<text x="520" y="812" font-size="15" font-weight="700" fill="#1b2733" text-anchor="middle" >dusty soil</text>
+<circle cx="493" cy="779" r="4" fill="#d9480f"/>
+<circle cx="503" cy="759" r="4" fill="#d9480f"/>
+<circle cx="514" cy="747" r="4" fill="#d9480f"/>
+<circle cx="526" cy="731" r="4" fill="#d9480f"/>
+<circle cx="541" cy="709" r="4" fill="#d9480f"/>
+<circle cx="550" cy="698" r="4" fill="#d9480f"/>
+<text x="700" y="812" font-size="15" font-weight="700" fill="#1b2733" text-anchor="middle" >smoke &amp; cities</text>
+<circle cx="673" cy="775" r="4" fill="#495057"/>
+<circle cx="685" cy="757" r="4" fill="#495057"/>
+<circle cx="694" cy="745" r="4" fill="#495057"/>
+<circle cx="707" cy="729" r="4" fill="#495057"/>
+<circle cx="715" cy="714" r="4" fill="#495057"/>
+<circle cx="733" cy="700" r="4" fill="#495057"/>
+<circle cx="120" cy="150" r="19" fill="#1864ab"/>
+<text x="120" y="157" font-size="21" font-weight="700" fill="#fff" text-anchor="middle" >1</text>
+<text x="150" y="157" font-size="24" font-weight="800" fill="#1b2733" text-anchor="start" >Clear sky</text>
+<text x="150" y="185" font-size="17" font-weight="400" fill="#334155" text-anchor="start" >holds invisible water vapor</text>
+<text x="150" y="208" font-size="17" font-weight="400" fill="#334155" text-anchor="start" >and tiny particles: salt, dust,</text>
+<text x="150" y="231" font-size="17" font-weight="400" fill="#334155" text-anchor="start" >pollen, bacteria, smoke</text>
+<text x="110.6540597708079" y="672.3046491568072" font-size="13" font-weight="600" fill="#5c7cfa" text-anchor="start" opacity=".6">H₂O</text>
+<text x="164.49963867173028" y="660.1046987189632" font-size="13" font-weight="600" fill="#5c7cfa" text-anchor="start" opacity=".6">H₂O</text>
+<text x="208.3852198064484" y="634.5981543011468" font-size="13" font-weight="600" fill="#5c7cfa" text-anchor="start" opacity=".6">H₂O</text>
+<text x="329.37414105958584" y="615.011274746331" font-size="13" font-weight="600" fill="#5c7cfa" text-anchor="start" opacity=".6">H₂O</text>
+<text x="194.94277097368476" y="615.9551919509287" font-size="13" font-weight="600" fill="#5c7cfa" text-anchor="start" opacity=".6">H₂O</text>
+<text x="245.51294581193437" y="625.7485430496379" font-size="13" font-weight="600" fill="#5c7cfa" text-anchor="start" opacity=".6">H₂O</text>
+<text x="181.84107355969098" y="688.3433765717315" font-size="13" font-weight="600" fill="#5c7cfa" text-anchor="start" opacity=".6">H₂O</text>
+<text x="173.75384774744066" y="663.2843548165912" font-size="13" font-weight="600" fill="#5c7cfa" text-anchor="start" opacity=".6">H₂O</text>
+<text x="307.9924733520513" y="602.4302653494753" font-size="13" font-weight="600" fill="#5c7cfa" text-anchor="start" opacity=".6">H₂O</text>
+<circle cx="470" cy="150" r="19" fill="#1864ab"/>
+<text x="470" y="157" font-size="21" font-weight="700" fill="#fff" text-anchor="middle" >2</text>
+<text x="500" y="157" font-size="24" font-weight="800" fill="#1b2733" text-anchor="start" >Air rises and cools</text>
+<text x="500" y="185" font-size="17" font-weight="400" fill="#334155" text-anchor="start" >about 6.5 °C colder for every km up,</text>
+<text x="500" y="208" font-size="17" font-weight="400" fill="#334155" text-anchor="start" >so clouds are cold even on hot days</text>
+<path d="M330,700 C380,708.0 470,708.0 600,732.5" stroke="#1864ab" stroke-width="6" fill="none" marker-end="url(#ar)"/>
+<ellipse cx="717" cy="708" rx="103" ry="44" fill="#ffffff" opacity="1"/>
+<ellipse cx="795" cy="676" rx="116" ry="50" fill="#ffffff" opacity="1"/>
+<ellipse cx="886" cy="664" rx="129" ry="55" fill="#ffffff" opacity="1"/>
+<ellipse cx="969" cy="686" rx="106" ry="45" fill="#ffffff" opacity="1"/>
+<ellipse cx="1021" cy="712" rx="84" ry="36" fill="#ffffff" opacity="1"/>
+<ellipse cx="860" cy="714" rx="161" ry="69" fill="#ffffff" opacity="1"/>
+<ellipse cx="1000" cy="673.0" rx="119" ry="66" fill="#ffffff"/>
+<ellipse cx="1030" cy="617.0" rx="125" ry="70" fill="#ffffff"/>
+<ellipse cx="990" cy="561.0" rx="131" ry="74" fill="#ffffff"/>
+<ellipse cx="1040" cy="505.0" rx="125" ry="70" fill="#ffffff"/>
+<ellipse cx="1005" cy="449.0" rx="115" ry="64" fill="#ffffff"/>
+<ellipse cx="1035" cy="393.0" rx="106" ry="59" fill="#ffffff"/>
+<ellipse cx="1015" cy="344.0" rx="88" ry="49" fill="#ffffff"/>
+<circle cx="667" cy="666" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="977" cy="699" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="744" cy="675" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="718" cy="686" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="659" cy="706" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="1034" cy="728" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="963" cy="729" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="648" cy="672" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="1065" cy="713" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="821" cy="727" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="913" cy="717" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="769" cy="663" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="835" cy="659" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="808" cy="729" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="786" cy="648" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="660" cy="661" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="985" cy="678" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="768" cy="655" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="1072" cy="683" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="731" cy="652" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="664" cy="661" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="938" cy="660" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="658" cy="689" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="750" cy="732" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="694" cy="692" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="980" cy="682" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="1075" cy="688" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="746" cy="682" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="656" cy="683" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="749" cy="723" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="1006" cy="689" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="654" cy="669" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="747" cy="665" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="742" cy="721" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="702" cy="651" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="1048" cy="695" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="1076" cy="681" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="1036" cy="703" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="988" cy="710" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="857" cy="655" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="733" cy="721" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="1036" cy="726" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="788" cy="703" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="992" cy="702" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="999" cy="692" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="928" cy="705" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="758" cy="725" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="1061" cy="653" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="1067" cy="729" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="934" cy="651" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="1036" cy="658" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="1066" cy="704" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="667" cy="661" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="919" cy="695" r="3" fill="#4dabf7" opacity=".8"/>
+<circle cx="968" cy="726" r="3" fill="#4dabf7" opacity=".8"/>
+<line x1="955.0" y1="358.5" x2="975.0" y2="358.5" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="960.0" y1="349.9" x2="970.0" y2="367.2" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="970.0" y1="349.9" x2="960.0" y2="367.2" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1067.6" y1="360.1" x2="1087.6" y2="360.1" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1072.6" y1="351.5" x2="1082.6" y2="368.8" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1082.6" y1="351.5" x2="1072.6" y2="368.8" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1060.2" y1="376.7" x2="1080.2" y2="376.7" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1065.2" y1="368.0" x2="1075.2" y2="385.3" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1075.2" y1="368.0" x2="1065.2" y2="385.3" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1049.6" y1="484.1" x2="1069.6" y2="484.1" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1054.6" y1="475.4" x2="1064.6" y2="492.7" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1064.6" y1="475.4" x2="1054.6" y2="492.7" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1060.5" y1="446.6" x2="1080.5" y2="446.6" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1065.5" y1="438.0" x2="1075.5" y2="455.3" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1075.5" y1="438.0" x2="1065.5" y2="455.3" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1060.6" y1="390.5" x2="1080.6" y2="390.5" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1065.6" y1="381.8" x2="1075.6" y2="399.1" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1075.6" y1="381.8" x2="1065.6" y2="399.1" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1027.4" y1="411.2" x2="1047.4" y2="411.2" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1032.4" y1="402.6" x2="1042.4" y2="419.9" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1042.4" y1="402.6" x2="1032.4" y2="419.9" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1062.7" y1="482.5" x2="1082.7" y2="482.5" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1067.7" y1="473.9" x2="1077.7" y2="491.2" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1077.7" y1="473.9" x2="1067.7" y2="491.2" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="995.4" y1="442.8" x2="1015.4" y2="442.8" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1000.4" y1="434.1" x2="1010.4" y2="451.4" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1010.4" y1="434.1" x2="1000.4" y2="451.4" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="924.2" y1="363.5" x2="944.2" y2="363.5" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="929.2" y1="354.8" x2="939.2" y2="372.2" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="939.2" y1="354.8" x2="929.2" y2="372.2" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1015.1" y1="436.7" x2="1035.1" y2="436.7" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1020.1" y1="428.0" x2="1030.1" y2="445.4" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1030.1" y1="428.0" x2="1020.1" y2="445.4" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1058.4" y1="455.9" x2="1078.4" y2="455.9" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1063.4" y1="447.2" x2="1073.4" y2="464.6" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1073.4" y1="447.2" x2="1063.4" y2="464.6" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M944.9771085936407,765.339102706558 C952.9771085936407,775.339102706558 951.9771085936407,784.339102706558 944.9771085936407,784.339102706558 C937.9771085936407,784.339102706558 936.9771085936407,775.339102706558 944.9771085936407,765.339102706558Z" fill="#1c7ed6"/>
+<path d="M1058.1643077599474,769.0286847190248 C1066.1643077599474,779.0286847190248 1065.1643077599474,788.0286847190248 1058.1643077599474,788.0286847190248 C1051.1643077599474,788.0286847190248 1050.1643077599474,779.0286847190248 1058.1643077599474,769.0286847190248Z" fill="#1c7ed6"/>
+<path d="M921.8992283452221,776.2668461425527 C929.8992283452221,786.2668461425527 928.8992283452221,795.2668461425527 921.8992283452221,795.2668461425527 C914.8992283452221,795.2668461425527 913.8992283452221,786.2668461425527 921.8992283452221,776.2668461425527Z" fill="#1c7ed6"/>
+<path d="M1068.9610656608063,758.9582432365191 C1076.9610656608063,768.9582432365191 1075.9610656608063,777.9582432365191 1068.9610656608063,777.9582432365191 C1061.9610656608063,777.9582432365191 1060.9610656608063,768.9582432365191 1068.9610656608063,758.9582432365191Z" fill="#1c7ed6"/>
+<path d="M1017.8081618374479,765.7666345888608 C1025.8081618374479,775.7666345888608 1024.8081618374479,784.7666345888608 1017.8081618374479,784.7666345888608 C1010.8081618374479,784.7666345888608 1009.8081618374479,775.7666345888608 1017.8081618374479,765.7666345888608Z" fill="#1c7ed6"/>
+<path d="M1061.729746876524,764.1568955998011 C1069.729746876524,774.1568955998011 1068.729746876524,783.1568955998011 1061.729746876524,783.1568955998011 C1054.729746876524,783.1568955998011 1053.729746876524,774.1568955998011 1061.729746876524,764.1568955998011Z" fill="#1c7ed6"/>
+<path d="M962.0661069197066,768.1929960152203 C970.0661069197066,778.1929960152203 969.0661069197066,787.1929960152203 962.0661069197066,787.1929960152203 C955.0661069197066,787.1929960152203 954.0661069197066,778.1929960152203 962.0661069197066,768.1929960152203Z" fill="#1c7ed6"/>
+<path d="M1093.930149465877,759.1877524239977 C1101.930149465877,769.1877524239977 1100.930149465877,778.1877524239977 1093.930149465877,778.1877524239977 C1086.930149465877,778.1877524239977 1085.930149465877,769.1877524239977 1093.930149465877,759.1877524239977Z" fill="#1c7ed6"/>
+<path d="M940.6012024345694,771.2821198281805 C948.6012024345694,781.2821198281805 947.6012024345694,790.2821198281805 940.6012024345694,790.2821198281805 C933.6012024345694,790.2821198281805 932.6012024345694,781.2821198281805 940.6012024345694,771.2821198281805Z" fill="#1c7ed6"/>
+<path d="M1079.361720426819,768.7869169189815 C1087.361720426819,778.7869169189815 1086.361720426819,787.7869169189815 1079.361720426819,787.7869169189815 C1072.361720426819,787.7869169189815 1071.361720426819,778.7869169189815 1079.361720426819,768.7869169189815Z" fill="#1c7ed6"/>
+<path d="M998.1115851913445,776.7304109808683 C1006.1115851913445,786.7304109808683 1005.1115851913445,795.7304109808683 998.1115851913445,795.7304109808683 C991.1115851913445,795.7304109808683 990.1115851913445,786.7304109808683 998.1115851913445,776.7304109808683Z" fill="#1c7ed6"/>
+<path d="M1059.7855228182902,758.5391110364916 C1067.7855228182902,768.5391110364916 1066.7855228182902,777.5391110364916 1059.7855228182902,777.5391110364916 C1052.7855228182902,777.5391110364916 1051.7855228182902,768.5391110364916 1059.7855228182902,758.5391110364916Z" fill="#1c7ed6"/>
+<path d="M1078.6384890178506,761.504611452293 C1086.6384890178506,771.504611452293 1085.6384890178506,780.504611452293 1078.6384890178506,780.504611452293 C1071.6384890178506,780.504611452293 1070.6384890178506,771.504611452293 1078.6384890178506,761.504611452293Z" fill="#1c7ed6"/>
+<path d="M974.4149840426069,776.2381654233454 C982.4149840426069,786.2381654233454 981.4149840426069,795.2381654233454 974.4149840426069,795.2381654233454 C967.4149840426069,795.2381654233454 966.4149840426069,786.2381654233454 974.4149840426069,776.2381654233454Z" fill="#1c7ed6"/>
+<rect x="470" y="320" width="380" height="130" rx="14" fill="#ffffff" stroke="#1864ab" stroke-width="2" opacity=".96"/>
+<circle cx="470" cy="320" r="19" fill="#1864ab"/>
+<text x="470" y="327" font-size="21" font-weight="700" fill="#fff" text-anchor="middle" >3</text>
+<text x="500" y="354" font-size="22" font-weight="800" fill="#1b2733" text-anchor="start" >Step 1: a cloud forms</text>
+<text x="490" y="382" font-size="16" font-weight="400" fill="#334155" text-anchor="start" >Like a cold soda can on a humid day,</text>
+<text x="490" y="404" font-size="16" font-weight="400" fill="#334155" text-anchor="start" >vapor clings to particles and becomes</text>
+<text x="490" y="426" font-size="16" font-weight="400" fill="#334155" text-anchor="start" >droplets. Billions of droplets make a cloud.</text>
+<line x1="700" y1="450" x2="760" y2="652.0" stroke="#1864ab" stroke-width="2" stroke-dasharray="4 4"/>
+<rect x="1170" y="150" width="400" height="180" rx="14" fill="#ffffff" stroke="#1864ab" stroke-width="2" opacity=".96"/>
+<circle cx="1170" cy="150" r="19" fill="#1864ab"/>
+<text x="1170" y="157" font-size="21" font-weight="700" fill="#fff" text-anchor="middle" >4</text>
+<text x="1200" y="184" font-size="22" font-weight="800" fill="#1b2733" text-anchor="start" >Step 2: the match</text>
+<text x="1190" y="212" font-size="16" font-weight="400" fill="#334155" text-anchor="start" >Droplets stay liquid below 0 °C until a rare</text>
+<text x="1190" y="234" font-size="16" font-weight="400" fill="#334155" text-anchor="start" >ice seed freezes one. The ice steals water</text>
+<text x="1190" y="256" font-size="16" font-weight="400" fill="#334155" text-anchor="start" >from droplets around it, grows heavy and</text>
+<text x="1190" y="278" font-size="16" font-weight="400" fill="#334155" text-anchor="start" >falls. Near −3 to −8 °C, ice splinters</text>
+<text x="1190" y="300" font-size="16" font-weight="400" fill="#334155" text-anchor="start" >start even more ice.</text>
+<line x1="1170" y1="260" x2="1110" y2="442.0" stroke="#1864ab" stroke-width="2" stroke-dasharray="4 4"/>
+<rect x="1170" y="580" width="400" height="110" rx="14" fill="#ffffff" stroke="#1864ab" stroke-width="2" opacity=".96"/>
+<circle cx="1170" cy="580" r="19" fill="#1864ab"/>
+<text x="1170" y="587" font-size="21" font-weight="700" fill="#fff" text-anchor="middle" >5</text>
+<text x="1200" y="614" font-size="22" font-weight="800" fill="#1b2733" text-anchor="start" >Snow falls, melts into rain</text>
+<text x="1190" y="642" font-size="16" font-weight="400" fill="#334155" text-anchor="start" >Ice falls as snow, and melts into rain</text>
+<text x="1190" y="664" font-size="16" font-weight="400" fill="#334155" text-anchor="start" >where the air below is above 0 °C.</text>
+<line x1="1170" y1="635" x2="1105" y2="792.0" stroke="#1864ab" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="40" y="870" font-size="22" font-weight="800" fill="#1b2733" text-anchor="start" >Zoom in and measure</text>
+<text x="300" y="870" font-size="17" font-weight="400" fill="#4a5563" text-anchor="start" >what the gauges would read along the way</text>
+<rect x="40" y="890" width="214" height="300" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" opacity=".96"/>
+<text x="147.0" y="920" font-size="16" font-weight="800" fill="#1b2733" text-anchor="middle" >Droplet seed</text>
+<circle cx="147.0" cy="1025" r="60" fill="#a5d8ff"/><circle cx="147.0" cy="1025" r="14" fill="#495057"/>
+<text x="57.0" y="1120" font-size="14" font-weight="400" fill="#334155" text-anchor="start" >A particle wrapped in</text>
+<text x="57.0" y="1139" font-size="14" font-weight="400" fill="#334155" text-anchor="start" >condensed water: one</text>
+<text x="57.0" y="1158" font-size="14" font-weight="400" fill="#334155" text-anchor="start" >cloud droplet.</text>
+<rect x="262" y="890" width="214" height="300" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" opacity=".96"/>
+<text x="369.0" y="920" font-size="16" font-weight="800" fill="#1b2733" text-anchor="middle" >Humidity</text>
+<path d="M307.0,1030.0 A62,62 0 0 1 359.3,968.8" stroke="#ffd43b" stroke-width="12" fill="none"/>
+<path d="M359.3,968.8 A62,62 0 0 1 431.0,1030.0" stroke="#74c0fc" stroke-width="12" fill="none"/>
+<line x1="369.0" y1="1030" x2="377.4" y2="976.7" stroke="#1b2733" stroke-width="4" stroke-linecap="round"/>
+<circle cx="369.0" cy="1030" r="6" fill="#1b2733"/>
+<text x="369.0" y="1056" font-size="18" font-weight="700" fill="#1864ab" text-anchor="middle" >100.3 %</text>
+<text x="369.0" y="1078" font-size="15" font-weight="400" fill="#4a5563" text-anchor="middle" >just past 100%</text>
+<text x="279.0" y="1120" font-size="14" font-weight="400" fill="#334155" text-anchor="start" >Clouds form when air</text>
+<text x="279.0" y="1139" font-size="14" font-weight="400" fill="#334155" text-anchor="start" >reaches a hair over 100%</text>
+<text x="279.0" y="1158" font-size="14" font-weight="400" fill="#334155" text-anchor="start" >humidity.</text>
+<rect x="484" y="890" width="214" height="300" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" opacity=".96"/>
+<text x="591.0" y="920" font-size="16" font-weight="800" fill="#1b2733" text-anchor="middle" >Temperature</text>
+<path d="M529.0,1030.0 A62,62 0 0 1 571.8,971.0" stroke="#74c0fc" stroke-width="12" fill="none"/>
+<path d="M571.8,971.0 A62,62 0 0 1 627.4,979.8" stroke="#ffd43b" stroke-width="12" fill="none"/>
+<path d="M627.4,979.8 A62,62 0 0 1 653.0,1030.0" stroke="#ff8787" stroke-width="12" fill="none"/>
+<line x1="591.0" y1="1030" x2="559.3" y2="986.3" stroke="#1b2733" stroke-width="4" stroke-linecap="round"/>
+<circle cx="591.0" cy="1030" r="6" fill="#1b2733"/>
+<text x="591.0" y="1056" font-size="18" font-weight="700" fill="#1864ab" text-anchor="middle" >25 → −20 °C</text>
+<text x="591.0" y="1078" font-size="15" font-weight="400" fill="#4a5563" text-anchor="middle" >cloud top cools</text>
+<text x="501.0" y="1120" font-size="14" font-weight="400" fill="#334155" text-anchor="start" >Rising air cools; the</text>
+<text x="501.0" y="1139" font-size="14" font-weight="400" fill="#334155" text-anchor="start" >cloud top is far colder</text>
+<text x="501.0" y="1158" font-size="14" font-weight="400" fill="#334155" text-anchor="start" >than the ground.</text>
+<rect x="706" y="890" width="214" height="300" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" opacity=".96"/>
+<text x="813.0" y="920" font-size="16" font-weight="800" fill="#1b2733" text-anchor="middle" >Ice seed at work</text>
+<circle cx="813.0" cy="1025" r="60" fill="#e7f5ff"/>
+<line x1="781.0" y1="1025.0" x2="845.0" y2="1025.0" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="797.0" y1="997.3" x2="829.0" y2="1052.7" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="829.0" y1="997.3" x2="797.0" y2="1052.7" stroke="#1864ab" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="813.0" cy="1025" r="8" fill="#2f9e44"/>
+<circle cx="859" cy="1039" r="7" fill="#a5d8ff"/>
+<circle cx="814" cy="1073" r="7" fill="#a5d8ff"/>
+<circle cx="768" cy="1041" r="7" fill="#a5d8ff"/>
+<circle cx="783" cy="987" r="7" fill="#a5d8ff"/>
+<circle cx="840" cy="985" r="7" fill="#a5d8ff"/>
+<text x="723.0" y="1120" font-size="14" font-weight="400" fill="#334155" text-anchor="start" >An ice seed freezes a</text>
+<text x="723.0" y="1139" font-size="14" font-weight="400" fill="#334155" text-anchor="start" >droplet; the crystal</text>
+<text x="723.0" y="1158" font-size="14" font-weight="400" fill="#334155" text-anchor="start" >grows from its neighbours.</text>
+<rect x="928" y="890" width="214" height="300" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" opacity=".96"/>
+<text x="1035.0" y="920" font-size="16" font-weight="800" fill="#1b2733" text-anchor="middle" >Ice seeds</text>
+<path d="M973.0,1030.0 A62,62 0 0 1 998.6,979.8" stroke="#ffe3e3" stroke-width="12" fill="none"/>
+<path d="M998.6,979.8 A62,62 0 0 1 1097.0,1030.0" stroke="#74c0fc" stroke-width="12" fill="none"/>
+<line x1="1035.0" y1="1030" x2="1054.9" y2="979.8" stroke="#1b2733" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1035.0" cy="1030" r="6" fill="#1b2733"/>
+<text x="1035.0" y="1056" font-size="18" font-weight="700" fill="#1864ab" text-anchor="middle" >a few at −20 °C</text>
+<text x="1035.0" y="1078" font-size="15" font-weight="400" fill="#4a5563" text-anchor="middle" >per litre of air</text>
+<text x="945.0" y="1120" font-size="14" font-weight="400" fill="#334155" text-anchor="start" >A few per litre can</text>
+<text x="945.0" y="1139" font-size="14" font-weight="400" fill="#334155" text-anchor="start" >be enough to start</text>
+<text x="945.0" y="1158" font-size="14" font-weight="400" fill="#334155" text-anchor="start" >rain and snow.</text>
+<rect x="1150" y="890" width="214" height="300" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" opacity=".96"/>
+<text x="1257.0" y="920" font-size="16" font-weight="800" fill="#1b2733" text-anchor="middle" >Side path: warm rain</text>
+<path d="M1217.0,1028 C1222.6,1035 1221.9,1041.3 1217.0,1041.3 C1212.1,1041.3 1211.4,1035 1217.0,1028Z" fill="#1c7ed6"/>
+<path d="M1247.0,1025 C1255.0,1035 1254.0,1044.0 1247.0,1044.0 C1240.0,1044.0 1239.0,1035 1247.0,1025Z" fill="#1c7ed6"/>
+<path d="M1285.0,1020 C1297.0,1035 1295.5,1048.5 1285.0,1048.5 C1274.5,1048.5 1273.0,1035 1285.0,1020Z" fill="#1c7ed6"/>
+<text x="1167.0" y="1120" font-size="14" font-weight="400" fill="#334155" text-anchor="start" >In warm clouds, common in</text>
+<text x="1167.0" y="1139" font-size="14" font-weight="400" fill="#334155" text-anchor="start" >the tropics, droplets bump</text>
+<text x="1167.0" y="1158" font-size="14" font-weight="400" fill="#334155" text-anchor="start" >and merge until they fall.</text>
+<rect x="1372" y="890" width="214" height="300" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" opacity=".96"/>
+<text x="1479.0" y="920" font-size="16" font-weight="800" fill="#1b2733" text-anchor="middle" >Side path: haze</text>
+<path d="M1417.0,1030.0 A62,62 0 0 1 1427.7,995.2" stroke="#2f9e44" stroke-width="12" fill="none"/>
+<path d="M1427.7,995.2 A62,62 0 0 1 1501.8,972.4" stroke="#f59f00" stroke-width="12" fill="none"/>
+<path d="M1501.8,972.4 A62,62 0 0 1 1541.0,1030.0" stroke="#e03131" stroke-width="12" fill="none"/>
+<line x1="1479.0" y1="1030" x2="1527.9" y2="1007.0" stroke="#1b2733" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1479.0" cy="1030" r="6" fill="#1b2733"/>
+<text x="1479.0" y="1056" font-size="18" font-weight="700" fill="#1864ab" text-anchor="middle" >haze</text>
+<text x="1479.0" y="1078" font-size="15" font-weight="400" fill="#4a5563" text-anchor="middle" >too many seeds</text>
+<text x="1389.0" y="1120" font-size="14" font-weight="400" fill="#334155" text-anchor="start" >Too many seeds: tiny</text>
+<text x="1389.0" y="1139" font-size="14" font-weight="400" fill="#334155" text-anchor="start" >droplets that never grow</text>
+<text x="1389.0" y="1158" font-size="14" font-weight="400" fill="#334155" text-anchor="start" >big enough to fall.</text>
+</svg></div>
+  <p style="font-size:13px;color:var(--mute);margin:6px 0 0">Heights and temperatures are for a typical 25 °C day; gauge readings are illustrative. <a href="https://natfleming.github.io/cloud-seeds/media/rainmaking-journey.png" style="color:var(--wet)">Download the full-size image</a>.</p>
 </div></section>
 <section class="band" id="mixer"><div class="wrap">
   <h2>Cloud mixer: seed strength × seed numbers</h2>

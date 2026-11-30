@@ -20,6 +20,10 @@ The **Periodic Table of Cloud Seeds** arranges 88 kinds of airborne particle by 
 - **The blue bar** on each tile is κ (kappa), how strongly the particle pulls in water to become a cloud droplet.
 - **Grey "?" tiles** need laboratory measurement.
 
+## How a cloud makes rain and snow
+
+![How a cloud makes rain and snow: the whole journey from invisible vapor to rain, with gauges along the way](media/rainmaking-journey.png)
+
 ## Why this matters
 
 **Carbon dioxide moves the global thermostat slowly.** Human-caused warming climbed about 0.27 °C per decade over 2016 to 2025 ([Forster et al. 2026](https://doi.org/10.5194/essd-18-3889-2026)).
