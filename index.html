@@ -1033,8 +1033,8 @@ const paint=()=>{
 
 // Biological rainmaker calendar (weeks 1–52, Northern Hemisphere mid-latitudes); seg = airborne window(s), pk = peak
 const CAL=[
- {s:'Ju',seg:[[6,16]],pk:[[9,13]]},
- {s:'Al',seg:[[6,17]],pk:[[10,13]]},
+ {s:'Ju',name:'Juniper pollen (winter to spring)',seg:[[1,16],[50,52]],pk:[[2,4],[8,12]]},
+ {s:'Al',seg:[[4,15]],pk:[[7,11]]},
  {s:'Sm',name:'Sea-surface microlayer (blooms)',seg:[[10,22],[36,44]],pk:[[14,19]]},
  {s:'Dt',seg:[[10,22],[36,44]],pk:[[14,19]]},
  {s:'Sl',name:'Fertile soil dust (tillage, harvest)',seg:[[12,20],[33,44]],pk:[[15,18],[36,40]]},
@@ -1051,7 +1051,7 @@ const CAL=[
  {s:'Gr',seg:[[19,30]],pk:[[23,27]]},
  {s:'Fu',name:'Fusarium (crops, harvest)',seg:[[19,44]],pk:[[28,35]]},
  {s:'Pu',seg:[[19,35]],pk:[[23,30]]},
- {s:'Ug',seg:[[23,35]],pk:[[27,31]]},
+ {s:'Ug',seg:[[17,35]],pk:[[21,30]]},
  {s:'Ba',name:'Mushroom basidiospores',seg:[[14,48]],pk:[[20,25],[39,44]]},
  {s:'Rw',seg:[[32,41]],pk:[[34,37]]},
  {s:'Ll',seg:[[40,52]],pk:[[42,46]]},
@@ -1105,7 +1105,7 @@ paint();
 // Full particle reference below the Atmospheric Periodic Table of Cloud Seeds
 const MONTHS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const wkMon=w=>MONTHS[Math.min(11,Math.floor((w-1)/52*12))];
-const calText=sym=>{const c=CAL.find(x=>x.s===sym);if(!c)return '';const mr=([a,b])=>wkMon(a)===wkMon(b)?wkMon(a):`${wkMon(a)}–${wkMon(b)}`;const seg=c.seg.map(([a,b])=>a===1&&b===52?'year-round':mr([a,b])).join(' and ');const pk=c.pk.length?`, peak ${c.pk.map(mr).join(' and ')}`:'';return `Northern Hemisphere ${seg}${pk}; Southern Hemisphere about six months later`};
+const calText=sym=>{const c=CAL.find(x=>x.s===sym);if(!c)return '';const mr=([a,b])=>wkMon(a)===wkMon(b)?wkMon(a):`${wkMon(a)}–${wkMon(b)}`;let sg=c.seg.map(x=>x.slice());const w1=sg.find(x=>x[0]===1&&x[1]!==52),w2=sg.find(x=>x[1]===52&&x[0]!==1);if(w1&&w2){sg=sg.filter(x=>x!==w1&&x!==w2);sg.unshift([w2[0],w1[1]]);}const seg=sg.map(([a,b])=>a===1&&b===52?'year-round':mr([a,b])).join(' and ');const pk=c.pk.length?`, peak ${c.pk.map(mr).join(' and ')}`:'';return `Northern Hemisphere ${seg}${pk}; Southern Hemisphere about six months later`};
 const refEl=document.getElementById('reflist'),rq=document.getElementById('rq'),rcount=document.getElementById('rcount');
 const entHTML=d=>{const start=d.t==='?'?'<span class="need">needs measurement</span>':d.t===null?'only in cirrus cold, below −38 °C':`from ${deg(d.t)}C`+(d.m?` (${d.m})`:'');
   const end=d.c==='?'||d.c===undefined?'<span class="need">needs measurement</span>':d.c===null?'—':`${deg(d.c)}C`;

@@ -302,9 +302,9 @@ The [Atmospheric Periodic Table of Cloud Seeds](https://natfleming.github.io/clo
 
 ### The Northern Hemisphere year in four stages
 
-1. **Late winter to early spring (February to April).** Juniper and alder pollen, then the spring phytoplankton bloom feeding the sea-surface microlayer, and soil dust from spring tillage.
+1. **Winter to early spring (December to April).** Juniper pollen from December (Ashe juniper, the Texas "mountain cedar", peaks in mid-January; eastern red cedar follows from February to April), alder pollen from late January to March, then the spring phytoplankton bloom feeding the sea-surface microlayer, and soil dust from spring tillage.
 2. **Spring (April to June).** Birch, oak, pine and spruce pollen, with sub-pollen particles released when spring storms burst wet grains, and a first, smaller wave of mushroom spores in May and June ([Hernández Trejo et al. 2013](https://www.aaem.pl/Airborne-spores-of-Basidiomycetes-in-Merida-SW-Spain-,71993,0,2.html)). Norway spruce flowers from mid-April to mid-June; in Alaska spruce releases its pollen from June to mid-July.
-3. **Summer (June to September).** The warm-onset peak: ice-active bacteria on leaves, *Fusarium* on crops, rust and smut spores, grass pollen, and the heaviest load of common fungal spores. Year-long measurements in a boreal forest found INP (rain seed) concentrations lowest in winter, with maxima in early and late summer (Schneider et al. 2021).
+3. **Summer (June to September).** The warm-onset peak: ice-active bacteria on leaves, *Fusarium* on crops, rust and smut spores (smut can rise from late spring as cereal heads emerge and lawns are mown), grass pollen, and the heaviest load of common fungal spores. Year-long measurements in a boreal forest found INP (rain seed) concentrations lowest in winter, with maxima in early and late summer (Schneider et al. 2021).
 4. **Autumn (September to November).** The main peak of mushroom basidiospores, ragweed pollen until the first frost, harvest dust and *Mortierella*-bearing soil, then decaying leaf litter.
 
 Lichens and mosses supply ice nuclei year-round wherever they grow.
