@@ -61,7 +61,7 @@ There is also a second way to make rain that skips ice entirely. In warm clouds,
 The Atmospheric Periodic Table of Cloud Seeds sorts 88 kinds of particle into nine families. Here is each family in a sentence or two.
 
 - **Bacteria.** The warmest ice makers known. Some, like *Pseudomonas syringae*, which lives on leaves, carry special proteins that hold water in an ice-like pattern and can start ice near −2 °C. It turns up in rain, snow, streams and lakes all year.
-- **Fungi and lichens.** Some fungi and many lichens make ice almost as warmly as bacteria, often through tiny protein fragments that wash off them. Mushroom spores are excellent droplet seeds but weak ice seeds.
+- **Fungi and lichens.** Some fungi and many lichens make ice almost as warmly as bacteria, often through tiny protein fragments that wash off them. In 2023 researchers found that one crop fungus, *Fusarium acuminatum*, releases very small proteins that snap together by the hundred into a powerful ice starter ([Schwidetzky et al. 2023](https://doi.org/10.1073/pnas.2303243120)). Mushroom spores are excellent droplet seeds but weak ice seeds.
 - **Pollen and plants.** Pollen grains carry molecules that make ice, mostly somewhere between about −10 and −27 °C, and the temperature varies widely from one plant species to the next. Plant debris and leaf litter add more.
 - **Ocean.** Sea spray carries salt and sugary, slimy material from the sea surface. Over remote oceans, far from dust, these marine particles supply most of the ice seeds.
 - **Soil and desert dust.** Weaker ice makers than biology, but there is so much dust in the air that it dominates the colder end, below about −15 °C, around the world.

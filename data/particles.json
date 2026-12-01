@@ -596,10 +596,10 @@
   "colder_end_C_T50_or_study_endpoint": "?",
   "kappa": 0.05,
   "kappa_note": "≈0.02–0.1",
-  "description": "Cumulative spectra per unit mass similar to Ice+ bacteria (Pouleur et al., in Murray et al.).",
+  "description": "Cumulative spectra per unit mass similar to Ice+ bacteria (Pouleur et al., in Murray et al.). Its ice nucleators are cell-free proteins the fungus releases into its surroundings: tiny 5.3 kDa subunits that assemble into complexes of more than 100 subunits, and that can also bind and shape ice (Schwidetzky et al. 2023). Because they work apart from the fungus, they could travel on soil dust and plant debris.",
   "where_it_matters": "Grain crops and soils.",
-  "sources": "Murray et al. 2012, Ice nucleation by particles immersed in supercooled cloud droplets, Chem. Soc. Rev. | Kunert et al. 2019, Ice nucleation activity in the fungal genus Fusarium, Biogeosciences 16",
-  "source_links": "https://doi.org/10.1039/c2cs35200a | https://bg.copernicus.org/articles/16/4647/2019/"
+  "sources": "Murray et al. 2012, Ice nucleation by particles immersed in supercooled cloud droplets, Chem. Soc. Rev. | Kunert et al. 2019, Ice nucleation activity in the fungal genus Fusarium, Biogeosciences 16 | Schwidetzky et al. 2023, Functional aggregation of cell-free proteins enables fungal ice nucleation, PNAS 120",
+  "source_links": "https://doi.org/10.1039/c2cs35200a | https://bg.copernicus.org/articles/16/4647/2019/ | https://doi.org/10.1073/pnas.2303243120"
  },
  {
   "symbol": "Sc",
