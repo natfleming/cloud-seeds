@@ -1221,14 +1221,14 @@
   "symbol": "Sr",
   "particle": "Spruce pollen",
   "family": "Pollen & plant",
-  "lab_ice_start_C": "no comparable value yet",
-  "lab_ice_start_measurement": "",
+  "lab_ice_start_C": -17.8,
+  "lab_ice_start_measurement": "median freezing temperature (T₅₀) of a 2 wt% pollen extract, not an onset",
   "colder_end_C_T50_or_study_endpoint": "?",
   "kappa": "no comparable value yet",
   "kappa_note": "?",
-  "description": "Picea pollen with air sacs, shed in huge lime-green clouds. Close relatives (Scots pine) carry ice-nucleating macromolecules, but no spruce freezing measurement was found. Onset needed.",
+  "description": "Picea pollen with air sacs, shed in huge lime-green clouds. Norway spruce pollen extract froze at a median −17.8 °C in the largest pollen survey so far (Kinney et al. 2024); its first-freeze onset is still to be measured.",
   "where_it_matters": "Boreal and mountain forests; Norway spruce flowers mid-April to mid-June, Alaskan spruce June to mid-July.",
-  "sources": "WSL Switzerland, Norway spruce flowering mid-April to mid-June | Municipality of Anchorage pollen and mold calendar",
-  "source_links": "https://mastweb.wsl.ch/en/recognise-seed-mast/norway-spruce/ | https://www.muni.org/departments/health/admin/environment/airq/documents/pollwn%202010/pollen%20and%20mold%20calendar%20for%20anchorages.pdf"
+  "sources": "Kinney et al. 2024, High interspecific variability in ice nucleation activity suggests pollen ice nucleators are incidental, Biogeosciences 21 | WSL Switzerland, Norway spruce flowering mid-April to mid-June | Municipality of Anchorage pollen and mold calendar",
+  "source_links": "https://bg.copernicus.org/articles/21/3201/2024/ | https://mastweb.wsl.ch/en/recognise-seed-mast/norway-spruce/ | https://www.muni.org/departments/health/admin/environment/airq/documents/pollwn%202010/pollen%20and%20mold%20calendar%20for%20anchorages.pdf"
  }
 ]

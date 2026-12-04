@@ -30,6 +30,10 @@ The **Atmospheric Periodic Table of Cloud Seeds** arranges 88 kinds of airborne 
 
 **🧂 Water's freezing point moves.** We learn that water freezes at 32 °F (0 °C), but that number is really the temperature where ice melts. Liquid water freezes there only when something gives the first ice crystal a place to start, and what the water touches can move its freezing temperature up or down. We spread salt on sidewalks for exactly this reason: dissolved salt lowers water's freezing temperature, so the ice melts even below 32 °F. The sky works the same way, in both directions. Tiny cloud droplets with nothing to freeze on stay liquid down to about −36 °F (−38 °C). A droplet carrying a bacterium such as *Pseudomonas syringae* can freeze near 28 °F (−2 °C), one carrying desert dust near 5 to −13 °F (−15 to −25 °C), and salt from sea spray keeps droplets liquid a little colder still. Just as salt changes when a sidewalk ices over, the particles in the air change when a cloud's water turns to ice, and with it whether that cloud brings rain, snow or nothing at all.
 
+## Untested: estimated cloud seeds
+
+A separate, purple-coloured section of the page lists 113 common crops, orchards, lawn and yard plants, planted forests, rangeland plants, fungi and dusts. Ninety-six carry an estimated ice-start temperature and droplet-seed rating, based on their closest measured relatives; 17 have one published pollen test (Kinney et al. 2024). A companion calendar shows when 33 potential ice seeds are typically airborne. Data: [data/untested-estimates.csv](data/untested-estimates.csv). If you test any of them, please open an issue.
+
 ## Why this matters
 
 **Carbon dioxide moves the global thermostat slowly.** Human-caused warming climbed about 0.27 °C per decade over 2016 to 2025 ([Forster et al. 2026](https://doi.org/10.5194/essd-18-3889-2026)).

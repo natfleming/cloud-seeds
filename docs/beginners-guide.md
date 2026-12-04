@@ -108,6 +108,18 @@ It points to a testable idea: **hail may grow where two kinds of cloud seed coll
 
 **The question.** Are the boundaries where different cloud seeds collide (smoke meeting forest air, dusty farmland meeting a sea breeze, a polluted city meeting clean country air, a high ice cloud dropping crystals into a supercooled one below) hot spots for extreme weather such as hail, cloudbursts and flash floods? And can we predict which mixes intensify a storm and which calm it?
 
+## What makes a good droplet seed, and what makes a good ice seed?
+
+A good **droplet seed** is common, big enough, and loves water. Salt is the champion: it dissolves into a growing droplet and helps it pull in more water. Bigger specks become droplets more easily than tiny ones, and sugary coatings, like the ones on mushroom spores, help too. Because a cloud needs hundreds of droplets in every thimble of air, the best droplet seeds are the most plentiful.
+
+A good **ice seed** is rare, stays solid in water, and has a surface patterned a bit like ice, so water molecules line up on it and freeze. Silver iodide has a crystal shape almost identical to ice. Some bacteria and fungi do it with proteins that link up into large, ice-shaped patches, which lets them catalyze freezing at about −2 °C (28 °F). Heat can wreck those proteins, and grime can coat over a mineral's ice-making spots.
+
+The two jobs reward different traits, so one particle can be great at one and poor at the other. Sea salt is the best droplet seed of all and almost useless as an ice seed, because it dissolves and leaves nothing solid to freeze on. Leaf bacteria are weak droplet seeds yet the strongest ice seeds known.
+
+## Everything we haven't tested yet
+
+Most of the plants around us have never been tested for ice-making. The main page now has a purple section of **untested cloud seeds**: over 100 crops, orchards, lawn grasses, yard trees, planted forests, rangeland plants, fungi and dusts, each with our best guess for when it could start ice and how good a droplet seed it might be. A matching calendar shows when each is likely in the air. Seventeen of them, such as wheat, walnut and Norway spruce, have had their pollen tested once, and those are marked in green. Every purple number is a guess, and anyone with a lab freezer setup can turn one into a measurement and share it on the project's [GitHub page](https://github.com/natfleming/cloud-seeds/issues). [See the untested list.](https://natfleming.github.io/cloud-seeds/#untested)
+
 ## What we still need to learn
 
 This project is just the beginning. Here is where it needs to grow next.
