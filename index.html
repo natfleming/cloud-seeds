@@ -211,7 +211,7 @@ input[type=range]:focus-visible{outline:2px solid var(--wet);outline-offset:4px;
       <h1>Atmospheric Periodic Table of Cloud Seeds</h1>
       <div class="by">Created by <b>Natalie M. Fleming</b></div>
       <div class="toplinks"><a href="https://natfleming.github.io/cloud-seeds/beginners-guide.html" target="_blank" rel="noopener">🌱 Start here: beginner's guide</a><a href="https://natfleming.github.io/cloud-seeds/field-guide.html" target="_blank" rel="noopener">📖 Full field guide</a>
-<a href="https://natfleming.github.io/cloud-seeds/few-seeds-four-seasons.html" target="_blank" rel="noopener">❄️ A few seeds, four seasons</a><a href="https://github.com/natfleming/cloud-seeds/blob/main/data/particles.csv" target="_blank" rel="noopener">Download the data</a><a href="#journey">How rain forms</a><a href="#mixer">Cloud mixer</a><a href="#reference">Particle reference</a> <a href="#untested">Untested: estimates to test</a></div>
+<a href="#fewseeds">❄️ A few seeds, four seasons</a><a href="https://github.com/natfleming/cloud-seeds/blob/main/data/particles.csv" target="_blank" rel="noopener">Download the data</a><a href="#journey">How rain forms</a><a href="#mixer">Cloud mixer</a><a href="#reference">Particle reference</a> <a href="#untested">Untested: estimates to test</a></div>
       <p class="find">In lab tests, some bacteria start ice at −2 °C, the first step toward snow and rain. Sea salt waits for cirrus cold.</p>
       <p class="lede" style="font-size:1.08em">Every raindrop and snowflake begins with a speck of something: a grain of desert dust, a fleck of sea salt, a bacterium lifted off a leaf. These specks are cloud seeds, and they do two different jobs. <b>Droplet seeds</b> (scientists call them cloud condensation nuclei, or CCN) give invisible water vapor a surface to condense on, and that builds a cloud. <b>Ice seeds</b> (ice-nucleating particles, or INPs) are far rarer: they <i>catalyze</i> freezing, giving supercooled cloud droplets the start they need to turn into the ice that becomes most of the world's rain and snow. Many particles can do both jobs, at very different strengths. Each kind of ice seed starts freezing at its own temperature, so the mix of particles drifting up from a forest, a farm, a city or the open ocean helps decide whether the sky stays clear, builds a cloud, or lets the water fall. This table gathers 88 cloud seeds, from plankton gas to silver iodide, ranks them by their strength as ice seeds, and shows their strength as droplet seeds in a blue bar on each tile. It is a beginning: a first map of 88 seeds out of thousands, built from the lab tests published so far and meant to grow as new measurements arrive.</p>
       <p class="lede"><b>Clouds are built on scaffolding.</b> Even a clear blue sky is full of water: invisible water vapor that has yet to condense into a cloud. Every cloud droplet forms around a tiny airborne particle: dust, sea salt, smoke, a bacterium, a scrap of pollen. That scaffolding decides whether a cloud rains or snows, or simply drifts and evaporates. Rain can form two ways. In warm clouds, droplets bump together and merge until they fall. Outside the tropics, most rain and snow takes the ice route, in two steps. <b>Step one, condense:</b> like a cold soda can beading with water on a humid day, vapor collects on particles and forms droplets; water-loving salts do this best. <b>Step two, freeze and fall:</b> a rare few particles freeze those droplets, and the ice grows heavy and falls as snow or melts into rain. This table is about step two.</p>
@@ -665,6 +665,33 @@ input[type=range]:focus-visible{outline:2px solid var(--wet);outline-offset:4px;
     <div class="axis"><span></span><div class="tk" id="ticks"></div></div>
     <div id="rows"></div>
   </div>
+</div></section>
+
+<style>
+#fewseeds .fs-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:16px 0}
+#fewseeds .fs-card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+#fewseeds .fs-card h3{margin:0 0 6px;font-size:17px}
+#fewseeds .fs-card p{margin:0;color:var(--ink);font-size:15px;line-height:1.45}
+#fewseeds .fs-big{font-size:22px;font-weight:700;display:block;margin-bottom:4px}
+#fewseeds .fs-link{display:inline-block;margin-top:8px;padding:10px 16px;border-radius:999px;border:1.5px solid var(--sea);color:var(--sea);font-weight:600;text-decoration:none}
+</style>
+<section class="band" id="fewseeds"><div class="wrap">
+  <h2>A few seeds go a long way, and every season has its own</h2>
+  <p class="lede" style="margin-top:0"><b>In plain words: clouds need only a tiny number of ice seeds to make rain or snow, and living ice seeds start ice in warmer air than almost anything else.</b> The cloud droplets that become rain or snow usually freeze first, and each frozen droplet needs a seed to start it. Ice seeds are rare in the air:</p>
+  <div class="fs-grid">
+    <div class="fs-card"><span class="fs-big">1 per cubic meter</span><p>at −5 °C (23 °F): one ice seed in a box of air about 1 meter (3 feet) on each side.</p></div>
+    <div class="fs-card"><span class="fs-big">1 per liter</span><p>at −20 °C (−4 °F): about one ice seed in a soda bottle of air, among roughly a million other particles.</p></div>
+    <div class="fs-card"><span class="fs-big">1 part per quadrillion</span><p>by weight: the same share as one second out of 30 million years.</p></div>
+  </div>
+  <p class="lede"><b>Why living seeds matter so much.</b> Bacteria such as <i>Pseudomonas syringae</i> start ice near −2 °C (28 °F), just below freezing. Between about −3 and −8 °C, each new ice crystal throws off ice splinters that become more crystals, a chain reaction. Silver iodide, the chemical used in cloud seeding, works quickly only below about −6 °C (21 °F), and a single seeding machine releases around ten quadrillion particles every hour. Rain itself releases a fresh wave of living ice seeds from leaves and soil, so wet, green land helps the next rain along.</p>
+  <div class="fs-grid">
+    <div class="fs-card"><h3>🌸 Spring</h3><p>Tree pollen, which rain bursts into hundreds of tiny pieces, plus dust from freshly plowed soil and the first mushrooms.</p></div>
+    <div class="fs-card"><h3>☀️ Summer</h3><p>Leaf bacteria and fungi at their peak, the warmest-starting ice seeds of all.</p></div>
+    <div class="fs-card"><h3>🍂 Fall</h3><p>Harvest dust full of microbes, decaying leaves, and the main mushroom spore season.</p></div>
+    <div class="fs-card"><h3>❄️ Winter</h3><p>Lichens on rocks and bark, leaf litter on the forest floor, and bacteria carried in snow.</p></div>
+  </div>
+  <p class="lede">These seasons describe the Northern Hemisphere; south of the equator they arrive six months later. Like the rest of this table, it is version 1, and most of these seasonal patterns still need local measurements.</p>
+  <a class="fs-link" href="https://natfleming.github.io/cloud-seeds/few-seeds-four-seasons.html" target="_blank" rel="noopener">Read the full story: A Few Seeds, Four Seasons →</a>
 </div></section>
 
 <section class="band"><div class="wrap">
