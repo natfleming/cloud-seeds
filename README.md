@@ -4,7 +4,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24697825.svg)](https://doi.org/10.5281/zenodo.24697825)
 
-**Explore it live: https://natfleming.github.io/cloud-seeds/** · **New to this? Start with the [beginner's guide](https://natfleming.github.io/cloud-seeds/beginners-guide.html)** · **Full [field guide](https://natfleming.github.io/cloud-seeds/field-guide.html)**
+**Explore it live: https://natfleming.github.io/cloud-seeds/** · **New to this? Start with the [beginner's guide](https://natfleming.github.io/cloud-seeds/beginners-guide.html)** · **Full [field guide](https://natfleming.github.io/cloud-seeds/field-guide.html)** · **How few seeds a cloud needs, season by season: [A Few Seeds, Four Seasons](https://natfleming.github.io/cloud-seeds/few-seeds-four-seasons.html)**
 
 ![Atmospheric Periodic Table of Cloud Seeds](media/poster-wide.png)
 
