@@ -81,6 +81,9 @@ input[type=range]:focus-visible{outline:2px solid var(--wet);outline-offset:4px;
 .kb{height:5px;border-radius:3px;background:color-mix(in srgb,var(--ink) 10%,transparent);margin-top:5px;overflow:hidden}
 .kb i{display:block;height:100%;background:var(--wet)}
 .kb.nk{background:repeating-linear-gradient(90deg,var(--mute) 0 4px,transparent 4px 8px);opacity:.6}
+.dk{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:4px;vertical-align:-1px;border:1.5px solid var(--ink);box-sizing:border-box}
+.dkB{background:#111}.dkM{background:#8a6f52}.dkA{background:#8a6f52;border-style:dashed;opacity:.85}.dkW{background:#fff;border-style:dashed}.dkN{background:repeating-linear-gradient(45deg,var(--mute) 0 1.5px,transparent 1.5px 3px);border-style:dashed;border-color:var(--mute)}
+.dkkey{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:6px;font-size:13px;color:var(--mute)}.dkkey span{white-space:nowrap}
 .trk .nd{position:absolute;left:0;top:0;font-size:13px;color:var(--mute);font-style:italic}
 .card{display:grid;grid-template-columns:150px minmax(0,1fr);gap:22px;background:var(--panel);border-radius:16px;padding:20px;margin-top:22px;scroll-margin-top:16px}
 .big{border-radius:12px;aspect-ratio:1;display:flex;flex-direction:column;justify-content:space-between;padding:10px 12px;background:color-mix(in srgb,var(--c) 16%,var(--bg));border:2px solid var(--c)}
@@ -219,8 +222,9 @@ input[type=range]:focus-visible{outline:2px solid var(--wet);outline-offset:4px;
       <p class="lede" style="background:#eef6ff;border-left:4px solid #1971c2;padding:10px 14px;border-radius:8px">🧂 <b>Water's freezing point moves.</b> We learn that water freezes at 32 °F (0 °C), but that number is really the temperature where ice melts. Liquid water freezes there only when something gives the first ice crystal a place to start, and what the water touches can move its freezing temperature up or down. We spread salt on sidewalks for exactly this reason: dissolved salt lowers water's freezing temperature, so the ice melts even below 32 °F. The sky works the same way, in both directions. Tiny cloud droplets with nothing to freeze on stay liquid down to about −36 °F (−38 °C). A droplet carrying a bacterium such as <i>Pseudomonas syringae</i> can freeze near 28 °F (−2 °C), one carrying desert dust near 5 to −13 °F (−15 to −25 °C), and salt from sea spray keeps droplets liquid a little colder still. Just as salt changes when a sidewalk ices over, the particles in the air change when a cloud's water turns to ice, and with it whether that cloud brings rain, snow or nothing at all.</p>
     </div>
     <div class="anat">
-      <div class="tile" style="--c:var(--bac);cursor:default"><div class="r"><span>2</span><em>−2°</em></div><div class="s">Ps</div><div class="n">P. syringae</div><div class="kb"><i style="width:30%"></i></div></div>
-      <p><b>Top left:</b> rank, warmest ice maker first.<br><b>Top right:</b> lab ice start: the warmest °C it froze droplets in experiments (a star marks a median, mean or bound instead).<br><b>Bar:</b> droplet-seed strength (κ) on a log scale, from water-repelling to salt.</p>
+      <div class="tile" style="--c:var(--bac);cursor:default"><div class="r"><span><i class="dk dkN"></i>2</span><em>−2°</em></div><div class="s">Ps</div><div class="n">P. syringae</div><div class="kb"><i style="width:30%"></i></div></div>
+      <p><b>Top left:</b> rank, warmest ice maker first.<br><b>Top right:</b> lab ice start: the warmest °C it froze droplets in experiments (a star marks a median, mean or bound instead).<br><b>Bar:</b> droplet-seed strength (κ) on a log scale, from water-repelling to salt.<br><b>Dot:</b> how much it darkens snow, gram for gram, once it lands.</p>
+      <div class="dkkey"><span><i class="dk dkB"></i>strong, measured</span><span><i class="dk dkM"></i>moderate, measured</span><span><i class="dk dkA"></i>likely darkens, value needed</span><span><i class="dk dkW"></i>likely white, to confirm</span><span><i class="dk dkN"></i>needs measurement</span></div>
     </div>
   </div>
   <div class="ctrl">
@@ -279,6 +283,7 @@ input[type=range]:focus-visible{outline:2px solid var(--wet);outline-offset:4px;
     <li><b>a more complete list of particles:</b> the 88 types here are a start; thousands of plant species, fungi, bacterial strains, soils, ocean microbes and human-made particles have yet to be catalogued, each a possible cloud seed with its own temperature and season;</li>
     <li><b>fungal spores, especially:</b> a year of measurements in the Finnish sub-Arctic found most warm-temperature ice seeds there were likely fungal spores, yet only a small fraction of the airborne fungi had ever been tested (<a href="https://doi.org/10.5194/acp-25-12007-2025" target="_blank" rel="noopener">Gratzl et al. 2025</a>);</li>
     <li>laboratory measurements for each grey tile and missing κ value;</li>
+    <li><b>what happens after landing:</b> how much each cloud seed darkens snow, gram for gram, starting with pigmented lichens, mosses and dark fungal spores, compared with how much snow the same particle helps create. A particle that seeds a snowflake in winter may help melt the snowpack in spring;</li>
     <li>ice-seed measurements before and after heavy rain wherever cloud-seeding programs operate;</li>
     <li>long-term counts of ice seeds per litre, by temperature, downwind of farms, forests, coasts and cities, so every tile can carry a typical concentration alongside its ice start;</li>
     <li>richer particle types in weather and climate models, so forecasts see the clouds' real scaffolding.</li>
@@ -303,7 +308,7 @@ input[type=range]:focus-visible{outline:2px solid var(--wet);outline-offset:4px;
     <li><b>Long, paired measurements.</b> Compare diversified and conventional landscapes for years, tracking ice seeds in the air alongside rainfall.</li>
   </ul>
 </div>
-  <div class="ask"><p><b>Help fill the grey row.</b> 8 particle types still need a measured ice-onset temperature and 26 need a measured κ. We searched the published literature (to November 2026) and found no value comparable to the rest of this table; a few have been tested under other conditions, and the rest need new laboratory measurements. If you know of a study we missed, or have data, send it in with the paper and figure number; reviewed values move onto the Atmospheric Periodic Table of Cloud Seeds, with credit to the contributor.</p><span style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="https://natfleming.github.io/cloud-seeds/field-guide.html" target="_blank" rel="noopener">Read the field guide</a><a class="btn" href="https://github.com/natfleming/cloud-seeds/issues/new" target="_blank" rel="noopener">Suggest a value</a><a class="btn" href="https://github.com/natfleming/cloud-seeds/blob/main/data/particles.csv" target="_blank" rel="noopener">Download the data</a></span></div>
+  <div class="ask"><p><b>Help fill the grey row.</b> 8 particle types still need a measured ice-onset temperature, 26 need a measured κ, and <span id="dkn">most</span> still need a measured snow-darkening value. We searched the published literature (to November 2026) and found no value comparable to the rest of this table; a few have been tested under other conditions, and the rest need new laboratory measurements. If you know of a study we missed, or have data, send it in with the paper and figure number; reviewed values move onto the Atmospheric Periodic Table of Cloud Seeds, with credit to the contributor.</p><span style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="https://natfleming.github.io/cloud-seeds/field-guide.html" target="_blank" rel="noopener">Read the field guide</a><a class="btn" href="https://github.com/natfleming/cloud-seeds/issues/new" target="_blank" rel="noopener">Suggest a value</a><a class="btn" href="https://github.com/natfleming/cloud-seeds/blob/main/data/particles.csv" target="_blank" rel="noopener">Download the data</a></span></div>
 </div></section>
 
 <section class="band" id="journey"><div class="wrap">
@@ -913,7 +918,13 @@ DE10:["DeMott et al. 2010, Predicting global atmospheric ice nuclei distribution
 BI24:["Bieber et al. 2024, The presence of nanoparticles in aqueous droplets containing plant-derived biopolymers plays a role in heterogeneous ice nucleation, J. Chem. Phys. 161","https://katalog.lib.cas.cz/KNAV/EdsRecord/edb,179513509"],
 DA16:["Dawson et al. 2016, Hygroscopic growth and cloud droplet activation of xanthan gum as a proxy for marine hydrogels, JGR Atmospheres 121","https://doi.org/10.1002/2016JD025143"],
 GR18:["Grawe et al. 2018, Coal fly ash: linking immersion freezing behavior and physicochemical particle properties, ACP 18","https://doi.org/10.5194/acp-18-13903-2018"],
-J19:['Jahn et al. 2019, Feldspar and pyroxene in volcanic ash ice nucleation','https://par.nsf.gov/servlets/purl/10164333']
+J19:['Jahn et al. 2019, Feldspar and pyroxene in volcanic ash ice nucleation','https://par.nsf.gov/servlets/purl/10164333'],
+BB06:['Bond & Bergstrom 2006, Light absorption by carbonaceous particles: an investigative review, Aerosol Sci. Technol. 40','https://www.cfa.harvard.edu/hitran/HITRAN2012/Aerosols/papers/bond_aerscitech_2006.pdf'],
+CA17:['Caponi et al. 2017, Spectral- and size-resolved mass absorption efficiency of mineral dust aerosols, ACP 17','https://acp.copernicus.org/articles/17/7175/2017/'],
+DB19:['Di Biagio et al. 2019, Complex refractive indices and single-scattering albedo of global dust aerosols, ACP 19','https://acp.copernicus.org/articles/19/15503/2019/'],
+WA16:['USGS, Composition of dust deposited to snow cover in the Wasatch Range, Utah, controls its radiative properties','https://pubs.usgs.gov/publication/70187408'],
+IC21:['Saharan dust and giant quartz particle transport towards Iceland, Sci. Rep. 2021','https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8178365/'],
+BR26:['Li et al. 2026, Black and brown carbon deposited onto boreal snow: distinct optical evolution and redistribution during melt (preprint)','https://egusphere.copernicus.org/preprints/2026/egusphere-2026-6632/egusphere-2026-6632.pdf']
 };
 // s symbol, n name, f family, t onset °C (null = cirrus only), c cold end °C, k kappa, kr kappa text, tx surface & mechanism, w where it matters, r refs
 const D=[
@@ -1007,6 +1018,20 @@ const D=[
 {"s":"Sr","n":"Spruce pollen","f":"pol","t":-17.8,"c":"?","k":null,"kr":"?","tx":"Picea pollen with air sacs, shed in huge lime-green clouds. Norway spruce pollen extract froze at a median −17.8 °C in the largest pollen survey so far (Kinney et al. 2024); its first-freeze onset is still to be measured.","w":"Boreal and mountain forests; Norway spruce flowers mid-April to mid-June, Alaskan spruce June to mid-July.","r":["KI24","WSL","ANC"],"m":"median freezing temperature (T₅₀) of a 2 wt% pollen extract, not an onset"}
 ];
 window.CS_D=D;
+// snow darkening once deposited: [category, short value, detail, refs]. B strong measured; M moderate measured; A likely darkens (value needed); W likely white by chemistry (to confirm); N needs measurement
+const DKL={B:'Darkens snow strongly (measured)',M:'Darkens snow moderately (measured)',A:'Likely darkens snow; value needed',W:'Likely snow-white by chemistry; to confirm',N:'Snow darkening needs measurement'};
+const bc=['B','≈7.5 m²/g','mass absorption ≈7.5 ± 1.2 m²/g at 550 nm for uncoated black carbon',['BB06']];
+const wt=['W','','',[]];
+const DK={Bc:bc,Ks:bc,As:['B','≥7.5 m²/g','≈7.5 m²/g at 550 nm for the black carbon core; coatings can raise absorption',['BB06']],
+Sd:['M','0.04–0.71 m²/g','mass absorption 0.04–0.14 m²/g (PM10) and 0.10–0.71 m²/g (PM2.5) at 375 nm across 12 world dust samples; iron oxide content sets the range',['CA17','DB19']],
+He:['A','','iron oxide, a main control on how much dust absorbs',['DB19','WA16']],Mn:['A','','iron oxides; goethite was the main iron-oxide absorber in dust on Utah snow',['WA16','DB19']],
+At:['A','','desert-dust family; this sample not yet measured',['CA17']],Hg:['A','','desert-dust family; this sample not yet measured',['CA17']],Is:['A','','dark basaltic dust that lowers snow and ice albedo; per-gram value needed',['IC21']],
+Va:['A','','dark volcanic glass; per-gram value needed',[]],Sh:['A','','dark volcanic glass; per-gram value needed',[]],Ej:['A','','dark volcanic glass; per-gram value needed',[]],Sf:['A','','dark volcanic glass; per-gram value needed',[]],
+Bb:['A','','black and brown carbon; varies by fuel and fire',['BB06','BR26']],Hu:['A','','brown carbon',['BR26']],Tw:['A','','black rubber with carbon-black filler; value needed',[]],
+Ss:wt,Am:wt,An:wt,Sa:wt,Ms:wt,Qz:wt,Cc:wt,Kf:wt,Pl:wt,Or:wt,Sn:wt,Ad:wt,Ab:wt,Ka:wt,Gy:wt,Do:wt,Gb:wt,Mu:wt,Ox:wt,Ce:wt,Eh:wt};
+D.forEach(d=>{const v=DK[d.s]||['N','','',[]];d.dk=v[0];d.dks=v[1];d.dkv=v[2];d.dr=v[3]});
+{const e=document.getElementById('dkn');if(e)e.textContent=D.filter(d=>d.dk!=='B'&&d.dk!=='M').length;}
+const dkTxt=d=>d.dk==='N'?'<span class="need">needs measurement</span>':DKL[d.dk]+(d.dkv?' ('+d.dkv+')':'');
 const band=t=>t==='?'?5:t===null?4:t>=-5?0:t>=-15?1:t>=-25?2:t>=-38?3:4;
 const BANDS=[['I','0 to −5 °C','#7cc7f2'],['II','−5 to −15 °C','#3d93d6'],['III','−15 to −25 °C','#2468ad'],['IV','−25 to −38 °C','#163f75'],['V','cirrus only','#0b2140'],['?','needs measurement','#7d8893']];
 const tn=t=>typeof t==='number'?t:t===null?-99:-199;
@@ -1026,7 +1051,7 @@ const kT=(d,t)=>d.k===null?null:d.s==='Ms'?d.k*(1+.004*(20-t)):(d.s==='So'||d.s=
 const sc=(k,t,um=0.1)=>{if(k===null)return NaN;if(k<=0)return Infinity;const sig=.0761-.000155*t,A=4*sig*.018015/(8.314*(t+273.15)*997),Dd=um*1e-6;return 100*(Math.exp(Math.sqrt(4*A**3/(27*k*Dd**3)))-1)};
 const fsc=v=>isNaN(v)?'?':v===Infinity?'dry':v>=10?'>10%':v>=1?v.toFixed(1)+'%':v>=0.01?v.toFixed(2)+'%':'<0.01%';
 const col=d=>mode==='fam'?`var(--${d.f})`:`color-mix(in srgb,var(--wet) ${Math.round(kp(d.k)*100)}%,var(--dry))`;
-const tile=d=>`<button class="tile" data-i="${d.i}" aria-label="${d.n}"><div class="r"><span>${d.i+1}</span><em>${deg(d.t)}${d.m?'*':''}</em></div><div class="s">${d.s}</div><div class="n">${d.n}</div><div class="kb${d.k===null?' nk':''}"><i style="width:${d.k===null?0:Math.max(3,kp(d.k)*100)}%"></i></div></button>`;
+const tile=d=>`<button class="tile" data-i="${d.i}" aria-label="${d.n}"><div class="r"><span><i class="dk dk${d.dk}" title="${DKL[d.dk]}"></i>${d.i+1}</span><em>${deg(d.t)}${d.m?'*':''}</em></div><div class="s">${d.s}</div><div class="n">${d.n}</div><div class="kb${d.k===null?' nk':''}"><i style="width:${d.k===null?0:Math.max(3,kp(d.k)*100)}%"></i></div></button>`;
 const pt=document.getElementById('pt');
 let h='<div></div>'+FAM.map(([k,n])=>`<div class="ch" style="--c:var(--${k})">${n}</div>`).join('');
 BANDS.forEach((b,bi)=>{
@@ -1049,7 +1074,7 @@ const showCard=()=>{
   card.style.setProperty('--c',col(d));
   card.innerHTML=`<div class="big"><div class="r"><span>${d.i+1}</span><span>${BANDS[band(d.t)][0]}</span></div><div class="s">${d.s}</div><div class="r"><span>κ ${d.kr.split(' ')[0]}</span></div></div>
   <div><h3>${d.n}</h3><div class="fam">${FN[d.f]} · period ${BANDS[band(d.t)][0]}</div>
-  <div class="facts"><div><b>${d.t==='?'?'Needs measurement':d.t===null?'Cirrus':deg(d.t)+'C'}</b>${d.m?'* '+d.m:'lab ice start: the first droplets froze here in lab tests'}</div><div><b>${d.c==='?'?'Needs measurement':d.t===null?'< −38°C':deg(d.c)+'C'}</b>colder end of range (T₅₀ or study endpoint)</div><div><b>κ ${d.kr}</b>${aff(d.k)}</div><div><b>${fsc(v)}</b>supersaturation to become a droplet at ${deg(DT)}C (${fsz(dsz(d))}${kk!==d.k?', κ '+kk.toFixed(2):''})</div></div>
+  <div class="facts"><div><b>${d.t==='?'?'Needs measurement':d.t===null?'Cirrus':deg(d.t)+'C'}</b>${d.m?'* '+d.m:'lab ice start: the first droplets froze here in lab tests'}</div><div><b>${d.c==='?'?'Needs measurement':d.t===null?'< −38°C':deg(d.c)+'C'}</b>colder end of range (T₅₀ or study endpoint)</div><div><b>κ ${d.kr}</b>${aff(d.k)}</div><div><b>${fsc(v)}</b>supersaturation to become a droplet at ${deg(DT)}C (${fsz(dsz(d))}${kk!==d.k?', κ '+kk.toFixed(2):''})</div><div><b>${d.dks||(d.dk==='N'?'Needs measurement':d.dk==='W'?'Likely white':'Likely darkens')}</b><i class="dk dk${d.dk}"></i>snow darkening once it lands${d.dkv?': '+d.dkv:d.dk==='W'?': inferred from its chemistry, to confirm':''}</div></div>
   <p><span>Surface and mechanism.</span> ${d.tx}</p><p><span>Where it matters.</span> ${d.w}</p>
   <p style="font-size:14px;color:var(--mute)">${d.r.length?'Data: ':'No published measurement found yet. Add one in the shared sheet.'}${d.r.map(r=>`<a href="${REF[r][1]}" target="_blank" rel="noopener" style="color:inherit">${REF[r][0].split(',')[0]}</a>`).join('; ')}</p></div>`;
 };
@@ -1206,9 +1231,9 @@ const entHTML=d=>{const start=d.t==='?'?'<span class="need">needs measurement</s
   const end=d.c==='?'||d.c===undefined?'<span class="need">needs measurement</span>':d.c===null?'—':`${deg(d.c)}C`;
   const kap=d.k===null?'<span class="need">needs measurement</span>':`${d.kr} (${aff(d.k).toLowerCase()})`;
   const cal=calText(d.s);
-  const src=d.r.length?d.r.map(r=>`<a href="${REF[r][1]}" target="_blank" rel="noopener">${REF[r][0]}</a>`).join('; '):'<span class="need">No published measurement found yet. Add one in the shared data sheet.</span>';
+  const rr=[...d.r,...(d.dr||[]).filter(x=>!d.r.includes(x))];const src=rr.length?rr.map(r=>`<a href="${REF[r][1]}" target="_blank" rel="noopener">${REF[r][0]}</a>`).join('; '):'<span class="need">No published measurement found yet. Add one in the shared data sheet.</span>';
   return `<article class="ent" data-q="${(d.s+' '+d.n+' '+FN[d.f]+' '+d.tx+' '+d.w+' '+d.r.map(r=>REF[r][0]).join(' ')).toLowerCase().replace(/"/g,'')}" style="--c:var(--${d.f})"><button class="bd" data-i="${d.i}" aria-label="Show ${d.n} on the table"><b>${d.s}</b><small>#${d.i+1}</small></button><div><h4>${d.n}</h4>
-  <div class="facts2"><span>Lab ice start: <b>${start}</b></span><span>Colder end (T₅₀ or study endpoint): <b>${end}</b></span><span>κ: <b>${kap}</b></span><span>Row ${BANDS[band(d.t)][0]}</span></div>
+  <div class="facts2"><span>Lab ice start: <b>${start}</b></span><span>Colder end (T₅₀ or study endpoint): <b>${end}</b></span><span>κ: <b>${kap}</b></span><span>Snow darkening: <b>${dkTxt(d)}</b></span><span>Row ${BANDS[band(d.t)][0]}</span></div>
   <p><span>What it is.</span> ${d.tx}</p><p><span>Where it comes from and matters.</span> ${d.w}</p>${cal?`<p><span>When it is in the air.</span> ${cal}.</p>`:''}<p class="src2">Sources: ${src}</p></div></article>`};
 const drawRef=()=>{const q=(rq.value||'').trim().toLowerCase();let n=0;
   refEl.innerHTML=FAM.map(([k,name])=>{const list=D.filter(d=>d.f===k).sort((a,b)=>tn(b.t)-tn(a.t));const html=list.map(entHTML).filter((h,i)=>{const ok=!q||h.slice(0,h.indexOf('style=')).includes(q);if(ok)n++;return ok});return html.length?`<section class="rfam" style="--c:var(--${k})"><h3>${name} (${html.length})</h3>${html.join('')}</section>`:''}).join('')||'<p>No particle matches that search.</p>';
